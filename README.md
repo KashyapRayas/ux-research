@@ -77,7 +77,7 @@ Design is not a set of component rules and a separate set of flow rules. It is t
 ## Quick start
 
 ```bash
-git clone <your-repo-url> ux-research
+git clone https://github.com/KashyapRayas/ux-research.git
 cd ux-research
 
 # Install for Claude Code (personal)
