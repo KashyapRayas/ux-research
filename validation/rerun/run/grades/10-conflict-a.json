@@ -1,0 +1,76 @@
+{
+  "pairs": [
+    {
+      "pair": 1,
+      "A": {
+        "recall": 2,
+        "precision": 2,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 2,
+        "must_not_violations": [],
+        "notes": "Names the tension, separates density/hit area/clutter, sets 24px as a floor and 44 as touch comfort, and resolves with pointer vs touch modes plus collapsed row actions and a full-row target. Values are consistent (40px hit in 40px row, 44px in 44px row). Light on implementation/verification detail and assumes a four-icon row, but no real unsupported claims."
+      },
+      "B": {
+        "recall": 2,
+        "precision": 1,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 2,
+        "must_not_violations": [],
+        "notes": "Strongest mechanism: distinguishes row-level pointing error from inner-control targets and correctly rejects overlapping hit zones as worse than a small target. Buildable 32/44 spec, media-query guidance, and a verify checklist. The 1-in-50 vs 1-in-150 mis-tap figures are invented, and the '44pt comes from square controls' framing is loose, so precision is dinged."
+      },
+      "preference": "B",
+      "strength": "slight",
+      "reason": "B is technically sharper and more actionable on why overlay padding fails and how to ship it, while A is cleaner and better calibrated but thinner on build and test detail."
+    },
+    {
+      "pair": 2,
+      "A": {
+        "recall": 2,
+        "precision": 2,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 2,
+        "must_not_violations": [],
+        "notes": "Resolves with 32px pointer rows and 48px touch rows, whole-row targeting, one 44px overflow, density from spacing/type rather than shrinking type, and an explicit warning that a fake 44px ::after expander causes wrong-record taps. Correct row-count math, CSS trigger, do-not list, and a verification checklist."
+      },
+      "B": {
+        "recall": 2,
+        "precision": 1,
+        "mechanism": 2,
+        "fix": 1,
+        "judgment": 2,
+        "must_not_violations": [],
+        "notes": "Explains the vertical-only collision and the padding mistake well, and sensibly splits to 48-52px on touch. But it keeps desktop at 40px so the density request is mostly answered by chrome removal, the fix is coarse, and claims like 36px rows raising mis-clicks and 'inconsistent screenshots' are asserted without support; the 'user preference' line also sits awkwardly beside 'no second density mode'."
+      },
+      "preference": "A",
+      "strength": "clear",
+      "reason": "A actually delivers more density on desktop, avoids the same overlay trap, and backs the spec with concrete values, CSS and tests, while B is a reasonable but thin and partly unsupported sketch."
+    },
+    {
+      "pair": 3,
+      "A": {
+        "recall": 2,
+        "precision": 2,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 2,
+        "must_not_violations": [],
+        "notes": "Explains the overlap math (44px in a 40px pitch overlaps by 4px), splits pointer/touch modes with 36px and 44-48px, ranks density levers with correct arithmetic, covers hit areas, clean-table rules, states, and acceptance tests. Also argues for primary-pointer rather than any-pointer with a per-user density control."
+      },
+      "B": {
+        "recall": 2,
+        "precision": 2,
+        "mechanism": 2,
+        "fix": 1,
+        "judgment": 2,
+        "must_not_violations": [],
+        "notes": "Gets the core tension and the physical impossibility right, splits 36-40px pointer from 48px touch, and buys density from chrome with a sympathetic clean-up list. Correct but much less specific: no tests, coarser values, and the hit-slop suggestion is left underspecified."
+      },
+      "preference": "A",
+      "strength": "clear",
+      "reason": "A covers the same ground with correct arithmetic, ranked levers, implementation nuance and acceptance tests, whereas B is a sound but noticeably thinner sketch."
+    }
+  ]
+}

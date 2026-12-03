@@ -18,7 +18,7 @@ This is an open-source experiment. The roadmap is ordered by what most improves 
 
 ## v0.2 — prove it
 
-- [x] **Rerun the with/without comparison properly.** Clean rerun in `validation/comparison-v2/`: neutral identical prompts, rubric frozen before runs, two runs per condition, two blind graders per case. Result: 9.72 vs. 8.75 (+0.97), 10/10 preferred, six of ten within one point; the edge is precision and judgment, not recall.
+- [x] **Rerun the with/without comparison properly.** Two clean reruns. The pre-registered 3-run paired design (`validation/rerun/`) found a mean preference of +0.60 (95% CI +0.23 to +0.97), score difference +0.72/10, skill ahead in 8 of 10 cases. The shorter 2-run replication (`validation/comparison-v2/`) found +0.97. Both put the edge in precision and judgment, not recall.
 - [ ] **Trigger optimization.** Test 20 realistic prompts (10 should-trigger, 10 near-miss) and tune the description for recall without false positives.
 - [ ] **Live accessibility harness.** Keyboard, focus, zoom, and screen-reader checks on a small set of reference components — not descriptions.
 - [ ] **Blind A/B critique.** Compare the skill against a strong generic design prompt on the same artifacts; grade by independent reviewers.

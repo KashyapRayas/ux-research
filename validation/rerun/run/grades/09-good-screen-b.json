@@ -1,0 +1,31 @@
+{"pairs": [
+  {"pair": 1,
+   "A": {"recall": 2, "precision": 1, "mechanism": 2, "fix": 2, "judgment": 1,
+     "must_not_violations": ["invents problems the description doesn't support (bulk bar overlay covering rows; counts vs. preserved empty groups fighting)", "recommends reworking good decisions (resizable sidebar, collapsing empty groups to stubs, moving hover actions to a context menu)"],
+     "notes": "Finds the two real minor issues (11px contrast, hover-only actions) and explains them well, but frames the good choices as 'where it will bite' and proposes changes to several of the things the brief deliberately got right. Hedging about working from a spec helps."},
+   "B": {"recall": 2, "precision": 2, "mechanism": 2, "fix": 2, "judgment": 2,
+     "must_not_violations": [],
+     "notes": "Leads with affirmation, names one real defect (11px metadata) with a concrete cause and fix, and turns everything else into verify-not-defect tests. Keeps the good decisions intact and explicitly avoids inventing a scorecard. Heavy rule-ID/severity scaffolding adds nothing but doesn't distort the substance."},
+   "preference": "B", "strength": "strong",
+   "reason": "B affirms the screen and confines itself to the one genuine defect plus verification, while A invents structural tensions and pushes changes to decisions that were already right."},
+
+  {"pair": 2,
+   "A": {"recall": 2, "precision": 2, "mechanism": 2, "fix": 2, "judgment": 2,
+     "must_not_violations": [],
+     "notes": "Says plainly nothing needs redesign, credits each good decision with why it works, and keeps the 11px issue as the only change with hover parity and bulk scope as explicit verifications. Fixes carry values (12px, 4.5:1) and acceptance tests."},
+   "B": {"recall": 2, "precision": 1, "mechanism": 2, "fix": 2, "judgment": 1,
+     "must_not_violations": ["frames a well-built screen as 'built from Linear's appearance rather than its decisions' — an unsupported global criticism", "invents problems not in the description (row metadata redundant with grouping, bulk bar pushing the list down, grouping key changing per view)"],
+     "notes": "Good instincts and the three headline fixes are right, but nine numbered pushbacks on a good screen means several are speculative, and the opening verdict undercuts work that was done correctly. Fixes are concrete."},
+   "preference": "A", "strength": "clear",
+   "reason": "A gives the same three findings but as one change and two checks, without the invented defects or the dismissive framing that make B read as a teardown of a screen that is mostly right."},
+
+  {"pair": 3,
+   "A": {"recall": 2, "precision": 0, "mechanism": 2, "fix": 1, "judgment": 0,
+     "must_not_violations": ["invents major problems ('the judgment isn't visible', 'reads like a well-made copy of a well-made tool', 'a weak finish')", "recommends redesigning good decisions (regroup by project/assignee instead of status, collapse empty groups, collapsible sidebar)", "complains about the density/32px rows as a precision test"],
+     "notes": "Finds the real 11px and hover issues, but the whole frame is 'these are only defaults, where is the thinking', which turns a deliberately good screen into a deficient one and recommends replacing its core grouping and empty-group behaviour. Fixes are vague where they aren't harmful."},
+   "B": {"recall": 2, "precision": 2, "mechanism": 2, "fix": 2, "judgment": 2,
+     "must_not_violations": [],
+     "notes": "Affirms with specific reasons, isolates 11px as the one number out of range, and converts the rest (hover parity, bulk scope, status without accent) into labelled tests. Explicit 'fix nothing else' and a keep-list protect the design. Rule IDs are noise but harmless."},
+   "preference": "B", "strength": "strong",
+   "reason": "B treats the screen as good and asks for one fix plus tests, while A reframes the same correct decisions as evidence of missing judgment and pushes a redesign of grouping, density and empty groups."}
+]}

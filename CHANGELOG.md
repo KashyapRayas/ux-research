@@ -3,6 +3,17 @@
 All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.1.3] — 2026-12-03
+
+### Added
+
+- **Pre-registered rerun executed.** The protocol committed at `6d65676` was run as written: 60 responses (10 cases × 2 conditions × 3 runs), 20 blind grader files (3 pairs each, opposite A/B order for the second grader), and the fixed `analyze.py`. Primary outcome: mean preference **+0.60** (95% CI **+0.23 to +0.97**) → the skill outperforms the baseline under the pre-registered rule. Secondary score difference **+0.72/10** (CI +0.09 to +1.34); skill 47 / tie 2 / baseline 11 judgments; ahead in 8 cases, tied in 1, behind in 1. "Must not" violations: 0 skill vs. 16 baseline. Grader preference agreement 73%, κ = 0.27.
+- Raw responses, grades, key, manifest, and analysis committed under `validation/rerun/run/`.
+
+### Changed
+
+- README and skill README lead with the pre-registered result; the two-run comparison-v2 is retained as a replication.
+
 ## [0.1.2] — 2026-12-03
 
 ### Added

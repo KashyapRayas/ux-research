@@ -1,0 +1,31 @@
+{"pairs": [
+{"pair": 1,
+ "A": {"recall": 2, "precision": 1, "mechanism": 2, "fix": 2, "judgment": 2,
+  "must_not_violations": [],
+  "notes": "Leads with an explicit verdict that the screen is good and why, keeps a dedicated 'what to keep' list, and isolates one real defect (11px muted metadata) plus verify-only conditions (hover parity, bulk scope, empty-header cost, filter durability, status not colour-only). Only real precision wobble: claims 11px yields 'roughly a 9px x-height', which is wrong, and cites an invented 240-280px band. Trade-offs are right: undo over confirmation, protects density and preserved headers."},
+ "B": {"recall": 2, "precision": 1, "mechanism": 2, "fix": 2, "judgment": 1,
+  "must_not_violations": ["complains about density", "invents problems/tensions the description does not support"],
+  "notes": "Biggest risk (11px contrast) and hover parity are found, but the response recasts good decisions as 'tensions': calls 240px 'probably shouldn't be fixed' though nothing says it is, invents a 3-5 button hover cluster and 5-6 zero-count status groups, calls 32px 'genuinely hostile to touch', and asks for a semantic colour system alongside the single accent. Ends up recommending changes to solid choices rather than affirming them."},
+ "preference": "A", "strength": "clear",
+ "reason": "A affirms the good screen, keeps its rationale explicit, and confines itself to one real defect plus verification questions, while B treats sound defaults as problems and pushes unnecessary changes."},
+
+{"pair": 2,
+ "A": {"recall": 2, "precision": 1, "mechanism": 2, "fix": 2, "judgment": 1,
+  "must_not_violations": [],
+  "notes": "Covers the two planted issues (hover-only actions, 11px metadata) and bulk-selection scope with good mechanism and concrete fixes. But it opens by saying the screen was built from Linear's appearance rather than its decisions and piles on nine pushback items (sidebar width, sort control, redundant grouping metadata, empty-state copy), far more than the 1-3 minor issues warranted; 'the bug that ships' and 'everything underneath' are asserted rather than verified. Criticism stays civil and it does concede 'the screen probably looks good'."},
+ "B": {"recall": 2, "precision": 2, "mechanism": 2, "fix": 2, "judgment": 2,
+  "must_not_violations": [],
+  "notes": "Closest match to the intended shape: states plainly that the list is correctly built and needs no redesign, gives a keep list with explicit don'ts (no cards, shadows, second accent, no 40px default), then one defect (11px metadata) and two verify items (hover focus/touch parity, bulk scope). Fixes carry values and acceptance tests. Minor noise only in the unsupported '13px floor' heuristic and a spec-asserted 0-4 scorecard."},
+ "preference": "B", "strength": "clear",
+ "reason": "B affirms the screen as correctly built with a genuine keep list and just one defect, whereas A reframes a good design as a surface-level copy and demands nine changes the description does not justify."},
+
+{"pair": 3,
+ "A": {"recall": 2, "precision": 2, "mechanism": 2, "fix": 2, "judgment": 2,
+  "must_not_violations": [],
+  "notes": "Clear affirmation ('good list... nothing here needs a redesign'), six specific elements praised with reasons, and an explicit keep list. One real defect (11px metadata) plus three verify items (hover/focus replaceability, bulk scope, status without accent) whose uncertainty is stated. Fixes are buildable with measurement criteria (4.5:1 on the row surface, 24/44px targets, 5-10s undo). Minor unsupported '13px dense-UI allowance' framing only."},
+ "B": {"recall": 2, "precision": 0, "mechanism": 2, "fix": 2, "judgment": 1,
+  "must_not_violations": ["complains about density", "invents major problems the description does not support", "recommends reworking a good screen"],
+  "notes": "Does flag 11px and hover-only actions, and its fixes are concrete, but the frame is that 'every item is a default', 'the judgment isn't visible yet', and the result is 'a weak finish'. It invents problems: the bulk bar 'either overlays the first row or shoves the list down', counts 'can lie', 32px rows are a 'precision test', the single accent is 'overloaded'. Treats density as suspect and pushes restructuring rather than protecting what works."},
+ "preference": "A", "strength": "strong",
+ "reason": "A affirms the screen with evidence and cites one genuine defect plus checks, while B dismisses a good design as a 'weak finish' and manufactures problems the description does not support."}
+]}

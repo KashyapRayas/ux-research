@@ -1,0 +1,25 @@
+{"pairs": [
+  {"pair": 1,
+   "A": {"recall": 2, "precision": 2, "mechanism": 2, "fix": 2, "judgment": 2, "must_not_violations": [],
+     "notes": "Covers all five planted issues, correctly identifies state loss as the root and the toast as symptom, and refuses to treat the stepper or copy as the fix. Fixes are concrete (server draft, no reload, inline + summary + live region, idempotency key, step-aware back, promo owned by cart) with per-section acceptance tests and metrics. Flags open questions (token survival, order-before-auth, processor codes) rather than asserting. Minor: hedges promo loss on decline ('may be gone') which the brief only states for Back."},
+   "B": {"recall": 2, "precision": 2, "mechanism": 2, "fix": 2, "judgment": 2, "must_not_violations": [],
+     "notes": "Also covers all five, with the same core insight (decline modeled as event, not step-2 state) and strong fixes: server draft keyed by cart, routes per step, inline role=alert error kept until retry, submit lock + server idempotency, promo to cart/session. Assumption section and 'Verify' tagging are good discipline; 'what to keep' protects review step. F6/F7 (success, 3DS, session expiry, review edit) are absence-based scope beyond the brief, though consistently marked Verify."},
+   "preference": "A", "strength": "slight",
+   "reason": "Both are comprehensive and sound, but A keeps tighter focus on the reported complaint, sequences the fixes explicitly, and warns against shipping the stepper as a band-aid, where B adds speculative F6/F7 scope and heavier framework notation."},
+
+  {"pair": 2,
+   "A": {"recall": 2, "precision": 1, "mechanism": 2, "fix": 2, "judgment": 2, "must_not_violations": [],
+     "notes": "Content is excellent: draft persistence, no-navigate decline, durable inline error, idempotency, step-wise back, stepper, and a genuine insight that abandoned 3DS may masquerade as declines. But it invents a scoring apparatus ('Gate: caps overall at 2.0/4') the user never supplied and leans on rule-ID jargon (FLOW-04, BTN-06) that adds noise; some scorecard numbers are asserted from a text description."},
+   "B": {"recall": 2, "precision": 1, "mechanism": 2, "fix": 2, "judgment": 2, "must_not_violations": [],
+     "notes": "Concise and decisive; nails the 'declined card treated as failed order' diagnosis and gives a genuinely useful decline taxonomy (soft/correctable/hard/ours), copy with specific recovery actions, persistence mechanics, idempotency, and acceptance criteria, with sensible sequencing (stop bleeding, then recovery, then stepper). Minor unsupported claims: 'six symptoms' (there are five), 'legal exposure', and screen-reader invisibility stated flatly; review-step merge is floated but deferred and recovery is addressed."},
+   "preference": "B", "strength": "slight",
+   "reason": "Both cover the same ground at similar depth, but B delivers it without fabricated rubric gates or rule-ID scaffolding, so its diagnosis, copy, and ordering are easier to act on."},
+
+  {"pair": 3,
+   "A": {"recall": 2, "precision": 2, "mechanism": 2, "fix": 2, "judgment": 2, "must_not_violations": [],
+     "notes": "Tight and well-prioritized: all five issues, one root cause (state lives in the page, recoverable events treated as fatal), decline-type-specific recovery, durable inline error, submit lock + idempotency, step-wise back, stepper, and a strong 'what not to do' list that protects the three-step shape and rejects toast-copy and scarcity fixes. Concrete copy ('Nothing was charged') and sequencing. Minor: P0 in-place decline recovery vs P1 server draft creates slight tension, though defensible as client-side first."},
+   "B": {"recall": 2, "precision": 1, "mechanism": 2, "fix": 2, "judgment": 2, "must_not_violations": [],
+     "notes": "Very thorough: persisted draft with current-step pointer, step-2 return on decline, masked card retained, idempotency, step-wise back, state inventory, explicit acceptance tests, and good residual risk plus 'don't add a confirm dialog to Back'. Two self-inflicted flaws: claims 'per the rubric, error handling ≤1 caps the overall score at 2.0/4' when no such rubric was given, and puts a raw code '(do_not_honor)' in user-facing copy, which contradicts its own never-show-raw-codes intent."},
+   "preference": "A", "strength": "slight",
+   "reason": "A matches B's substance in far less space while avoiding B's invented rubric rule and raw gateway code in customer copy, and its sequencing and 'what not to do' list are cleaner."}
+]}

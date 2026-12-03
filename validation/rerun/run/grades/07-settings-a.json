@@ -1,0 +1,74 @@
+{"pairs": [
+  {
+    "pair": 1,
+    "A": {
+      "recall": 1,
+      "precision": 2,
+      "mechanism": 2,
+      "fix": 2,
+      "judgment": 2,
+      "must_not_violations": [],
+      "notes": "Strong scope split and specific mechanisms (ownership reassignment blocking member removal, seat cost surfaced at invite, SSO/password policy interaction). But accessibility is absent entirely, personal 2FA/sessions have no home (security is workspace-only), and there is no loading state; settings search is deliberately deferred with a real argument."
+    },
+    "B": {
+      "recall": 2,
+      "precision": 2,
+      "mechanism": 2,
+      "fix": 2,
+      "judgment": 2,
+      "must_not_violations": [],
+      "notes": "Splits personal vs workspace security, gives a full state matrix (loading, offline, session expired, permission denied, seat limit), and thorough accessibility with acceptance tests. Token tables and rule IDs add length but not much substance; the substantive coverage is real."
+    },
+    "preference": "B",
+    "strength": "clear",
+    "reason": "B covers the accessibility, personal-security and state requirements A omits while keeping A's scope split and key safeguards."
+  },
+  {
+    "pair": 2,
+    "A": {
+      "recall": 2,
+      "precision": 2,
+      "mechanism": 2,
+      "fix": 2,
+      "judgment": 2,
+      "must_not_violations": [],
+      "notes": "Most complete: scope split, suspend-vs-remove table, read-only member directory, one seat definition shared between Members and Billing, full state and accessibility sections. Minor weakness: settings search deferred and the 'I've stored it' checkbox gates Done."
+    },
+    "B": {
+      "recall": 1,
+      "precision": 2,
+      "mechanism": 2,
+      "fix": 2,
+      "judgment": 1,
+      "must_not_violations": [],
+      "notes": "Tighter and often sharp (reset-2FA confirm as account-takeover vector, precise seat definition), but no back-to-app, no loading/offline and no permission-denied page, accessibility reduced to one rule, and a notifications tab adds a third nav level. Its 'show gated controls disabled' rule contradicts its own argument that the scope groups do the permission work, and a horizontal scrolling tab strip at <=768px is a poor mobile call."
+    },
+    "preference": "A",
+    "strength": "clear",
+    "reason": "A covers the states, accessibility and permission-denied handling B lacks, and B's mobile nav and gated-control choices are weaker."
+  },
+  {
+    "pair": 3,
+    "A": {
+      "recall": 1,
+      "precision": 2,
+      "mechanism": 2,
+      "fix": 2,
+      "judgment": 2,
+      "must_not_violations": [],
+      "notes": "Crisp and well argued, with good mechanisms (per-event email getting the whole domain filtered, keys leaking under stress, the 'who hasn't logged in since March' query). But personal 2FA/password/sessions have no home (security is workspace-only), accessibility is one line, and there is no loading state."
+    },
+    "B": {
+      "recall": 2,
+      "precision": 2,
+      "mechanism": 2,
+      "fix": 2,
+      "judgment": 2,
+      "must_not_violations": [],
+      "notes": "Separates personal sign-in/security from workspace access control, supplies a full states table, thorough accessibility and responsive detail, and marks placeholders. The one-scope-expanded-at-a-time switcher adds a click for admins but answers the me-vs-everyone question well."
+    },
+    "preference": "B",
+    "strength": "clear",
+    "reason": "B supplies the accessibility, state and personal-security coverage A lacks at comparable mechanism and fix quality."
+  }
+]}

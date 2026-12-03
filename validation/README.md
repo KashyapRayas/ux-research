@@ -13,8 +13,7 @@ validation/
 ├── iteration-4/        # with skill: empty state, accessibility nav, onboarding, density conflict
 ├── comparison/         # first comparison (flawed; kept for the record)
 ├── comparison-v2/      # executed clean rerun: neutral prompts, frozen rubric, 2 runs and 2 graders per case
-├── rerun/              # stricter pre-registered protocol (3 runs, paired preference, CI); not executed here
-├── rerun/              # pre-registered rerun: neutral identical prompts, frozen rubrics, 3 runs × 2 graders
+├── rerun/              # pre-registered rerun, executed: preference +0.60 (CI +0.23 to +0.97); raw data in rerun/run/
 └── benchmark.md        # the ten with-skill outputs, self-graded
 ```
 

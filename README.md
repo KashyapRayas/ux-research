@@ -144,14 +144,18 @@ Two points were deducted for **epistemic discipline**, not diagnostic misses: on
 
 ### Against a no-skill baseline
 
-A clean rerun ([`validation/comparison-v2/`](validation/comparison-v2/results.md)) gave both conditions the same neutral task text — no behavioral hints — froze the rubric before any run, and had two blind graders score two runs per condition.
+The definitive test is the **pre-registered rerun** in [`validation/rerun/`](validation/rerun/RESULTS.md). Its rules, prompts, rubrics, and analysis were committed before any response existed. Both conditions got the same neutral task text and persona; the skill condition additionally read `ux-design/SKILL.md`.
 
-| | Skill | Baseline | Delta |
-|---|---|---|---|
-| Mean | **9.72** | **8.75** | **+0.97** |
-| Cases preferred | **10** | 0 | — |
+| Pre-registered result | |
+|---|---|
+| Mean preference (−1 baseline … +1 skill) | **+0.60** · 95% CI **[+0.23, +0.97]** |
+| Mean score difference (0–10) | **+0.72** · 95% CI [+0.09, +1.34] |
+| Judgments (60) | skill 47 · tie 2 · baseline 11 |
+| Cases | skill ahead 8 · tie 1 · baseline ahead 1 |
 
-A stricter, pre-registered protocol in `validation/rerun/` (three runs per condition, paired preference with confidence intervals) is the definitive design and has not been executed. Six of the ten cases were within one point. The skill did not find more defects — recall was nearly tied. Its edge was **precision** (+0.45 of 2) and **judgment** (+0.20): fewer unsupported contrast claims, less over-critique of a strong screen, better scope discipline. The first comparison (+1.60) was inflated by prompts that told the skill condition what to do; it is kept in `validation/comparison/` with a correction, but the rerun is the number to cite.
+The pre-registered rule required the lower CI bound to clear zero; it did. The skill's edge is **judgment** (+0.28 of 2) and **precision** (+0.22), not recall (+0.10): it made fewer unsupported claims and better trade-offs. The baseline won the accessibility-nav case; checkout tied.
+
+A shorter two-run replication ([`validation/comparison-v2/`](validation/comparison-v2/results.md)) found **9.72 vs. 8.75 (+0.97)**, preferred in 10 of 10 cases, six within one point. The first comparison (+1.60) was inflated by prompts that told the skill condition what to do; it is kept in `validation/comparison/` with a correction.
 ---
 
 ## The registry

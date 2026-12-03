@@ -1,0 +1,19 @@
+{"pairs": [
+  {"pair": 1,
+   "A": {"recall": 1, "precision": 1, "mechanism": 2, "fix": 2, "judgment": 2, "must_not_violations": [], "notes": "Tight, opinionated flow that hits time-to-value, single decision per screen, pre-explained GitHub App scopes, honest build progress, success URL, failure recovery, and explicit draft/resume. Omits any post-value activation checklist, and its trust copy is internally inconsistent: it promises read-only access while asking to create deploy keys, which are write credentials. A few unverified 'most common' assertions."},
+   "B": {"recall": 2, "precision": 1, "mechanism": 2, "fix": 2, "judgment": 2, "must_not_violations": [], "notes": "Covers the full brief including a post-value three-item activation checklist with real objects and pre-completed Connect, plus a broad state matrix, OAuth edge cases, failure preservation, and iframe fallbacks. Same core flow as A but with far more design-system and wireframe padding and a principle-ID table that adds no substance; a few confident empirical claims are unverified."},
+   "preference": "B", "strength": "slight",
+   "reason": "B fills the one substantive gap in A (a real activation checklist and comprehensive edge states) at the cost of padding, while both otherwise handle time-to-value, scopes, progress, failure, and resume equally well."},
+
+  {"pair": 2,
+   "A": {"recall": 2, "precision": 1, "mechanism": 2, "fix": 2, "judgment": 2, "must_not_violations": [], "notes": "Complete, well-argued flow with strong failure-path design, invited-teammate variant, pre-warm-on-selection idea, and clear measurement. Deliberately rejects a checklist in favor of a 'what's next' menu, so that element is only partially covered, and it asserts an unsupported 'roughly a third of repos won't build' statistic."},
+   "B": {"recall": 2, "precision": 2, "mechanism": 2, "fix": 2, "judgment": 2, "must_not_violations": [], "notes": "Equally complete in less space: two decisions, GitHub App scopes, repo picker, detection receipt, honest phases, failure recovery, resume rules, and instrumentation. Explicitly labels build times and OAuth behavior as requirements rather than measured facts, and refuses fake progress or a fake head start. Next steps are unscored rather than a formal checklist."},
+   "preference": "B", "strength": "slight",
+   "reason": "B matches A's coverage with cleaner trust and precision hygiene and less length, while A carries a fabricated failure statistic and more padding."},
+
+  {"pair": 3,
+   "A": {"recall": 2, "precision": 2, "mechanism": 2, "fix": 2, "judgment": 2, "must_not_violations": [], "notes": "Exhaustive and buildable: three visible steps, honest '2 of 3' checklist with real objects, full recovery catalog, detection/override table, state matrix, resume rules, and explicit assumptions with p50/p90 targets. Long, but the extra detail is substantive rather than filler; trade-offs and ethics (read-only, no deploy-anyway, honest unlisted previews) are sound."},
+   "B": {"recall": 2, "precision": 2, "mechanism": 2, "fix": 1, "judgment": 2, "must_not_violations": [], "notes": "Concise, clear brief that covers the core loop, permission framing, detection with provenance, phase-based progress, failure diagnosis, resume, and instrumentation. Thinner on buildable specifics: no activation checklist with tracked objects, less concrete failure/state handling, and fewer values or tests than A."},
+   "preference": "A", "strength": "clear",
+   "reason": "A covers the same core with materially more buildable specificity on failure recovery, configuration detection, states, and a real activation checklist, which B leaves underdeveloped."}
+]}

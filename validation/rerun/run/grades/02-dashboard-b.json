@@ -1,0 +1,74 @@
+{"pairs": [
+  {
+    "pair": 1,
+    "A": {
+      "recall": 2,
+      "precision": 2,
+      "mechanism": 2,
+      "fix": 2,
+      "judgment": 2,
+      "must_not_violations": [],
+      "notes": "Covers all planted issues: equal-weight cards, decorative hero, three CTAs, three decorative hues, flat chrome/content, missing time context and 'so what'. Explains why the parity costs the user ranking work. Fix is specific (3-5 KPI tier, one accent, 8pt, sidebar tint, upgrade relocation) with a concrete layout sketch. Defers design questions to the user rather than assuming. Minor hedged claims only."
+    },
+    "B": {
+      "recall": 2,
+      "precision": 2,
+      "mechanism": 2,
+      "fix": 2,
+      "judgment": 2,
+      "must_not_violations": [],
+      "notes": "Same full coverage, explicitly flags working from description rather than pixels and marks unverifiable items as such. Mechanism is strong (squint test, banner blindness, 'equal conviction reads as no conviction'). Fixes carry acceptance criteria and numeric values, and it protects the grid/shell in 'what to keep'. Rule IDs and scorecard are noise but don't hurt substance."
+    },
+    "preference": "B",
+    "strength": "slight",
+    "reason": "Both are excellent and cover the same ground, but B adds buildable acceptance tests, explicit uncertainty handling, and a 'what to keep' section that protects the working parts."
+  },
+  {
+    "pair": 2,
+    "A": {
+      "recall": 2,
+      "precision": 1,
+      "mechanism": 2,
+      "fix": 2,
+      "judgment": 2,
+      "must_not_violations": [],
+      "notes": "Finds every planted problem and gives a clear root cause plus a specific ordered fix with tests and a sound judgment caveat about dashboards assembled from available data. Precision ding: asserts specific card contents ('all-time signups', 'failed payments today') that the description never states, presented as fact rather than illustration."
+    },
+    "B": {
+      "recall": 2,
+      "precision": 2,
+      "mechanism": 2,
+      "fix": 2,
+      "judgment": 2,
+      "must_not_violations": [],
+      "notes": "Full coverage including a separate, correctly caveated finding on missing time range, comparison and refresh state. Distinguishes what it assumes, what it can verify, and what to test. Fixes are specific with sizes, ratios and acceptance checks, and it names genuine extras (empty/error/permission states) under judgment. Long, with rule-ID scaffolding that adds no substance, but the content earns its length."
+    },
+    "preference": "B",
+    "strength": "clear",
+    "reason": "B matches A's coverage and buildability while avoiding A's invented card contents, and its explicit verification discipline plus state coverage make it more trustworthy and complete."
+  },
+  {
+    "pair": 3,
+    "A": {
+      "recall": 2,
+      "precision": 2,
+      "mechanism": 2,
+      "fix": 2,
+      "judgment": 2,
+      "must_not_violations": [],
+      "notes": "Covers all planted problems concisely, with a strong decision-oriented framing and a clear zone-based restructure table. Fixes are specific (hero tile + attention list, one accent, one CTA, plane separation, show movement) and checks are practical. Minor inference that 'View reports' is the core loop, but low-stakes and plausible."
+    },
+    "B": {
+      "recall": 2,
+      "precision": 2,
+      "mechanism": 2,
+      "fix": 2,
+      "judgment": 2,
+      "must_not_violations": [],
+      "notes": "Full coverage plus a correctly caveated finding on states, comparison periods and freshness. Mechanisms are concrete (salience-class counting, squint/grayscale failure, wayfinding). Fixes give values and acceptance tests, and 'what to keep' plus 'what I couldn't verify' show good judgment and precision discipline. Rule IDs and scorecard are filler but harmless."
+    },
+    "preference": "B",
+    "strength": "slight",
+    "reason": "Both are strong and well-reasoned, but B adds genuine extra value on states and freshness and pairs each fix with testable acceptance criteria, edging out A's leaner treatment."
+  }
+]}

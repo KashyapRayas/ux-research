@@ -140,7 +140,7 @@ Ten cases across diagnose, critique, generate, resolve, and refuse, each run onc
 
 The two deductions are for epistemic discipline, not missed defects: one illustrative hex not in the artifact, and one speculative finding correctly labeled Verify but above the expected volume.
 
-Full report and threats to validity: [validation/benchmark.md](https://github.com/KashyapRayas/ux-research/blob/main/validation/benchmark.md). A clean, blind comparison against a no-skill baseline (neutral prompts, frozen rubric, two runs and two graders per case) put the skill at 9.72 vs. 8.75 (+0.97), preferred in 10 of 10 cases but within one point on six; the edge was precision and judgment, not recall. See [validation/comparison-v2/results.md](https://github.com/KashyapRayas/ux-research/blob/main/validation/comparison-v2/results.md).
+Full report and threats to validity: [validation/benchmark.md](https://github.com/KashyapRayas/ux-research/blob/main/validation/benchmark.md). The definitive test is the pre-registered rerun: mean preference +0.60 (95% CI +0.23 to +0.97), score difference +0.72/10 (CI +0.09 to +1.34), with the skill preferred in 47 of 60 judgments and ahead in 8 of 10 cases. A shorter replication found +0.97. See [validation/rerun/RESULTS.md](https://github.com/KashyapRayas/ux-research/blob/main/validation/rerun/RESULTS.md).
 
 Run a quick check:
 

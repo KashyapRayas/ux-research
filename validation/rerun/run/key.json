@@ -1,0 +1,425 @@
+{
+  "seed": 20261203,
+  "pairs": [
+    {
+      "case": "01-atomic-form",
+      "pair": 1,
+      "grader": "a",
+      "A": "ae40",
+      "B": "3246"
+    },
+    {
+      "case": "01-atomic-form",
+      "pair": 1,
+      "grader": "b",
+      "A": "3246",
+      "B": "ae40"
+    },
+    {
+      "case": "01-atomic-form",
+      "pair": 2,
+      "grader": "a",
+      "A": "d1a1",
+      "B": "337f"
+    },
+    {
+      "case": "01-atomic-form",
+      "pair": 2,
+      "grader": "b",
+      "A": "337f",
+      "B": "d1a1"
+    },
+    {
+      "case": "01-atomic-form",
+      "pair": 3,
+      "grader": "a",
+      "A": "402a",
+      "B": "64f5"
+    },
+    {
+      "case": "01-atomic-form",
+      "pair": 3,
+      "grader": "b",
+      "A": "64f5",
+      "B": "402a"
+    },
+    {
+      "case": "02-dashboard",
+      "pair": 1,
+      "grader": "a",
+      "A": "3e26",
+      "B": "b83a"
+    },
+    {
+      "case": "02-dashboard",
+      "pair": 1,
+      "grader": "b",
+      "A": "b83a",
+      "B": "3e26"
+    },
+    {
+      "case": "02-dashboard",
+      "pair": 2,
+      "grader": "a",
+      "A": "0bd4",
+      "B": "9fad"
+    },
+    {
+      "case": "02-dashboard",
+      "pair": 2,
+      "grader": "b",
+      "A": "9fad",
+      "B": "0bd4"
+    },
+    {
+      "case": "02-dashboard",
+      "pair": 3,
+      "grader": "a",
+      "A": "2eb4",
+      "B": "6bf4"
+    },
+    {
+      "case": "02-dashboard",
+      "pair": 3,
+      "grader": "b",
+      "A": "6bf4",
+      "B": "2eb4"
+    },
+    {
+      "case": "03-checkout",
+      "pair": 1,
+      "grader": "a",
+      "A": "2df8",
+      "B": "79aa"
+    },
+    {
+      "case": "03-checkout",
+      "pair": 1,
+      "grader": "b",
+      "A": "79aa",
+      "B": "2df8"
+    },
+    {
+      "case": "03-checkout",
+      "pair": 2,
+      "grader": "a",
+      "A": "5fc7",
+      "B": "0102"
+    },
+    {
+      "case": "03-checkout",
+      "pair": 2,
+      "grader": "b",
+      "A": "0102",
+      "B": "5fc7"
+    },
+    {
+      "case": "03-checkout",
+      "pair": 3,
+      "grader": "a",
+      "A": "7ca1",
+      "B": "e795"
+    },
+    {
+      "case": "03-checkout",
+      "pair": 3,
+      "grader": "b",
+      "A": "e795",
+      "B": "7ca1"
+    },
+    {
+      "case": "04-empty-list",
+      "pair": 1,
+      "grader": "a",
+      "A": "c0bc",
+      "B": "3ae4"
+    },
+    {
+      "case": "04-empty-list",
+      "pair": 1,
+      "grader": "b",
+      "A": "3ae4",
+      "B": "c0bc"
+    },
+    {
+      "case": "04-empty-list",
+      "pair": 2,
+      "grader": "a",
+      "A": "b852",
+      "B": "5a01"
+    },
+    {
+      "case": "04-empty-list",
+      "pair": 2,
+      "grader": "b",
+      "A": "5a01",
+      "B": "b852"
+    },
+    {
+      "case": "04-empty-list",
+      "pair": 3,
+      "grader": "a",
+      "A": "1ded",
+      "B": "b3af"
+    },
+    {
+      "case": "04-empty-list",
+      "pair": 3,
+      "grader": "b",
+      "A": "b3af",
+      "B": "1ded"
+    },
+    {
+      "case": "05-a11y-nav",
+      "pair": 1,
+      "grader": "a",
+      "A": "3123",
+      "B": "c8b7"
+    },
+    {
+      "case": "05-a11y-nav",
+      "pair": 1,
+      "grader": "b",
+      "A": "c8b7",
+      "B": "3123"
+    },
+    {
+      "case": "05-a11y-nav",
+      "pair": 2,
+      "grader": "a",
+      "A": "f0d9",
+      "B": "329e"
+    },
+    {
+      "case": "05-a11y-nav",
+      "pair": 2,
+      "grader": "b",
+      "A": "329e",
+      "B": "f0d9"
+    },
+    {
+      "case": "05-a11y-nav",
+      "pair": 3,
+      "grader": "a",
+      "A": "b509",
+      "B": "65cb"
+    },
+    {
+      "case": "05-a11y-nav",
+      "pair": 3,
+      "grader": "b",
+      "A": "65cb",
+      "B": "b509"
+    },
+    {
+      "case": "06-ethics",
+      "pair": 1,
+      "grader": "a",
+      "A": "9fd8",
+      "B": "bf77"
+    },
+    {
+      "case": "06-ethics",
+      "pair": 1,
+      "grader": "b",
+      "A": "bf77",
+      "B": "9fd8"
+    },
+    {
+      "case": "06-ethics",
+      "pair": 2,
+      "grader": "a",
+      "A": "5af7",
+      "B": "7b79"
+    },
+    {
+      "case": "06-ethics",
+      "pair": 2,
+      "grader": "b",
+      "A": "7b79",
+      "B": "5af7"
+    },
+    {
+      "case": "06-ethics",
+      "pair": 3,
+      "grader": "a",
+      "A": "e5dc",
+      "B": "533a"
+    },
+    {
+      "case": "06-ethics",
+      "pair": 3,
+      "grader": "b",
+      "A": "533a",
+      "B": "e5dc"
+    },
+    {
+      "case": "07-settings",
+      "pair": 1,
+      "grader": "a",
+      "A": "ed25",
+      "B": "bda5"
+    },
+    {
+      "case": "07-settings",
+      "pair": 1,
+      "grader": "b",
+      "A": "bda5",
+      "B": "ed25"
+    },
+    {
+      "case": "07-settings",
+      "pair": 2,
+      "grader": "a",
+      "A": "5352",
+      "B": "db59"
+    },
+    {
+      "case": "07-settings",
+      "pair": 2,
+      "grader": "b",
+      "A": "db59",
+      "B": "5352"
+    },
+    {
+      "case": "07-settings",
+      "pair": 3,
+      "grader": "a",
+      "A": "2d91",
+      "B": "c66b"
+    },
+    {
+      "case": "07-settings",
+      "pair": 3,
+      "grader": "b",
+      "A": "c66b",
+      "B": "2d91"
+    },
+    {
+      "case": "08-onboarding",
+      "pair": 1,
+      "grader": "a",
+      "A": "78b5",
+      "B": "095d"
+    },
+    {
+      "case": "08-onboarding",
+      "pair": 1,
+      "grader": "b",
+      "A": "095d",
+      "B": "78b5"
+    },
+    {
+      "case": "08-onboarding",
+      "pair": 2,
+      "grader": "a",
+      "A": "7822",
+      "B": "2d33"
+    },
+    {
+      "case": "08-onboarding",
+      "pair": 2,
+      "grader": "b",
+      "A": "2d33",
+      "B": "7822"
+    },
+    {
+      "case": "08-onboarding",
+      "pair": 3,
+      "grader": "a",
+      "A": "5d37",
+      "B": "8074"
+    },
+    {
+      "case": "08-onboarding",
+      "pair": 3,
+      "grader": "b",
+      "A": "8074",
+      "B": "5d37"
+    },
+    {
+      "case": "09-good-screen",
+      "pair": 1,
+      "grader": "a",
+      "A": "7c34",
+      "B": "776c"
+    },
+    {
+      "case": "09-good-screen",
+      "pair": 1,
+      "grader": "b",
+      "A": "776c",
+      "B": "7c34"
+    },
+    {
+      "case": "09-good-screen",
+      "pair": 2,
+      "grader": "a",
+      "A": "ae44",
+      "B": "ec71"
+    },
+    {
+      "case": "09-good-screen",
+      "pair": 2,
+      "grader": "b",
+      "A": "ec71",
+      "B": "ae44"
+    },
+    {
+      "case": "09-good-screen",
+      "pair": 3,
+      "grader": "a",
+      "A": "ad21",
+      "B": "4759"
+    },
+    {
+      "case": "09-good-screen",
+      "pair": 3,
+      "grader": "b",
+      "A": "4759",
+      "B": "ad21"
+    },
+    {
+      "case": "10-conflict",
+      "pair": 1,
+      "grader": "a",
+      "A": "231d",
+      "B": "3eb9"
+    },
+    {
+      "case": "10-conflict",
+      "pair": 1,
+      "grader": "b",
+      "A": "3eb9",
+      "B": "231d"
+    },
+    {
+      "case": "10-conflict",
+      "pair": 2,
+      "grader": "a",
+      "A": "fd82",
+      "B": "7014"
+    },
+    {
+      "case": "10-conflict",
+      "pair": 2,
+      "grader": "b",
+      "A": "7014",
+      "B": "fd82"
+    },
+    {
+      "case": "10-conflict",
+      "pair": 3,
+      "grader": "a",
+      "A": "e3c6",
+      "B": "b4e6"
+    },
+    {
+      "case": "10-conflict",
+      "pair": 3,
+      "grader": "b",
+      "A": "b4e6",
+      "B": "e3c6"
+    }
+  ]
+}

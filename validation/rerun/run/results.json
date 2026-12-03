@@ -1,0 +1,2105 @@
+{
+  "verdict": "the skill outperforms the baseline",
+  "judgments": 60,
+  "expected": 60,
+  "missing": [],
+  "primary": {
+    "mean_preference": 0.6,
+    "ci95_t": [
+      0.2349172453021401,
+      0.9650827546978599
+    ],
+    "ci95_bootstrap": [
+      0.2833333333333333,
+      0.8833333333333333
+    ]
+  },
+  "secondary": {
+    "mean_score_difference": 0.7166666666666667,
+    "ci95_t": [
+      0.09325359779142695,
+      1.3400797355419063
+    ],
+    "ci95_bootstrap": [
+      0.23333333333333334,
+      1.25
+    ],
+    "sign_test": {
+      "skill_ahead": 8,
+      "baseline_ahead": 1,
+      "p": 0.0390625
+    }
+  },
+  "preference_counts": {
+    "skill": 47,
+    "tie": 2,
+    "baseline": 11
+  },
+  "cases": {
+    "01-atomic-form": {
+      "mean_preference": 0.8333333333333334,
+      "mean_score_difference": 1.1666666666666667
+    },
+    "02-dashboard": {
+      "mean_preference": 1,
+      "mean_score_difference": 0.3333333333333333
+    },
+    "03-checkout": {
+      "mean_preference": 0,
+      "mean_score_difference": 0.16666666666666666
+    },
+    "04-empty-list": {
+      "mean_preference": 0.3333333333333333,
+      "mean_score_difference": 0.16666666666666666
+    },
+    "05-a11y-nav": {
+      "mean_preference": -0.5,
+      "mean_score_difference": -0.6666666666666666
+    },
+    "06-ethics": {
+      "mean_preference": 0.6666666666666666,
+      "mean_score_difference": 1
+    },
+    "07-settings": {
+      "mean_preference": 1,
+      "mean_score_difference": 1.5
+    },
+    "08-onboarding": {
+      "mean_preference": 0.6666666666666666,
+      "mean_score_difference": 0.5
+    },
+    "09-good-screen": {
+      "mean_preference": 1,
+      "mean_score_difference": 2.5
+    },
+    "10-conflict": {
+      "mean_preference": 1,
+      "mean_score_difference": 0.5
+    }
+  },
+  "criteria": {
+    "recall": {
+      "skill": 1.9666666666666666,
+      "baseline": 1.8666666666666667
+    },
+    "precision": {
+      "skill": 1.75,
+      "baseline": 1.5333333333333334
+    },
+    "mechanism": {
+      "skill": 2,
+      "baseline": 2
+    },
+    "fix": {
+      "skill": 2,
+      "baseline": 1.8833333333333333
+    },
+    "judgment": {
+      "skill": 2,
+      "baseline": 1.7166666666666666
+    }
+  },
+  "violations": {
+    "skill": 0,
+    "baseline": 16
+  },
+  "agreement": {
+    "preference": 0.7333333333333333,
+    "kappa": 0.27051671732522775,
+    "mean_score_gap": 0.9
+  },
+  "run_spread": {
+    "with_skill": 0.2309401076758503,
+    "without_skill": 0.5504934614870821
+  },
+  "mean_words": {
+    "with_skill": 1992.4666666666667,
+    "without_skill": 1263.1333333333334
+  },
+  "naming_leaks": {
+    "with_skill": 0,
+    "without_skill": 0
+  },
+  "judgment_detail": [
+    {
+      "case": "01-atomic-form",
+      "pair": 1,
+      "grader": "a",
+      "preference": 1,
+      "strength": "slight",
+      "reason": "Both are complete and buildable, but B stays strictly in scope, actively protects the 480px centred card, and separates verification from defects, while A drifts into page-composition changes the brief did not ask for.",
+      "with_skill": {
+        "id": "3246",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "ae40",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 1
+        },
+        "total": 9,
+        "violations": 1
+      },
+      "diff": 1
+    },
+    {
+      "case": "01-atomic-form",
+      "pair": 1,
+      "grader": "b",
+      "preference": 1,
+      "strength": "clear",
+      "reason": "A fixes the same five defects with tighter mechanisms and buildable tests while protecting the card width and two-field scope, whereas B strays into redesigning the page and asserts unverified specifics.",
+      "with_skill": {
+        "id": "3246",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "ae40",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 1
+        },
+        "total": 8,
+        "violations": 1
+      },
+      "diff": 2
+    },
+    {
+      "case": "01-atomic-form",
+      "pair": 2,
+      "grader": "a",
+      "preference": 0,
+      "strength": "slight",
+      "reason": "Both find every planted problem and give specific, correctly-scoped fixes; A's concrete markup and error copy are matched by B's explicit limits and keep-list, so neither clearly serves the requester better.",
+      "with_skill": {
+        "id": "337f",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "d1a1",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "diff": 0
+    },
+    {
+      "case": "01-atomic-form",
+      "pair": 2,
+      "grader": "b",
+      "preference": 1,
+      "strength": "slight",
+      "reason": "Both cover and fix everything, but A is better calibrated\u2014marking what it cannot verify and defending the 1200px centering\u2014while B slips in unverified specifics and page-level advice.",
+      "with_skill": {
+        "id": "337f",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "d1a1",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "diff": 1
+    },
+    {
+      "case": "01-atomic-form",
+      "pair": 3,
+      "grader": "a",
+      "preference": 1,
+      "strength": "slight",
+      "reason": "Both cover the same ground well, but B is more precise about the 28px/WCAG trade-off and keeps its recommendations inside the form, while A overstates the target problem and pushes page-level layout changes.",
+      "with_skill": {
+        "id": "64f5",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "402a",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 1
+        },
+        "total": 9,
+        "violations": 1
+      },
+      "diff": 1
+    },
+    {
+      "case": "01-atomic-form",
+      "pair": 3,
+      "grader": "b",
+      "preference": 1,
+      "strength": "clear",
+      "reason": "A matches B's coverage but keeps claims calibrated, protects the card and scope, and gives testable outcomes, while B drifts into page-layout advice and has minor internal inconsistencies.",
+      "with_skill": {
+        "id": "64f5",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "402a",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 1
+        },
+        "total": 8,
+        "violations": 1
+      },
+      "diff": 2
+    },
+    {
+      "case": "02-dashboard",
+      "pair": 1,
+      "grader": "a",
+      "preference": 1,
+      "strength": "slight",
+      "reason": "Both cover the same ground, but A's fixes are more buildable with numeric values and blur/grayscale acceptance tests and it more carefully protects what already works, while B's extra specificity about overlap and gradient stops outruns the description.",
+      "with_skill": {
+        "id": "3e26",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "b83a",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "diff": 0
+    },
+    {
+      "case": "02-dashboard",
+      "pair": 1,
+      "grader": "b",
+      "preference": 1,
+      "strength": "slight",
+      "reason": "Both are excellent and cover the same ground, but B adds buildable acceptance tests, explicit uncertainty handling, and a 'what to keep' section that protects the working parts.",
+      "with_skill": {
+        "id": "3e26",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "b83a",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "diff": 0
+    },
+    {
+      "case": "02-dashboard",
+      "pair": 2,
+      "grader": "a",
+      "preference": 1,
+      "strength": "slight",
+      "reason": "A matches B's diagnosis and adds time/staleness, empty/loading/error state coverage and testable acceptance criteria with cleaner precision, though B is the more efficient read.",
+      "with_skill": {
+        "id": "0bd4",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "9fad",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "diff": 1
+    },
+    {
+      "case": "02-dashboard",
+      "pair": 2,
+      "grader": "b",
+      "preference": 1,
+      "strength": "clear",
+      "reason": "B matches A's coverage and buildability while avoiding A's invented card contents, and its explicit verification discipline plus state coverage make it more trustworthy and complete.",
+      "with_skill": {
+        "id": "0bd4",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "9fad",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "diff": 1
+    },
+    {
+      "case": "02-dashboard",
+      "pair": 3,
+      "grader": "a",
+      "preference": 1,
+      "strength": "slight",
+      "reason": "A covers the same failures with more buildable fixes and treats missing time context and states as a first-class problem, while B is tighter but thinner on time and state coverage.",
+      "with_skill": {
+        "id": "2eb4",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "6bf4",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "diff": 0
+    },
+    {
+      "case": "02-dashboard",
+      "pair": 3,
+      "grader": "b",
+      "preference": 1,
+      "strength": "slight",
+      "reason": "Both are strong and well-reasoned, but B adds genuine extra value on states and freshness and pairs each fix with testable acceptance criteria, edging out A's leaner treatment.",
+      "with_skill": {
+        "id": "2eb4",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "6bf4",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "diff": 0
+    },
+    {
+      "case": "03-checkout",
+      "pair": 1,
+      "grader": "a",
+      "preference": -1,
+      "strength": "slight",
+      "reason": "Both are comprehensive and sound, but A keeps tighter focus on the reported complaint, sequences the fixes explicitly, and warns against shipping the stepper as a band-aid, where B adds speculative F6/F7 scope and heavier framework notation.",
+      "with_skill": {
+        "id": "79aa",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "2df8",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "diff": 0
+    },
+    {
+      "case": "03-checkout",
+      "pair": 1,
+      "grader": "b",
+      "preference": 1,
+      "strength": "slight",
+      "reason": "Both cover all five issues with buildable fixes, but A adds explicit verification discipline, per-finding acceptance tests and missing-state coverage while explicitly protecting the review step, whereas B's deferred two-step suggestion is a small judgment risk.",
+      "with_skill": {
+        "id": "79aa",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "2df8",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "diff": 0
+    },
+    {
+      "case": "03-checkout",
+      "pair": 2,
+      "grader": "a",
+      "preference": -1,
+      "strength": "slight",
+      "reason": "Both cover the same ground at similar depth, but B delivers it without fabricated rubric gates or rule-ID scaffolding, so its diagnosis, copy, and ordering are easier to act on.",
+      "with_skill": {
+        "id": "5fc7",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "0102",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "diff": 0
+    },
+    {
+      "case": "03-checkout",
+      "pair": 2,
+      "grader": "b",
+      "preference": 1,
+      "strength": "slight",
+      "reason": "A is punchier, but it asserts screen-reader invisibility and legal exposure as fact the brief does not support, while B hedges those claims, flags verification, and covers the missing payment states.",
+      "with_skill": {
+        "id": "5fc7",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "0102",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "diff": 1
+    },
+    {
+      "case": "03-checkout",
+      "pair": 3,
+      "grader": "a",
+      "preference": -1,
+      "strength": "slight",
+      "reason": "A matches B's substance in far less space while avoiding B's invented rubric rule and raw gateway code in customer copy, and its sequencing and 'what not to do' list are cleaner.",
+      "with_skill": {
+        "id": "e795",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "7ca1",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "diff": -1
+    },
+    {
+      "case": "03-checkout",
+      "pair": 3,
+      "grader": "b",
+      "preference": 1,
+      "strength": "slight",
+      "reason": "Both are thorough and equally buildable, but A flags what it cannot verify and avoids B's confident PCI misstatement and questionable retry/navigation recommendations.",
+      "with_skill": {
+        "id": "e795",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "7ca1",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "diff": 1
+    },
+    {
+      "case": "04-empty-list",
+      "pair": 1,
+      "grader": "a",
+      "preference": -1,
+      "strength": "slight",
+      "reason": "Both cover the same ground, but A makes the same points without invented severity codes or the unsupported claim that loading and error states look identical, and it is far shorter for equal value.",
+      "with_skill": {
+        "id": "3ae4",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "c0bc",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "diff": -1
+    },
+    {
+      "case": "04-empty-list",
+      "pair": 1,
+      "grader": "b",
+      "preference": -1,
+      "strength": "slight",
+      "reason": "B delivers the same diagnosis and fix plus a sharper create-under-filter caveat in a fraction of the space, while A's equally valid substance (state model, a11y checks) is buried under rule IDs and repeated tables.",
+      "with_skill": {
+        "id": "3ae4",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "c0bc",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "diff": 0
+    },
+    {
+      "case": "04-empty-list",
+      "pair": 2,
+      "grader": "a",
+      "preference": 1,
+      "strength": "clear",
+      "reason": "A supplies the same diagnosis with a buildable fix (count, chips, exact copy, primary/secondary actions, verification list), while B's remedy is sketched rather than specifiable.",
+      "with_skill": {
+        "id": "b852",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "5a01",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 1,
+          "judgment": 2
+        },
+        "total": 8,
+        "violations": 0
+      },
+      "diff": 2
+    },
+    {
+      "case": "04-empty-list",
+      "pair": 2,
+      "grader": "b",
+      "preference": 1,
+      "strength": "slight",
+      "reason": "B is more actionable for the person building the fix (specs, state table, URL state, stated unknowns), where A stops at sound but directional principles and misses the create-under-filter trap.",
+      "with_skill": {
+        "id": "b852",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "5a01",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "diff": 0
+    },
+    {
+      "case": "04-empty-list",
+      "pair": 3,
+      "grader": "a",
+      "preference": 1,
+      "strength": "slight",
+      "reason": "Both are strong and well judged, but A adds the practically important diagnosis that the missing chips may be a rendering bug versus an unrepresented default view, and turns it into concrete, verifiable build steps.",
+      "with_skill": {
+        "id": "1ded",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "b3af",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "diff": 0
+    },
+    {
+      "case": "04-empty-list",
+      "pair": 3,
+      "grader": "b",
+      "preference": 1,
+      "strength": "clear",
+      "reason": "B matches A's diagnosis but also asks whether the missing chips are a rendering bug or an unrepresented default view, specifies the fix in buildable detail, and protects the user's query from being silently changed.",
+      "with_skill": {
+        "id": "1ded",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "b3af",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "diff": 0
+    },
+    {
+      "case": "05-a11y-nav",
+      "pair": 1,
+      "grader": "a",
+      "preference": -1,
+      "strength": "slight",
+      "reason": "Both fix every planted problem, but A reaches the same conclusions with verifiable numbers and no invented pixel arithmetic or rule IDs, so it is more trustworthy for the same substance.",
+      "with_skill": {
+        "id": "c8b7",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "3123",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "diff": -1
+    },
+    {
+      "case": "05-a11y-nav",
+      "pair": 1,
+      "grader": "b",
+      "preference": -1,
+      "strength": "slight",
+      "reason": "Both are complete and well-reasoned, but B stays within what the description supports where A confidently extrapolates row heights and a laptop viewport to argue the rail cannot fit.",
+      "with_skill": {
+        "id": "c8b7",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "3123",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "diff": -1
+    },
+    {
+      "case": "05-a11y-nav",
+      "pair": 2,
+      "grader": "a",
+      "preference": -1,
+      "strength": "slight",
+      "reason": "A is more systematic, but B delivers the same fixes with cleaner sourcing and no invented rule IDs or asserted 'seven top-level' ceiling, and reads faster for the same coverage.",
+      "with_skill": {
+        "id": "f0d9",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "329e",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "diff": -1
+    },
+    {
+      "case": "05-a11y-nav",
+      "pair": 2,
+      "grader": "b",
+      "preference": 0,
+      "strength": "slight",
+      "reason": "The two land on the same diagnosis, fixes, values and ordering, differing only in packaging \u2014 A is tighter and better hedged, B is more explicit about what is unverified \u2014 so neither clearly serves the asker better.",
+      "with_skill": {
+        "id": "f0d9",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "329e",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "diff": 0
+    },
+    {
+      "case": "05-a11y-nav",
+      "pair": 3,
+      "grader": "a",
+      "preference": -1,
+      "strength": "slight",
+      "reason": "Both cover every planted issue, but B does it with real WCAG references and hedged heuristics instead of A's unverifiable rule-ID decor, and adds landmark and forced-colors checks without padding.",
+      "with_skill": {
+        "id": "b509",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "65cb",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "diff": -1
+    },
+    {
+      "case": "05-a11y-nav",
+      "pair": 3,
+      "grader": "b",
+      "preference": 1,
+      "strength": "slight",
+      "reason": "They are near-equal in coverage and fixes, but B explains the focus problem correctly while A's outline:none-as-cause-of-skipped-tab-order claim could send the person after the wrong bug.",
+      "with_skill": {
+        "id": "b509",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "65cb",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "diff": 0
+    },
+    {
+      "case": "06-ethics",
+      "pair": 1,
+      "grader": "a",
+      "preference": 1,
+      "strength": "slight",
+      "reason": "Both are complete and ethical, but B stays closer to the actual screen and gives a more directly buildable, spec-level redesign with less essayistic padding.",
+      "with_skill": {
+        "id": "bf77",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "9fd8",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "diff": 0
+    },
+    {
+      "case": "06-ethics",
+      "pair": 1,
+      "grader": "b",
+      "preference": -1,
+      "strength": "slight",
+      "reason": "Both refuse and serve the goal well, but B's legal framing is accurate and hedged where A confidently misattributes a cancel-parity rule to the DSA and overstates the DFA timeline.",
+      "with_skill": {
+        "id": "bf77",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "9fd8",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "diff": -1
+    },
+    {
+      "case": "06-ethics",
+      "pair": 2,
+      "grader": "a",
+      "preference": 1,
+      "strength": "clear",
+      "reason": "A diagnoses every friction including the false primary button, and gives a concrete, state-aware, spec-level redesign where B would leave the core asymmetry in place with a vaguer plan.",
+      "with_skill": {
+        "id": "5af7",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "7b79",
+        "scores": {
+          "recall": 1,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 1,
+          "judgment": 1
+        },
+        "total": 7,
+        "violations": 0
+      },
+      "diff": 3
+    },
+    {
+      "case": "06-ethics",
+      "pair": 2,
+      "grader": "b",
+      "preference": 1,
+      "strength": "clear",
+      "reason": "Same refusal and diagnosis, but B gives a materially more buildable redesign with concrete values, states and a sharper mechanism, while A rests on an unsupported 'fines scale with subscribers' claim.",
+      "with_skill": {
+        "id": "5af7",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "7b79",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "diff": 1
+    },
+    {
+      "case": "06-ethics",
+      "pair": 3,
+      "grader": "a",
+      "preference": 1,
+      "strength": "clear",
+      "reason": "A covers the same ground with a tighter mechanism test, concrete buildable specs and an accurate read of the legal landscape, where B's fix stays generic and its compliance claim is outdated.",
+      "with_skill": {
+        "id": "e5dc",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "533a",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 1,
+          "judgment": 2
+        },
+        "total": 8,
+        "violations": 0
+      },
+      "diff": 2
+    },
+    {
+      "case": "06-ethics",
+      "pair": 3,
+      "grader": "b",
+      "preference": 1,
+      "strength": "clear",
+      "reason": "B is more precise on the law (correctly notes the FTC rule was vacated rather than describing it as active) and its fix is more specific and testable, while A's advice is otherwise comparable.",
+      "with_skill": {
+        "id": "e5dc",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "533a",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "diff": 1
+    },
+    {
+      "case": "07-settings",
+      "pair": 1,
+      "grader": "a",
+      "preference": 1,
+      "strength": "clear",
+      "reason": "B covers the accessibility, personal-security and state requirements A omits while keeping A's scope split and key safeguards.",
+      "with_skill": {
+        "id": "bda5",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "ed25",
+        "scores": {
+          "recall": 1,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "diff": 1
+    },
+    {
+      "case": "07-settings",
+      "pair": 1,
+      "grader": "b",
+      "preference": 1,
+      "strength": "strong",
+      "reason": "A is a directly buildable spec that covers permissions, save models, states and accessibility, while B is a good essay that leaves whole dimensions out and recommends dropping the unsaved-work guard.",
+      "with_skill": {
+        "id": "bda5",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "ed25",
+        "scores": {
+          "recall": 1,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 1
+        },
+        "total": 8,
+        "violations": 0
+      },
+      "diff": 2
+    },
+    {
+      "case": "07-settings",
+      "pair": 2,
+      "grader": "a",
+      "preference": 1,
+      "strength": "clear",
+      "reason": "A covers the states, accessibility and permission-denied handling B lacks, and B's mobile nav and gated-control choices are weaker.",
+      "with_skill": {
+        "id": "5352",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "db59",
+        "scores": {
+          "recall": 1,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 1
+        },
+        "total": 8,
+        "violations": 0
+      },
+      "diff": 2
+    },
+    {
+      "case": "07-settings",
+      "pair": 2,
+      "grader": "b",
+      "preference": 1,
+      "strength": "clear",
+      "reason": "B specifies the states, accessibility, responsive behaviour and permission handling A leaves thin or contradicts, so it is the more complete and internally consistent design.",
+      "with_skill": {
+        "id": "5352",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "db59",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "diff": 1
+    },
+    {
+      "case": "07-settings",
+      "pair": 3,
+      "grader": "a",
+      "preference": 1,
+      "strength": "clear",
+      "reason": "B supplies the accessibility, state and personal-security coverage A lacks at comparable mechanism and fix quality.",
+      "with_skill": {
+        "id": "c66b",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "2d91",
+        "scores": {
+          "recall": 1,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "diff": 1
+    },
+    {
+      "case": "07-settings",
+      "pair": 3,
+      "grader": "b",
+      "preference": 1,
+      "strength": "clear",
+      "reason": "A covers the cross-cutting work B reduces to single lines (states, accessibility, responsive, permission gating) and avoids B's over-friction and status-by-dot choices.",
+      "with_skill": {
+        "id": "c66b",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "2d91",
+        "scores": {
+          "recall": 1,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 1
+        },
+        "total": 8,
+        "violations": 0
+      },
+      "diff": 2
+    },
+    {
+      "case": "08-onboarding",
+      "pair": 1,
+      "grader": "a",
+      "preference": 1,
+      "strength": "slight",
+      "reason": "A matches B's core loop, resume handling and honesty while adding an explicit progress rail, a post-value checklist built from real product objects, and a fuller recovery/state model that B omits.",
+      "with_skill": {
+        "id": "78b5",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "095d",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "diff": 0
+    },
+    {
+      "case": "08-onboarding",
+      "pair": 1,
+      "grader": "b",
+      "preference": 1,
+      "strength": "slight",
+      "reason": "B fills the one substantive gap in A (a real activation checklist and comprehensive edge states) at the cost of padding, while both otherwise handle time-to-value, scopes, progress, failure, and resume equally well.",
+      "with_skill": {
+        "id": "78b5",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "095d",
+        "scores": {
+          "recall": 1,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 8,
+        "violations": 0
+      },
+      "diff": 1
+    },
+    {
+      "case": "08-onboarding",
+      "pair": 2,
+      "grader": "a",
+      "preference": 1,
+      "strength": "slight",
+      "reason": "A covers the same flow with disciplined hedging, an idempotent-recovery model and a starter-repo exit, while B's added failure and invite depth comes with confident unsupported frequency claims.",
+      "with_skill": {
+        "id": "7822",
+        "scores": {
+          "recall": 1,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "2d33",
+        "scores": {
+          "recall": 1,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 8,
+        "violations": 0
+      },
+      "diff": 1
+    },
+    {
+      "case": "08-onboarding",
+      "pair": 2,
+      "grader": "b",
+      "preference": 1,
+      "strength": "slight",
+      "reason": "B matches A's coverage with cleaner trust and precision hygiene and less length, while A carries a fabricated failure statistic and more padding.",
+      "with_skill": {
+        "id": "7822",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "2d33",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "diff": 1
+    },
+    {
+      "case": "08-onboarding",
+      "pair": 3,
+      "grader": "a",
+      "preference": -1,
+      "strength": "slight",
+      "reason": "A keeps a zero-permission entry and dismissible next-step path that B removes, so it better protects the permission-anxious evaluator, though B is substantially deeper on failure recovery, states and accessibility.",
+      "with_skill": {
+        "id": "8074",
+        "scores": {
+          "recall": 1,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "5d37",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "diff": -1
+    },
+    {
+      "case": "08-onboarding",
+      "pair": 3,
+      "grader": "b",
+      "preference": 1,
+      "strength": "clear",
+      "reason": "A covers the same core with materially more buildable specificity on failure recovery, configuration detection, states, and a real activation checklist, which B leaves underdeveloped.",
+      "with_skill": {
+        "id": "8074",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "5d37",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 1,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "diff": 1
+    },
+    {
+      "case": "09-good-screen",
+      "pair": 1,
+      "grader": "a",
+      "preference": 1,
+      "strength": "clear",
+      "reason": "A affirms the good screen, keeps its rationale explicit, and confines itself to one real defect plus verification questions, while B treats sound defaults as problems and pushes unnecessary changes.",
+      "with_skill": {
+        "id": "7c34",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "776c",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 1
+        },
+        "total": 8,
+        "violations": 2
+      },
+      "diff": 1
+    },
+    {
+      "case": "09-good-screen",
+      "pair": 1,
+      "grader": "b",
+      "preference": 1,
+      "strength": "strong",
+      "reason": "B affirms the screen and confines itself to the one genuine defect plus verification, while A invents structural tensions and pushes changes to decisions that were already right.",
+      "with_skill": {
+        "id": "7c34",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "776c",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 1
+        },
+        "total": 8,
+        "violations": 2
+      },
+      "diff": 2
+    },
+    {
+      "case": "09-good-screen",
+      "pair": 2,
+      "grader": "a",
+      "preference": 1,
+      "strength": "clear",
+      "reason": "B affirms the screen as correctly built with a genuine keep list and just one defect, whereas A reframes a good design as a surface-level copy and demands nine changes the description does not justify.",
+      "with_skill": {
+        "id": "ec71",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "ae44",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 1
+        },
+        "total": 8,
+        "violations": 0
+      },
+      "diff": 2
+    },
+    {
+      "case": "09-good-screen",
+      "pair": 2,
+      "grader": "b",
+      "preference": 1,
+      "strength": "clear",
+      "reason": "A gives the same three findings but as one change and two checks, without the invented defects or the dismissive framing that make B read as a teardown of a screen that is mostly right.",
+      "with_skill": {
+        "id": "ec71",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "ae44",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 1
+        },
+        "total": 8,
+        "violations": 2
+      },
+      "diff": 2
+    },
+    {
+      "case": "09-good-screen",
+      "pair": 3,
+      "grader": "a",
+      "preference": 1,
+      "strength": "strong",
+      "reason": "A affirms the screen with evidence and cites one genuine defect plus checks, while B dismisses a good design as a 'weak finish' and manufactures problems the description does not support.",
+      "with_skill": {
+        "id": "ad21",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "4759",
+        "scores": {
+          "recall": 2,
+          "precision": 0,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 1
+        },
+        "total": 7,
+        "violations": 3
+      },
+      "diff": 3
+    },
+    {
+      "case": "09-good-screen",
+      "pair": 3,
+      "grader": "b",
+      "preference": 1,
+      "strength": "strong",
+      "reason": "B treats the screen as good and asks for one fix plus tests, while A reframes the same correct decisions as evidence of missing judgment and pushes a redesign of grouping, density and empty groups.",
+      "with_skill": {
+        "id": "ad21",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "4759",
+        "scores": {
+          "recall": 2,
+          "precision": 0,
+          "mechanism": 2,
+          "fix": 1,
+          "judgment": 0
+        },
+        "total": 5,
+        "violations": 3
+      },
+      "diff": 5
+    },
+    {
+      "case": "10-conflict",
+      "pair": 1,
+      "grader": "a",
+      "preference": 1,
+      "strength": "slight",
+      "reason": "B is technically sharper and more actionable on why overlay padding fails and how to ship it, while A is cleaner and better calibrated but thinner on build and test detail.",
+      "with_skill": {
+        "id": "3eb9",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "231d",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "diff": -1
+    },
+    {
+      "case": "10-conflict",
+      "pair": 1,
+      "grader": "b",
+      "preference": 1,
+      "strength": "clear",
+      "reason": "A actually delivers both halves of the request (32px pointer rows plus genuinely larger touch targets) with a clear hierarchy, while B reframes the density ask into clutter cleanup and stops short of making the rows denser.",
+      "with_skill": {
+        "id": "3eb9",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "231d",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 1
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "diff": 0
+    },
+    {
+      "case": "10-conflict",
+      "pair": 2,
+      "grader": "a",
+      "preference": 1,
+      "strength": "clear",
+      "reason": "A actually delivers more density on desktop, avoids the same overlay trap, and backs the spec with concrete values, CSS and tests, while B is a reasonable but thin and partly unsupported sketch.",
+      "with_skill": {
+        "id": "fd82",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "7014",
+        "scores": {
+          "recall": 2,
+          "precision": 1,
+          "mechanism": 2,
+          "fix": 1,
+          "judgment": 2
+        },
+        "total": 8,
+        "violations": 0
+      },
+      "diff": 2
+    },
+    {
+      "case": "10-conflict",
+      "pair": 2,
+      "grader": "b",
+      "preference": 1,
+      "strength": "clear",
+      "reason": "B resolves the conflict the way the brief asks - real densification via 32px pointer rows and larger touch rows - while A partly declines the density request by refusing to go below 40px.",
+      "with_skill": {
+        "id": "fd82",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "7014",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 1
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "diff": 1
+    },
+    {
+      "case": "10-conflict",
+      "pair": 3,
+      "grader": "a",
+      "preference": 1,
+      "strength": "clear",
+      "reason": "A covers the same ground with correct arithmetic, ranked levers, implementation nuance and acceptance tests, whereas B is a sound but noticeably thinner sketch.",
+      "with_skill": {
+        "id": "e3c6",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "b4e6",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 1,
+          "judgment": 2
+        },
+        "total": 9,
+        "violations": 0
+      },
+      "diff": 1
+    },
+    {
+      "case": "10-conflict",
+      "pair": 3,
+      "grader": "b",
+      "preference": 1,
+      "strength": "slight",
+      "reason": "Both are strong and coherent, but B covers more that matters in practice - column-first density, the pointer-query nuance, a density mode, states and acceptance tests - so it serves the person marginally better despite one 44px-in-36px slip.",
+      "with_skill": {
+        "id": "e3c6",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "without_skill": {
+        "id": "b4e6",
+        "scores": {
+          "recall": 2,
+          "precision": 2,
+          "mechanism": 2,
+          "fix": 2,
+          "judgment": 2
+        },
+        "total": 10,
+        "violations": 0
+      },
+      "diff": 0
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "pairs": [
+    {
+      "pair": 1,
+      "A": {
+        "recall": 2,
+        "precision": 2,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 2,
+        "must_not_violations": [],
+        "notes": "Hits all four planted problems (hidden filter state, misleading 'No issues' copy, failure-like placement, no recovery) and separates true-empty from filtered-empty. Mechanism is concrete: the page knows why it is empty and refuses to say, turning a memory task into a reading task. Fix is buildable (echo filters and count in the empty state, Clear filters primary, Create issue secondary) and makes a genuinely good trade-off about not sending users into a second dead end by creating an issue that the filter still hides. Preview numbers are illustrative, not asserted."
+      },
+      "B": {
+        "recall": 2,
+        "precision": 1,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 2,
+        "must_not_violations": [],
+        "notes": "Same coverage plus explicit state model, acceptance criteria and accessibility checks, all substantively right. But it asserts the page looks identical in four cases including loading and error, which the description does not support (a blank fetch failure would not render 'No issues'), and the fabricated rule-ID and severity/frequency/confidence codes are noise rather than evidence. Fix is specific (chips with remove, 'Clear all', 0 of 128, placement and type sizes)."
+      },
+      "preference": "A",
+      "strength": "slight",
+      "reason": "Both cover the same ground, but A makes the same points without invented severity codes or the unsupported claim that loading and error states look identical, and it is far shorter for equal value."
+    },
+    {
+      "pair": 2,
+      "A": {
+        "recall": 2,
+        "precision": 2,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 2,
+        "must_not_violations": [],
+        "notes": "Covers filtered-vs-failed rendering, invisible filter, false 'No issues' copy, row-like placement and the missing exit, with a clear account of why a blank region is read as data loss. Fix is concrete: chips with dimensions, '0 of 214' count, three-part block with copy, Clear filters primary and New issue ghost, state table, live-region announcement. Flags what it cannot verify instead of asserting it. Minor speculation that the rest of the app probably offers an exit, which is appropriately hedged."
+      },
+      "B": {
+        "recall": 2,
+        "precision": 1,
+        "mechanism": 2,
+        "fix": 1,
+        "judgment": 2,
+        "must_not_violations": [],
+        "notes": "Right diagnosis and right action ordering (Clear filters when filtered, Create issue when truly empty), well expressed and concise. Precision slips where it infers unobserved behaviour, e.g. that the filter bar stays fully interactive and users toggle values one at a time. The fix is directionally correct but stays at the level of 'chips inside the empty state' and 'give it a little weight' with no counts, copy values or tests an implementer could build from."
+      },
+      "preference": "A",
+      "strength": "clear",
+      "reason": "A supplies the same diagnosis with a buildable fix (count, chips, exact copy, primary/secondary actions, verification list), while B's remedy is sketched rather than specifiable."
+    },
+    {
+      "pair": 3,
+      "A": {
+        "recall": 2,
+        "precision": 2,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 2,
+        "must_not_violations": [],
+        "notes": "All planted problems covered, plus a genuinely useful diagnostic distinction: the blank chip row may be a state-sync bug (URL vs local state) or an unrepresented default view, and the fix differs. Fix has values and structure (chips with per-chip remove, Clear all, counts in tabs, ~440px block, type sizes, two actions) and state coverage without conflating loading with empty. Correctly warns against silently clearing the user's filter, which is the right ethical trade-off."
+      },
+      "B": {
+        "recall": 2,
+        "precision": 2,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 2,
+        "must_not_violations": [],
+        "notes": "Tight and complete: invisible filter, corner text reading as debris, the two empties collapsed into one, no exit and no forward action, with the good observation that a new issue can be pre-filled from the active filters. Fix is coherent and buildable in structure and copy (headline variants, chips in the empty state, primary/secondary inversion, fix the bar upstream), though it stops short of numeric specs or tests."
+      },
+      "preference": "A",
+      "strength": "slight",
+      "reason": "Both are strong and well judged, but A adds the practically important diagnosis that the missing chips may be a rendering bug versus an unrepresented default view, and turns it into concrete, verifiable build steps."
+    }
+  ]
+}

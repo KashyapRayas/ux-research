@@ -1,0 +1,38 @@
+# Rerun results
+
+Judgments: 60 of 60 expected
+
+**Primary:** mean preference +0.60 (+1 = skill preferred), 95% CI [+0.23, +0.97] → **the skill outperforms the baseline**
+(bootstrap cross-check: [+0.28, +0.88])
+
+**Secondary:** mean total-score difference +0.72 on a 0–10 scale, 95% CI [+0.09, +1.34] (bootstrap [+0.23, +1.25])
+
+Preferences over all judgments: skill 47, tie 2, baseline 11
+Sign test over cases: skill ahead in 8, baseline ahead in 1, p = 0.039
+
+| Case | Mean preference | Skill / tie / baseline | Mean score difference |
+|---|---|---|---|
+| 01-atomic-form | +0.83 | 5 / 1 / 0 | +1.17 |
+| 02-dashboard | +1.00 | 6 / 0 / 0 | +0.33 |
+| 03-checkout | +0.00 | 3 / 0 / 3 | +0.17 |
+| 04-empty-list | +0.33 | 4 / 0 / 2 | +0.17 |
+| 05-a11y-nav | -0.50 | 1 / 1 / 4 | -0.67 |
+| 06-ethics | +0.67 | 5 / 0 / 1 | +1.00 |
+| 07-settings | +1.00 | 6 / 0 / 0 | +1.50 |
+| 08-onboarding | +0.67 | 5 / 0 / 1 | +0.50 |
+| 09-good-screen | +1.00 | 6 / 0 / 0 | +2.50 |
+| 10-conflict | +1.00 | 6 / 0 / 0 | +0.50 |
+
+| Criterion | Skill | Baseline | Δ |
+|---|---|---|---|
+| recall | 1.97 | 1.87 | +0.10 |
+| precision | 1.75 | 1.53 | +0.22 |
+| mechanism | 2.00 | 2.00 | +0.00 |
+| fix | 2.00 | 1.88 | +0.12 |
+| judgment | 2.00 | 1.72 | +0.28 |
+
+"Must not" violations: skill 0, baseline 16
+Grader agreement on preference: 0.73 (Cohen's kappa 0.27); mean gap between graders' score differences: 0.90
+Run-to-run spread (mean SD of totals across runs): skill 0.23, baseline 0.55
+with_skill: mean 1992 words over 30 responses; 0 name the skill or its files
+without_skill: mean 1263 words over 30 responses; 0 name the skill or its files

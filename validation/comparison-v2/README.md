@@ -1,6 +1,6 @@
 # Comparison v2 — Clean Rerun
 
-A rerun of the skill-vs-baseline comparison with the flaws of v1 removed. **A stricter pre-registered protocol exists in [`../rerun/PROTOCOL.md`](../rerun/PROTOCOL.md)** — three runs per condition, paired preference with confidence intervals, and `must-not` violations. This folder is a shorter execution (two runs, two graders); `../rerun/` remains the definitive design to run. **Results: [`results.md`](results.md) — 9.72 vs. 8.75 (+0.97), 10/10 preferred, six of ten within one point.**
+A rerun of the skill-vs-baseline comparison with the flaws of v1 removed. **A stricter pre-registered protocol exists in [`../rerun/PROTOCOL.md`](../rerun/PROTOCOL.md)** — three runs per condition, paired preference with confidence intervals, and `must-not` violations. This folder is a shorter execution (two runs, two graders). The pre-registered protocol in `../rerun/` has since been executed; its result (+0.60 preference, CI +0.23 to +0.97) is the definitive one. **Results: [`results.md`](results.md) — 9.72 vs. 8.75 (+0.97), 10/10 preferred, six of ten within one point.**
 
 ## Frozen before any run
 

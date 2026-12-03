@@ -1,0 +1,80 @@
+{
+  "pairs": [
+    {
+      "pair": 1,
+      "A": {
+        "recall": 2,
+        "precision": 2,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 1,
+        "must_not_violations": [
+          "Proposes a page-level redesign (split layout with product visual/testimonial, or dropping the card) in the 'Should fix' section, though it does note the 480px measure itself is fine."
+        ],
+        "notes": "Finds all six planted problems with specific mechanisms (placeholder lost mid-correction, space character unlocking the gate, autofill dead-end, colour-only error) and gives a buildable field spec, copy pass and ship checklist. Correctly notes 28px clears the WCAG 2.2 24px floor. Main blemish is the out-of-scope page-composition advice and an overbroad '8% of men can't distinguish it' phrasing."
+      },
+      "B": {
+        "recall": 2,
+        "precision": 2,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 2,
+        "must_not_violations": [],
+        "notes": "Covers all six and unifies them under one accurate root cause (state shown, never explained) with per-finding acceptance tests. Explicitly protects what works — 480px card, two fields, single column, centred card, red border as secondary channel — and separates 'verify, not assumed' items (contrast, focus) rather than asserting them. Layout-shift finding is derived and marked as such."
+      },
+      "preference": "B",
+      "strength": "slight",
+      "reason": "Both are complete and buildable, but B stays strictly in scope, actively protects the 480px centred card, and separates verification from defects, while A drifts into page-composition changes the brief did not ask for."
+    },
+    {
+      "pair": 2,
+      "A": {
+        "recall": 2,
+        "precision": 2,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 2,
+        "must_not_violations": [],
+        "notes": "All six problems, clear per-problem mechanics (autofill, tab-order skip, single-space gate, colour as sole channel), concrete HTML and error-copy table, and an explicit six-point test list that closes with 'none of them require a redesign'. Card width treated as reasonable; the split-layout idea is offered only as a take-it-or-leave-it nit."
+      },
+      "B": {
+        "recall": 2,
+        "precision": 2,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 2,
+        "must_not_violations": [],
+        "notes": "All six covered with a strong unifying frame (give the form a text layer) plus assumptions, explicit unverifiable list, state coverage and a 'what to keep' section that defends the 480px card, centring, two-field scope and absence of confirm-password. Claims about missing sign-in/terms are hedged as unverified outside the card, which is the honest treatment."
+      },
+      "preference": "tie",
+      "strength": "slight",
+      "reason": "Both find every planted problem and give specific, correctly-scoped fixes; A's concrete markup and error copy are matched by B's explicit limits and keep-list, so neither clearly serves the requester better."
+    },
+    {
+      "pair": 3,
+      "A": {
+        "recall": 2,
+        "precision": 2,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 1,
+        "must_not_violations": [
+          "Proposes page-level changes around the card ('1200px of empty page reads as unfinished' — add value/trust content or narrow to ~400px), going beyond the form itself."
+        ],
+        "notes": "Complete coverage with good mechanisms, a usable spec table and concrete error copy; NIST length-over-composition guidance is sound. Two blemishes: the out-of-scope page advice, and calling 28px 'below every reasonable target' when it does clear the WCAG 2.2 24px minimum — a claim that invites pushback from a developer."
+      },
+      "B": {
+        "recall": 2,
+        "precision": 2,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 2,
+        "must_not_violations": [],
+        "notes": "All six problems with a clean root-cause frame (identity, validity and failure are all encoded invisibly), acceptance criteria per finding, and a strong 'what to keep' that defends the 480px card, centring and two-field scope. Precisely notes 28px clears the 24px WCAG floor and is a signal/touch problem rather than a compliance failure; states its verification limits up front."
+      },
+      "preference": "B",
+      "strength": "slight",
+      "reason": "Both cover the same ground well, but B is more precise about the 28px/WCAG trade-off and keeps its recommendations inside the form, while A overstates the target problem and pushes page-level layout changes."
+    }
+  ]
+}
