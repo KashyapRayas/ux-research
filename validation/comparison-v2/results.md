@@ -92,7 +92,7 @@ Both graders were the same model with the same prompt, so this is consistency, n
 4. **One author.** The cases, the skill, the protocol, and this report were written by the same person.
 5. **Described artifacts, not live UI.** Keyboard, focus, screen reader, responsive, and performance remain Verify.
 6. **The scale saturates.** Skill mean 9.72 with several 10.0s; the rubric cannot show how much better a better answer is.
-7. **Two runs, not the planned three.** Chosen to keep the rerun near 60 agent runs; recorded here rather than hidden.
+7. **Two runs, not the planned three.** Chosen to keep the rerun near 60 agent runs; recorded here rather than hidden. A stricter pre-registered protocol in [`../rerun/PROTOCOL.md`](../rerun/PROTOCOL.md) uses three runs and paired-preference inference; it is the definitive design and has not been executed here.
 8. **One retry, and a length difference.** Case 07's first skill run failed to write; a length-capped retry produced the graded output (1,498 words, against 3,830 for run 2). The cap was applied to get a completed run, not to help or hurt the score; the graders still scored run 1 lower (9.0 vs 10.0).
 
 ---

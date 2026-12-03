@@ -151,7 +151,7 @@ A clean rerun ([`validation/comparison-v2/`](validation/comparison-v2/results.md
 | Mean | **9.72** | **8.75** | **+0.97** |
 | Cases preferred | **10** | 0 | — |
 
-Six of the ten cases were within one point. The skill did not find more defects — recall was nearly tied. Its edge was **precision** (+0.45 of 2) and **judgment** (+0.20): fewer unsupported contrast claims, less over-critique of a strong screen, better scope discipline. The first comparison (+1.60) was inflated by prompts that told the skill condition what to do; it is kept in `validation/comparison/` with a correction, but the rerun is the number to cite.
+A stricter, pre-registered protocol in `validation/rerun/` (three runs per condition, paired preference with confidence intervals) is the definitive design and has not been executed. Six of the ten cases were within one point. The skill did not find more defects — recall was nearly tied. Its edge was **precision** (+0.45 of 2) and **judgment** (+0.20): fewer unsupported contrast claims, less over-critique of a strong screen, better scope discipline. The first comparison (+1.60) was inflated by prompts that told the skill condition what to do; it is kept in `validation/comparison/` with a correction, but the rerun is the number to cite.
 ---
 
 ## The registry
