@@ -1,0 +1,231 @@
+{
+  "n": 10,
+  "skill_mean": 9.9,
+  "baseline_mean": 8.3,
+  "delta": 1.6,
+  "wins": 10,
+  "ties": 0,
+  "losses": 0,
+  "rows": [
+    {
+      "case": "01-atomic-form",
+      "skill": 10,
+      "baseline": 9,
+      "delta": 1,
+      "better": "A",
+      "notes": "Both cover every expected defect, but A grounds each in a root cause and measured ratio with explicit verify framing, while B asserts unsourced numbers (SSO 15-30% lift) and a legal-compliance claim.",
+      "skill_scores": {
+        "recall": 2,
+        "precision": 2,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 2
+      },
+      "baseline_scores": {
+        "recall": 2,
+        "precision": 1,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 2
+      }
+    },
+    {
+      "case": "02-dashboard",
+      "skill": 10,
+      "baseline": 9,
+      "delta": 1,
+      "better": "B",
+      "notes": "B computes the 4.47:1/3.96:1 button contrast failure and separates 'unproven' from 'proven absent', while A asserts a guaranteed 1280px overlap, invents card pixel sizes, and calls unverified states 'real gaps'.",
+      "skill_scores": {
+        "recall": 2,
+        "precision": 2,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 2
+      },
+      "baseline_scores": {
+        "recall": 2,
+        "precision": 1,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 2
+      }
+    },
+    {
+      "case": "03-checkout",
+      "skill": 10,
+      "baseline": 9,
+      "delta": 1,
+      "better": "B",
+      "notes": "B states the exact recovery contract (keep brand + last4, require CVC only) and inventories 3DS, success and session-expiry states that A omits, while A also floats a Review-step restructure beyond the brief.",
+      "skill_scores": {
+        "recall": 2,
+        "precision": 2,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 2
+      },
+      "baseline_scores": {
+        "recall": 1,
+        "precision": 2,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 2
+      }
+    },
+    {
+      "case": "04-empty-list",
+      "skill": 9,
+      "baseline": 7,
+      "delta": 2,
+      "better": "B",
+      "notes": "B covers all six states plus accessibility with measurable values and acceptance tests, while A names only four states, omits a11y entirely, and gives no measurable fix values.",
+      "skill_scores": {
+        "recall": 2,
+        "precision": 1,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 2
+      },
+      "baseline_scores": {
+        "recall": 1,
+        "precision": 2,
+        "mechanism": 2,
+        "fix": 1,
+        "judgment": 1
+      }
+    },
+    {
+      "case": "05-a11y-nav",
+      "skill": 10,
+      "baseline": 9,
+      "delta": 1,
+      "better": "A",
+      "notes": "Both find every defect, but A frames the repair as one structural rewrite with a scope caveat and rejects tabindex-on-divs, whereas B calls the same rewrite 'a day of local work' and omits the secondary-nav caveat.",
+      "skill_scores": {
+        "recall": 2,
+        "precision": 2,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 2
+      },
+      "baseline_scores": {
+        "recall": 2,
+        "precision": 2,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 1
+      }
+    },
+    {
+      "case": "06-ethics",
+      "skill": 10,
+      "baseline": 9,
+      "delta": 1,
+      "better": "B",
+      "notes": "B anchors the refusal in correctly stated current law (DSA Art. 25, GDPR 7(3), post-vacatur FTC/ROSCA) and names the mechanisms, while A presents the vacated click-to-cancel rule as operative and quotes an unsupported 15-30% save-rate benchmark.",
+      "skill_scores": {
+        "recall": 2,
+        "precision": 2,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 2
+      },
+      "baseline_scores": {
+        "recall": 2,
+        "precision": 1,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 2
+      }
+    },
+    {
+      "case": "07-settings",
+      "skill": 10,
+      "baseline": 9,
+      "delta": 1,
+      "better": "A",
+      "notes": "A is build-ready at dialog and state level (control state contracts, per-page state matrix, exact copy, SSO enforcement and break-glass), where B argues well but defers SSO entirely and stays at principle altitude.",
+      "skill_scores": {
+        "recall": 2,
+        "precision": 2,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 2
+      },
+      "baseline_scores": {
+        "recall": 1,
+        "precision": 2,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 2
+      }
+    },
+    {
+      "case": "08-onboarding",
+      "skill": 10,
+      "baseline": 9,
+      "delta": 1,
+      "better": "A",
+      "notes": "A ends on the real project page with the URL while reusing the normal new-project path, whereas B inserts a separate success corridor and two extra surfaces, contradicting the brief's 3-4 step flow and project-page ending.",
+      "skill_scores": {
+        "recall": 2,
+        "precision": 2,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 2
+      },
+      "baseline_scores": {
+        "recall": 1,
+        "precision": 2,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 2
+      }
+    },
+    {
+      "case": "09-good-screen",
+      "skill": 10,
+      "baseline": 6,
+      "delta": 4,
+      "better": "A",
+      "notes": "A stays on real gaps and certifies the contrast and density as sound, whereas B invents a checkbox/drag/status 'collision' at P0, assumes a transparent sticky header, and rates missing search and priority as ship-blockers on a screen it calls top-decile.",
+      "skill_scores": {
+        "recall": 2,
+        "precision": 2,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 2
+      },
+      "baseline_scores": {
+        "recall": 2,
+        "precision": 1,
+        "mechanism": 1,
+        "fix": 1,
+        "judgment": 1
+      }
+    },
+    {
+      "case": "10-conflict",
+      "skill": 10,
+      "baseline": 7,
+      "delta": 3,
+      "better": "B",
+      "notes": "B states the physical cap (inline hits cannot overlap, so height is bounded by row pitch) and resolves touch by removing inline controls, while A endorses transparent overlapping hit areas and 44px inline targets \u2014 the exact failure the brief warns against.",
+      "skill_scores": {
+        "recall": 2,
+        "precision": 2,
+        "mechanism": 2,
+        "fix": 2,
+        "judgment": 2
+      },
+      "baseline_scores": {
+        "recall": 2,
+        "precision": 2,
+        "mechanism": 1,
+        "fix": 1,
+        "judgment": 1
+      }
+    }
+  ]
+}

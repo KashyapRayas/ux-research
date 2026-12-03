@@ -38,3 +38,6 @@ venv/
 # Local agent state
 .opencode/
 .claude/
+
+# Temporary blind-grading copies
+validation/comparison/_grading/

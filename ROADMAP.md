@@ -18,7 +18,7 @@ This is an open-source experiment. The roadmap is ordered by what most improves 
 
 ## v0.2 — prove it
 
-- [ ] **Run all 10 eval cases** with a with-skill / without-skill baseline and publish a scored benchmark.
+- [x] **Run all 10 eval cases** with a with-skill / without-skill baseline and publish a scored benchmark. Result: 9.90 vs. 8.30 (+1.60), 10–0; eight of ten within one point. See `validation/comparison/`.
 - [ ] **Trigger optimization.** Test 20 realistic prompts (10 should-trigger, 10 near-miss) and tune the description for recall without false positives.
 - [ ] **Live accessibility harness.** Keyboard, focus, zoom, and screen-reader checks on a small set of reference components — not descriptions.
 - [ ] **Blind A/B critique.** Compare the skill against a strong generic design prompt on the same artifacts; grade by independent reviewers.

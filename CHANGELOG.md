@@ -26,7 +26,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   - 10 eval cases with planted defects and scoring rubric.
 - **Validation** (`validation/`):
   - Eleven independent runs: a ten-case benchmark across diagnose, critique, generate, resolve, and refuse, plus a quick-critique proportion test.
-  - Per-iteration reports and scored benchmark.
+  - Comparative benchmark: ten no-skill baseline runs, anonymized A/B, three blind graders. Skill 9.90 vs. baseline 8.30 (+1.60), 10 wins / 0 ties / 0 losses, with eight of ten cases within one point.
+  - Per-iteration reports, blind grades, and scored benchmark.
 - **Repo tooling**:
   - `install.sh` for personal, project, and OpenCode installs.
   - `scripts/check.sh` structure/frontmatter/registry checks.

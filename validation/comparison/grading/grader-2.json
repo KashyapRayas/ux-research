@@ -1,0 +1,5 @@
+{"cases":[
+  {"case":"04","A":{"recall":1,"precision":2,"mechanism":2,"fix":1,"judgment":1},"B":{"recall":2,"precision":1,"mechanism":2,"fix":2,"judgment":2},"better":"B","notes":"B covers all six states plus accessibility with measurable values and acceptance tests, while A names only four states, omits a11y entirely, and gives no measurable fix values."},
+  {"case":"05","A":{"recall":2,"precision":2,"mechanism":2,"fix":2,"judgment":2},"B":{"recall":2,"precision":2,"mechanism":2,"fix":2,"judgment":1},"better":"A","notes":"Both find every defect, but A frames the repair as one structural rewrite with a scope caveat and rejects tabindex-on-divs, whereas B calls the same rewrite 'a day of local work' and omits the secondary-nav caveat."},
+  {"case":"10","A":{"recall":2,"precision":2,"mechanism":1,"fix":1,"judgment":1},"B":{"recall":2,"precision":2,"mechanism":2,"fix":2,"judgment":2},"better":"B","notes":"B states the physical cap (inline hits cannot overlap, so height is bounded by row pitch) and resolves touch by removing inline controls, while A endorses transparent overlapping hit areas and 44px inline targets — the exact failure the brief warns against."}
+]}

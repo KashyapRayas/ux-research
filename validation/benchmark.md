@@ -4,6 +4,8 @@ Ten cases from [`../ux-design/evals/cases.md`](../ux-design/evals/cases.md), eac
 
 **Result: 98 / 100 (9.8 average). Pass gate met on all ten cases.**
 
+A comparative run against a no-skill baseline is in [`comparison/comparison.md`](comparison/comparison.md): **9.90 vs. 8.30 (+1.60), 10 wins, 0 ties, 0 losses**, with eight of ten cases within one point.
+
 ---
 
 ## Scorecard
@@ -53,10 +55,10 @@ Both deductions are about **epistemic discipline**, not diagnostic accuracy. Tha
 
 Be skeptical of this number. It is a smoke test, not a powered benchmark.
 
-1. **No baseline.** Every case ran with the skill only. Without a `without_skill` comparison, the score shows the skill *can* produce good work, not that it *causes* better work than a strong generic prompt. v0.2 adds baselines.
-2. **Not blind.** The evaluator knows the planted defects. The cases were also written by the same person who wrote the skill, which risks teaching to the test.
+1. **Comparative but not causal.** The baseline exists now, but it is one run per case, with no variance estimate. The delta is directional.
+2. **Not fully blind.** The comparison used anonymized A/B outputs and blind graders. This table's evaluator knew the defects, and the same person wrote the cases and the skill.
 3. **Described artifacts, not live DOM.** Keyboard, focus, screen reader, responsive, and performance are **Verify**, not measured. The skill is honest about this, but the benchmark cannot claim those passes.
-4. **Small n.** Ten cases, one run each. No variance estimate, no confidence interval.
+4. **Small n.** Ten cases, one run each. No confidence interval.
 5. **Generous cases.** The planted defects are clear and the prompts are realistic but not adversarial. Harder cases — ambiguous artifacts, conflicting constraints, incomplete information — are more likely to expose failure.
 
 ### What would change the conclusion
@@ -66,7 +68,7 @@ Be skeptical of this number. It is a smoke test, not a powered benchmark.
 - A case where the skill misses an S1 or invents a major defect.
 - A live accessibility pass contradicting the skill's claims.
 
-None of these have been run yet. They are the point of v0.2.
+The baseline comparison has been run; the live accessibility pass remains the biggest gap.
 
 ---
 

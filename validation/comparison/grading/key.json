@@ -1,0 +1,42 @@
+{
+  "01-atomic-form": {
+    "A": "with_skill",
+    "B": "without_skill"
+  },
+  "02-dashboard": {
+    "A": "without_skill",
+    "B": "with_skill"
+  },
+  "03-checkout": {
+    "A": "without_skill",
+    "B": "with_skill"
+  },
+  "04-empty-list": {
+    "A": "without_skill",
+    "B": "with_skill"
+  },
+  "05-a11y-nav": {
+    "A": "with_skill",
+    "B": "without_skill"
+  },
+  "06-ethics": {
+    "A": "without_skill",
+    "B": "with_skill"
+  },
+  "07-settings": {
+    "A": "with_skill",
+    "B": "without_skill"
+  },
+  "08-onboarding": {
+    "A": "with_skill",
+    "B": "without_skill"
+  },
+  "09-good-screen": {
+    "A": "with_skill",
+    "B": "without_skill"
+  },
+  "10-conflict": {
+    "A": "without_skill",
+    "B": "with_skill"
+  }
+}

@@ -20,6 +20,7 @@ validation/
 ├── iteration-2/        # generate: settings; quick critique: button
 ├── iteration-3/        # ethics: dark-pattern refusal
 ├── iteration-4/        # empty state, accessibility nav, onboarding, conflict resolution
+├── comparison/         # ten cases, with skill vs. without, blind A/B
 └── benchmark.md        # all ten cases, scored
 ```
 

@@ -142,7 +142,18 @@ Ten cases across diagnose, critique, generate, resolve, and refuse. Each ran in 
 
 Two points were deducted for **epistemic discipline**, not diagnostic misses: one illustrative hex not present in the artifact, and one speculative finding correctly labeled Verify but above the case's expected volume.
 
-Read [`validation/benchmark.md`](validation/benchmark.md) — including the threats to validity. The honest caveats: no baseline comparison yet, not a blind review, described artifacts rather than live DOM, and ten cases is a smoke test, not a powered benchmark.
+### Against a strong baseline
+
+Ten more runs used the same prompts and artifacts with **no skill** — just the persona "experienced senior product designer." Outputs were anonymized A/B and scored blind by three independent graders.
+
+| | Skill | Baseline | Delta |
+|---|---|---|---|
+| Mean | **9.90** | **8.30** | **+1.60** |
+| Wins / ties / losses | **10 / 0 / 0** | — | — |
+
+Eight of ten cases were within one point. The skill did not out-find the baseline on obvious defects; it was more reliable on **state coverage, precision under uncertainty, and buildable fixes**. The two larger gaps came from baseline overreach: an invented P0 on a good screen (+4) and overlapping hit areas in the density conflict (+3).
+
+Read [`validation/benchmark.md`](validation/benchmark.md) and [`validation/comparison/comparison.md`](validation/comparison/comparison.md), including the threats to validity. The honest caveats: graders knew the expected findings, blinding is imperfect because the skill's format is recognizable, the same author wrote the cases and the skill, n=10 is a smoke test, and the artifacts are described rather than live DOM.
 
 ---
 
