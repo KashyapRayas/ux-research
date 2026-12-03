@@ -1,0 +1,43 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run repository checks
+        run: bash scripts/check.sh
+
+      - name: Check markdown links in top-level docs
+        run: |
+          python3 - <<'PY'
+          import re, os, sys
+          files = ["README.md", "CONTRIBUTING.md", "ROADMAP.md", "CHANGELOG.md"]
+          missing = []
+          for f in files:
+              text = open(f).read()
+              for link in re.findall(r'\]\(([^)#]+)\)', text):
+                  if link.startswith(('http://', 'https://', 'mailto:')):
+                      continue
+                  if not os.path.exists(link):
+                      missing.append(f"{f}: {link}")
+          if missing:
+              print("Broken relative links:")
+              print("\n".join(missing))
+              sys.exit(1)
+          print("Relative links OK")
+          PY

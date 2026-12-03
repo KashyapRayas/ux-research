@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work in research or a product, please cite it as below."
+title: "UX, as a Reasoning Problem: Research Library and Modular UX Skill"
+type: software
+authors:
+  - name: "Kashray"
+version: 0.1.0
+date-released: "2026-12-03"
+license: MIT
+repository-code: "https://github.com/KashyapRayas/ux-research"
+url: "https://github.com/KashyapRayas/ux-research"
+abstract: >
+  An open-source experiment in making UX reasoning testable. It combines a
+  ~67,000-word evidence-graded research library, a registry of 236 testable
+  principles across perception, cognition, components, patterns, screens,
+  flows, accessibility, and behavior, and a modular skill that lets an AI agent
+  diagnose, critique, repair, and generate interface design at any scale.
+keywords:
+  - UX
+  - UI design
+  - design research
+  - human-computer interaction
+  - accessibility
+  - design systems
+  - AI agents
+  - skill
