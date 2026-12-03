@@ -84,7 +84,7 @@ for rid, text in top:
         problems.append(f'top-25 row {rid} does not match its definition')
 undefined = set()
 for path in glob.glob('**/*.md', recursive=True):
-    if re.match(r'validation/(iteration-\d+|comparison)/', path):
+    if re.match(r'validation/(iteration-\d+|comparison|rerun/outputs)/', path):
         continue  # past outputs are kept verbatim
     for m in re.finditer(r'\b' + fam + r'-(\d{2})\b', open(path, encoding='utf-8').read()):
         rid = f'{m.group(1)}-{m.group(2)}'
@@ -148,7 +148,7 @@ echo "Markdown links"
 python3 - <<'PY' || fail=1
 import glob, os, re, sys
 broken = []
-files = glob.glob('**/*.md', recursive=True)
+files = [p for p in glob.glob('**/*.md', recursive=True) if not p.startswith('validation/rerun/outputs/')]
 for path in files:
     for link in re.findall(r'\]\(([^)\s]+)\)', open(path, encoding='utf-8').read()):
         if link.startswith(('http://', 'https://', 'mailto:', '#')):
@@ -165,7 +165,7 @@ PY
 
 echo
 echo "Validation"
-for d in validation/iteration-1 validation/iteration-2 validation/iteration-3 validation/iteration-4 validation/comparison; do
+for d in validation/iteration-1 validation/iteration-2 validation/iteration-3 validation/iteration-4 validation/comparison validation/rerun; do
   if [[ -d "$d" ]]; then ok "$d"; else bad "missing $d"; fi
 done
 
