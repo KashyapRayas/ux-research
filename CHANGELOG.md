@@ -31,7 +31,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   - `install.sh` for personal, project, and OpenCode installs.
   - `scripts/check.sh` structure/frontmatter/registry checks.
   - GitHub Actions validation workflow.
-  - MIT license (code/skill), CC BY 4.0 (research), citation metadata, contributing guide, code of conduct, roadmap.
+  - MIT license (code/skill), CC BY 4.0 (research), citation metadata, roadmap.
 
 ### Known gaps
 

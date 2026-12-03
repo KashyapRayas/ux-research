@@ -12,7 +12,7 @@ This is an open-source experiment. The roadmap is ordered by what most improves 
 - [x] 10 domain references, 5 templates, contrast checker
 - [x] 10 eval cases
 - [x] 7 validation runs (diagnose, critique, generate, quick critique, ethics)
-- [x] Repo scaffolding, licenses, contributing guide, CI
+- [x] Repo scaffolding, licenses, CI
 
 ---
 
@@ -66,12 +66,6 @@ This is an open-source experiment. The roadmap is ordered by what most improves 
 
 ---
 
-## How to influence the roadmap
+## A note on direction
 
-Open an issue with:
-
-1. The claim you think is wrong or missing.
-2. The evidence (citation, artifact, or test).
-3. The zoom level and context where it matters.
-
-Counter-evidence is more useful than agreement.
+This roadmap is a personal notebook, not a commitment. The repo is published as a snapshot: there is no issue queue, no PR process, and no maintenance promise. If you want to take it further, fork it and change what you need.

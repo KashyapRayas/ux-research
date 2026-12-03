@@ -26,7 +26,7 @@ jobs:
         run: |
           python3 - <<'PY'
           import re, os, sys
-          files = ["README.md", "CONTRIBUTING.md", "ROADMAP.md", "CHANGELOG.md"]
+          files = ["README.md", "ROADMAP.md", "CHANGELOG.md"]
           missing = []
           for f in files:
               text = open(f).read()

@@ -193,16 +193,18 @@ Read `research/00-synthesis.md` for the full argument.
 
 ---
 
-## Contributing
+## Use it, fork it
 
-Contributions are welcome — especially:
+This is a published artifact, not a maintained community project. There is no contribution process, no PR queue, and no expectation that anyone tends it.
 
-- **Counter-evidence.** If a rule is wrong or overstated, open an issue with a citation.
-- **New eval cases.** Planted defects with expected findings are the most valuable contribution.
-- **Domain references.** Motion, AI-native interfaces, B2B vs consumer, cross-cultural conventions.
-- **Translations** of the method or the registry.
+You are free to:
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Please read the evidence-grading rules before adding a principle: claims need a mechanism and a source, not just an opinion.
+- **Use the skill** as-is, personally or commercially.
+- **Fork the repo** and change anything — rules, defaults, references, structure.
+- **Borrow the research** for an article, a talk, a design system, or a product.
+- **Republish or adapt it**, with attribution under the licenses below.
+
+No permission or credit beyond the license is required. If you disagree with a rule, the intended move is to fork it and make your version better — not to file a ticket.
 
 ---
 
@@ -225,4 +227,4 @@ If you use this in research or a product, see [CITATION.cff](CITATION.cff).
 
 **v0.1 — an experiment, not a product.** The research is broad; the skill is validated on a ten-case benchmark (98/100) plus a quick-critique proportion test. Known gaps: live DOM/assistive-tech testing, AI-native interaction conventions, motion research, and cross-cultural visual conventions. See [ROADMAP.md](ROADMAP.md).
 
-If you find a place where the reasoning is wrong, that is the most useful thing you can bring.
+Published as a snapshot. Fork it, adapt it, or borrow from it — no permission needed.

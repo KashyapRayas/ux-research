@@ -14,8 +14,6 @@ required=(
   "README.md"
   "LICENSE"
   "LICENSE-RESEARCH"
-  "CONTRIBUTING.md"
-  "CODE_OF_CONDUCT.md"
   "CITATION.cff"
   "install.sh"
   "ux-design/SKILL.md"
