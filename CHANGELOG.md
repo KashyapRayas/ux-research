@@ -3,6 +3,16 @@
 All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.1.2] — 2026-12-03
+
+### Added
+
+- **Clean comparison rerun (`validation/comparison-v2/`).** Neutral, identical task text in both conditions; no behavioral hints; rubric frozen from `validation/cases.md` before any run; two independent runs per condition; two blind graders per case; 60 agent runs total. Result: **9.72 vs. 8.75 (+0.97), 10/10 preferred, six of ten within one point.** The advantage is precision (+0.45 of 2) and judgment (+0.20), not recall (+0.12). Grader totals agreed exactly on 26/40 outputs and within one point on 39/40.
+
+### Changed
+
+- README, skill README, roadmap and validation index now cite the rerun; the v1 comparison is marked superseded and kept for the record.
+
 ## [0.1.1] — 2026-12-03
 
 ### Fixed

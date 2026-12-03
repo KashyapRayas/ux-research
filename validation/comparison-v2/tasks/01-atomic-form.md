@@ -1,0 +1,3 @@
+**Prompt:** Review this signup form before we ship it.
+
+**Artifact:** A desktop and mobile signup page. Centered white card 480px wide on a 1200px light-gray page. Logo at top. H1 "Create your account". Two fields: Email and Password. Placeholder text "Email" and "Password" is the only label in each field. Inputs are 28px tall, 1px #dddddd border, 6px radius, 14px text. The submit button is full-width, 32px tall, indigo fill, disabled (opacity 0.5) until both fields are non-empty, with no explanation of why it is disabled. No password requirements are shown. If the email is invalid and the user submits, both inputs get a 1px red border; there is no error text. Below the card: "Already have an account? Sign in". No show-password toggle.

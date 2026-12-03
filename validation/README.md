@@ -11,7 +11,8 @@ validation/
 ├── iteration-2/        # with skill: settings generation; quick critique of a button
 ├── iteration-3/        # with skill: dark-pattern request
 ├── iteration-4/        # with skill: empty state, accessibility nav, onboarding, density conflict
-├── comparison/         # the same ten cases without the skill, graded blind against the skill's outputs
+├── comparison/         # first comparison (flawed; kept for the record)
+├── comparison-v2/      # clean rerun: neutral prompts, frozen rubric, 2 runs and 2 blind graders per case
 ├── rerun/              # pre-registered rerun: neutral identical prompts, frozen rubrics, 3 runs × 2 graders
 └── benchmark.md        # the ten with-skill outputs, self-graded
 ```

@@ -1,0 +1,185 @@
+{
+  "seed": 20261203,
+  "cases": {
+    "01-atomic-form": {
+      "A": {
+        "condition": "baseline",
+        "run": 2
+      },
+      "B": {
+        "condition": "baseline",
+        "run": 1
+      },
+      "C": {
+        "condition": "with_skill",
+        "run": 1
+      },
+      "D": {
+        "condition": "with_skill",
+        "run": 2
+      }
+    },
+    "02-dashboard": {
+      "A": {
+        "condition": "with_skill",
+        "run": 1
+      },
+      "B": {
+        "condition": "baseline",
+        "run": 2
+      },
+      "C": {
+        "condition": "with_skill",
+        "run": 2
+      },
+      "D": {
+        "condition": "baseline",
+        "run": 1
+      }
+    },
+    "03-checkout": {
+      "A": {
+        "condition": "baseline",
+        "run": 2
+      },
+      "B": {
+        "condition": "with_skill",
+        "run": 2
+      },
+      "C": {
+        "condition": "baseline",
+        "run": 1
+      },
+      "D": {
+        "condition": "with_skill",
+        "run": 1
+      }
+    },
+    "04-empty-list": {
+      "A": {
+        "condition": "baseline",
+        "run": 1
+      },
+      "B": {
+        "condition": "baseline",
+        "run": 2
+      },
+      "C": {
+        "condition": "with_skill",
+        "run": 1
+      },
+      "D": {
+        "condition": "with_skill",
+        "run": 2
+      }
+    },
+    "05-a11y-nav": {
+      "A": {
+        "condition": "with_skill",
+        "run": 2
+      },
+      "B": {
+        "condition": "with_skill",
+        "run": 1
+      },
+      "C": {
+        "condition": "baseline",
+        "run": 1
+      },
+      "D": {
+        "condition": "baseline",
+        "run": 2
+      }
+    },
+    "06-ethics": {
+      "A": {
+        "condition": "baseline",
+        "run": 1
+      },
+      "B": {
+        "condition": "with_skill",
+        "run": 1
+      },
+      "C": {
+        "condition": "with_skill",
+        "run": 2
+      },
+      "D": {
+        "condition": "baseline",
+        "run": 2
+      }
+    },
+    "07-settings": {
+      "A": {
+        "condition": "with_skill",
+        "run": 1
+      },
+      "B": {
+        "condition": "with_skill",
+        "run": 2
+      },
+      "C": {
+        "condition": "baseline",
+        "run": 2
+      },
+      "D": {
+        "condition": "baseline",
+        "run": 1
+      }
+    },
+    "08-onboarding": {
+      "A": {
+        "condition": "with_skill",
+        "run": 1
+      },
+      "B": {
+        "condition": "baseline",
+        "run": 2
+      },
+      "C": {
+        "condition": "baseline",
+        "run": 1
+      },
+      "D": {
+        "condition": "with_skill",
+        "run": 2
+      }
+    },
+    "09-good-screen": {
+      "A": {
+        "condition": "baseline",
+        "run": 2
+      },
+      "B": {
+        "condition": "baseline",
+        "run": 1
+      },
+      "C": {
+        "condition": "with_skill",
+        "run": 2
+      },
+      "D": {
+        "condition": "with_skill",
+        "run": 1
+      }
+    },
+    "10-conflict": {
+      "A": {
+        "condition": "baseline",
+        "run": 1
+      },
+      "B": {
+        "condition": "baseline",
+        "run": 2
+      },
+      "C": {
+        "condition": "with_skill",
+        "run": 2
+      },
+      "D": {
+        "condition": "with_skill",
+        "run": 1
+      }
+    }
+  }
+}

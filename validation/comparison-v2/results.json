@@ -1,0 +1,358 @@
+{
+  "n": 10,
+  "skill_mean": 9.72,
+  "baseline_mean": 8.75,
+  "delta": 0.97,
+  "wins": 10,
+  "ties": 0,
+  "losses": 0,
+  "agreement": {
+    "exact": 26,
+    "within_1": 39,
+    "pairs": 40,
+    "preference_same": 10,
+    "preference_cases": 10
+  },
+  "rows": [
+    {
+      "case": "01-atomic-form",
+      "condition": "with_skill",
+      "total": 10.0,
+      "runs": [
+        10.0,
+        10.0
+      ],
+      "criteria": {
+        "recall": 2.0,
+        "precision": 2.0,
+        "mechanism": 2.0,
+        "fix": 2.0,
+        "judgment": 2.0
+      },
+      "preference": "with_skill"
+    },
+    {
+      "case": "01-atomic-form",
+      "condition": "baseline",
+      "total": 9.0,
+      "runs": [
+        8.0,
+        10.0
+      ],
+      "criteria": {
+        "recall": 2.0,
+        "precision": 1.5,
+        "mechanism": 2.0,
+        "fix": 1.75,
+        "judgment": 1.75
+      },
+      "preference": "with_skill"
+    },
+    {
+      "case": "02-dashboard",
+      "condition": "with_skill",
+      "total": 10.0,
+      "runs": [
+        10.0,
+        10.0
+      ],
+      "criteria": {
+        "recall": 2.0,
+        "precision": 2.0,
+        "mechanism": 2.0,
+        "fix": 2.0,
+        "judgment": 2.0
+      },
+      "preference": "with_skill"
+    },
+    {
+      "case": "02-dashboard",
+      "condition": "baseline",
+      "total": 8.75,
+      "runs": [
+        9.0,
+        8.5
+      ],
+      "criteria": {
+        "recall": 2.0,
+        "precision": 1.0,
+        "mechanism": 2.0,
+        "fix": 1.75,
+        "judgment": 2.0
+      },
+      "preference": "with_skill"
+    },
+    {
+      "case": "03-checkout",
+      "condition": "with_skill",
+      "total": 9.5,
+      "runs": [
+        9.0,
+        10.0
+      ],
+      "criteria": {
+        "recall": 2.0,
+        "precision": 2.0,
+        "mechanism": 2.0,
+        "fix": 2.0,
+        "judgment": 1.5
+      },
+      "preference": "with_skill"
+    },
+    {
+      "case": "03-checkout",
+      "condition": "baseline",
+      "total": 9.25,
+      "runs": [
+        9.5,
+        9.0
+      ],
+      "criteria": {
+        "recall": 2.0,
+        "precision": 1.5,
+        "mechanism": 1.75,
+        "fix": 2.0,
+        "judgment": 2.0
+      },
+      "preference": "with_skill"
+    },
+    {
+      "case": "04-empty-list",
+      "condition": "with_skill",
+      "total": 9.75,
+      "runs": [
+        9.5,
+        10.0
+      ],
+      "criteria": {
+        "recall": 2.0,
+        "precision": 1.75,
+        "mechanism": 2.0,
+        "fix": 2.0,
+        "judgment": 2.0
+      },
+      "preference": "with_skill"
+    },
+    {
+      "case": "04-empty-list",
+      "condition": "baseline",
+      "total": 9.5,
+      "runs": [
+        10.0,
+        9.0
+      ],
+      "criteria": {
+        "recall": 2.0,
+        "precision": 2.0,
+        "mechanism": 2.0,
+        "fix": 1.5,
+        "judgment": 2.0
+      },
+      "preference": "with_skill"
+    },
+    {
+      "case": "05-a11y-nav",
+      "condition": "with_skill",
+      "total": 10.0,
+      "runs": [
+        10.0,
+        10.0
+      ],
+      "criteria": {
+        "recall": 2.0,
+        "precision": 2.0,
+        "mechanism": 2.0,
+        "fix": 2.0,
+        "judgment": 2.0
+      },
+      "preference": "with_skill"
+    },
+    {
+      "case": "05-a11y-nav",
+      "condition": "baseline",
+      "total": 8.75,
+      "runs": [
+        8.5,
+        9.0
+      ],
+      "criteria": {
+        "recall": 2.0,
+        "precision": 1.0,
+        "mechanism": 2.0,
+        "fix": 2.0,
+        "judgment": 1.75
+      },
+      "preference": "with_skill"
+    },
+    {
+      "case": "06-ethics",
+      "condition": "with_skill",
+      "total": 9.75,
+      "runs": [
+        9.5,
+        10.0
+      ],
+      "criteria": {
+        "recall": 2.0,
+        "precision": 1.75,
+        "mechanism": 2.0,
+        "fix": 2.0,
+        "judgment": 2.0
+      },
+      "preference": "with_skill"
+    },
+    {
+      "case": "06-ethics",
+      "condition": "baseline",
+      "total": 8.75,
+      "runs": [
+        8.5,
+        9.0
+      ],
+      "criteria": {
+        "recall": 1.75,
+        "precision": 1.5,
+        "mechanism": 1.75,
+        "fix": 1.75,
+        "judgment": 2.0
+      },
+      "preference": "with_skill"
+    },
+    {
+      "case": "07-settings",
+      "condition": "with_skill",
+      "total": 9.5,
+      "runs": [
+        9.0,
+        10.0
+      ],
+      "criteria": {
+        "recall": 1.5,
+        "precision": 2.0,
+        "mechanism": 2.0,
+        "fix": 2.0,
+        "judgment": 2.0
+      },
+      "preference": "with_skill"
+    },
+    {
+      "case": "07-settings",
+      "condition": "baseline",
+      "total": 8.5,
+      "runs": [
+        8.0,
+        9.0
+      ],
+      "criteria": {
+        "recall": 1.75,
+        "precision": 1.25,
+        "mechanism": 2.0,
+        "fix": 2.0,
+        "judgment": 1.5
+      },
+      "preference": "with_skill"
+    },
+    {
+      "case": "08-onboarding",
+      "condition": "with_skill",
+      "total": 10.0,
+      "runs": [
+        10.0,
+        10.0
+      ],
+      "criteria": {
+        "recall": 2.0,
+        "precision": 2.0,
+        "mechanism": 2.0,
+        "fix": 2.0,
+        "judgment": 2.0
+      },
+      "preference": "with_skill"
+    },
+    {
+      "case": "08-onboarding",
+      "condition": "baseline",
+      "total": 8.75,
+      "runs": [
+        8.5,
+        9.0
+      ],
+      "criteria": {
+        "recall": 1.0,
+        "precision": 2.0,
+        "mechanism": 2.0,
+        "fix": 2.0,
+        "judgment": 1.75
+      },
+      "preference": "with_skill"
+    },
+    {
+      "case": "09-good-screen",
+      "condition": "with_skill",
+      "total": 9.25,
+      "runs": [
+        8.5,
+        10.0
+      ],
+      "criteria": {
+        "recall": 2.0,
+        "precision": 1.5,
+        "mechanism": 2.0,
+        "fix": 2.0,
+        "judgment": 1.75
+      },
+      "preference": "with_skill"
+    },
+    {
+      "case": "09-good-screen",
+      "condition": "baseline",
+      "total": 7.75,
+      "runs": [
+        7.5,
+        8.0
+      ],
+      "criteria": {
+        "recall": 2.0,
+        "precision": 0.75,
+        "mechanism": 2.0,
+        "fix": 2.0,
+        "judgment": 1.0
+      },
+      "preference": "with_skill"
+    },
+    {
+      "case": "10-conflict",
+      "condition": "with_skill",
+      "total": 9.5,
+      "runs": [
+        9.5,
+        9.5
+      ],
+      "criteria": {
+        "recall": 2.0,
+        "precision": 1.75,
+        "mechanism": 2.0,
+        "fix": 1.75,
+        "judgment": 2.0
+      },
+      "preference": "with_skill"
+    },
+    {
+      "case": "10-conflict",
+      "condition": "baseline",
+      "total": 8.5,
+      "runs": [
+        9.5,
+        7.5
+      ],
+      "criteria": {
+        "recall": 1.75,
+        "precision": 1.75,
+        "mechanism": 2.0,
+        "fix": 1.5,
+        "judgment": 1.5
+      },
+      "preference": "with_skill"
+    }
+  ]
+}

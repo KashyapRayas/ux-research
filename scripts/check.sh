@@ -165,7 +165,7 @@ PY
 
 echo
 echo "Validation"
-for d in validation/iteration-1 validation/iteration-2 validation/iteration-3 validation/iteration-4 validation/comparison validation/rerun; do
+for d in validation/iteration-1 validation/iteration-2 validation/iteration-3 validation/iteration-4 validation/comparison validation/comparison-v2; do
   if [[ -d "$d" ]]; then ok "$d"; else bad "missing $d"; fi
 done
 

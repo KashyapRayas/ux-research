@@ -1,5 +1,7 @@
 # Comparative Benchmark — Skill vs. No-Skill Baseline
 
+> **Superseded by [`../comparison-v2/results.md`](../comparison-v2/results.md).** This version is kept for the record: its prompts were not identical, its rubrics were written after reading the outputs, and each case had one grader. The clean rerun gives +0.97, not +1.60.
+>
 > **Corrected 2026-12-03.** The first version of this report said both conditions received the same prompts and that graders knowing the expected findings "helps both conditions equally." Neither was true. This version describes what was actually run and gives a conservative reading. The grades themselves are unchanged.
 
 ---

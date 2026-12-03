@@ -140,7 +140,7 @@ Ten cases across diagnose, critique, generate, resolve, and refuse, each run onc
 
 The two deductions are for epistemic discipline, not missed defects: one illustrative hex not in the artifact, and one speculative finding correctly labeled Verify but above the expected volume.
 
-Full report and threats to validity: [validation/benchmark.md](https://github.com/KashyapRayas/ux-research/blob/main/validation/benchmark.md). A blind comparison against a no-skill baseline put the skill ahead by at most +1.14 points (out of 10) on the seven cases with comparable prompts; [validation/comparison/comparison.md](https://github.com/KashyapRayas/ux-research/blob/main/validation/comparison/comparison.md) explains why that is an upper bound.
+Full report and threats to validity: [validation/benchmark.md](https://github.com/KashyapRayas/ux-research/blob/main/validation/benchmark.md). A clean, blind comparison against a no-skill baseline (neutral prompts, frozen rubric, two runs and two graders per case) put the skill at 9.72 vs. 8.75 (+0.97), preferred in 10 of 10 cases but within one point on six; the edge was precision and judgment, not recall. See [validation/comparison-v2/results.md](https://github.com/KashyapRayas/ux-research/blob/main/validation/comparison-v2/results.md).
 
 Run a quick check:
 

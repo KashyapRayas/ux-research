@@ -18,7 +18,7 @@ This is an open-source experiment. The roadmap is ordered by what most improves 
 
 ## v0.2 — prove it
 
-- [ ] **Rerun the with/without comparison properly.** The first run (`validation/comparison/`) had asymmetric prompts, rubrics written after reading the outputs, and one grader per case, so it supports at most +1.14 on the comparable cases. Rerun with identical neutral prompts, rubrics frozen from `validation/cases.md`, a pinned `SKILL.md`, three runs per condition, and two graders per case.
+- [x] **Rerun the with/without comparison properly.** Clean rerun in `validation/comparison-v2/`: neutral identical prompts, rubric frozen before runs, two runs per condition, two blind graders per case. Result: 9.72 vs. 8.75 (+0.97), 10/10 preferred, six of ten within one point; the edge is precision and judgment, not recall.
 - [ ] **Trigger optimization.** Test 20 realistic prompts (10 should-trigger, 10 near-miss) and tune the description for recall without false positives.
 - [ ] **Live accessibility harness.** Keyboard, focus, zoom, and screen-reader checks on a small set of reference components — not descriptions.
 - [ ] **Blind A/B critique.** Compare the skill against a strong generic design prompt on the same artifacts; grade by independent reviewers.

@@ -144,17 +144,14 @@ Two points were deducted for **epistemic discipline**, not diagnostic misses: on
 
 ### Against a no-skill baseline
 
-The same ten tasks were also run without the skill (persona: "experienced senior product designer") and graded blind against the skill's outputs.
+A clean rerun ([`validation/comparison-v2/`](validation/comparison-v2/results.md)) gave both conditions the same neutral task text — no behavioral hints — froze the rubric before any run, and had two blind graders score two runs per condition.
 
 | | Skill | Baseline | Delta |
 |---|---|---|---|
-| All ten cases, as graded | 9.90 | 8.30 | +1.60 |
-| Seven cases with comparable prompts | 9.86 | 8.71 | +1.14 |
+| Mean | **9.72** | **8.75** | **+0.97** |
+| Cases preferred | **10** | 0 | — |
 
-**The first row overstates the result.** Cases 6, 9 and 10 gave the skill condition instructions the baseline never saw, and they supply half the gap. The second row is an upper bound: the grading rubrics were written after reading the outputs and borrowed the skill's answers, and each case had a single grader and a single run per condition.
-
-The qualitative pattern still holds up: the skill's outputs covered more of the states that should exist and gave more buildable fixes, while on obvious defects the baseline was just as good. [`validation/comparison/comparison.md`](validation/comparison/comparison.md) has the details and the protocol a decisive rerun would need.
-
+Six of the ten cases were within one point. The skill did not find more defects — recall was nearly tied. Its edge was **precision** (+0.45 of 2) and **judgment** (+0.20): fewer unsupported contrast claims, less over-critique of a strong screen, better scope discipline. The first comparison (+1.60) was inflated by prompts that told the skill condition what to do; it is kept in `validation/comparison/` with a correction, but the rerun is the number to cite.
 ---
 
 ## The registry

@@ -41,3 +41,4 @@ venv/
 
 # Temporary blind-grading copies
 validation/comparison/_grading/
+validation/comparison-v2/_grading/
