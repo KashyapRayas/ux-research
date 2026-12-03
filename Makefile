@@ -6,11 +6,14 @@ check:
 install:
 	./install.sh
 
+# Project installs go into another project: make install-project DIR=/path/to/project
 install-project:
-	./install.sh --project
+	@test -n "$(DIR)" || { echo "usage: make install-project DIR=/path/to/project"; exit 1; }
+	cd "$(DIR)" && "$(CURDIR)/install.sh" --project
 
 install-opencode:
-	./install.sh --opencode
+	@test -n "$(DIR)" || { echo "usage: make install-opencode DIR=/path/to/project"; exit 1; }
+	cd "$(DIR)" && "$(CURDIR)/install.sh" --opencode
 
 zip:
 	rm -f ux-design.zip

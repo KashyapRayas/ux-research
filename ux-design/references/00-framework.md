@@ -278,7 +278,7 @@ PASS 4 — ACCESSIBILITY
 PASS 5 — MACRO
   ↓  Squint, thumbnail, grayscale, five questions, walk the path.
 SCORE
-  ↓  Severity × frequency × confidence. Root-cause taxonomy.
+  ↓  Severity band first, then frequency × confidence. Root-cause taxonomy.
 REPAIR
   ↓  Fix at the lowest level that resolves the cause; verify upward.
 REGRESSION
@@ -294,7 +294,7 @@ REGRESSION
 | **S3 — Minor** | Friction or inconsistency that a user notices but works around | Fix when nearby |
 | **S4 — Polish** | Craft issue with no measurable task impact | Batch/opportunistic |
 
-Score each finding: **Severity × Frequency × Confidence (1–3 each)**. A rare S1 still outranks a frequent S4. Confidence below 2 means "investigate," not "fix."
+Rank findings by **severity band first** (every S1 before any S2), then by **Frequency × Confidence** (each 1–3) within a band. A rare S1 still outranks a frequent S4. Confidence below 2 means "investigate," not "fix."
 
 ### Root-cause taxonomy
 
@@ -351,87 +351,13 @@ The user's original example — top / middle / bottom — is a perfect demonstra
 
 ---
 
-## 11. Skill architecture (proposed)
+## 11. From framework to skill
 
-The research supports a **router + reference library + procedure** structure, not a single monolithic prompt.
-
-```
-ux-skill/
-├── SKILL.md                     # Router: when to use, the loop, the output format
-├── references/
-│   ├── 00-framework.md          # This document: SPACE, ladder, seams, conflicts
-│   ├── 01-perception.md         # Z0–Z1: hierarchy, Gestalt, color, type, motion
-│   ├── 02-components.md         # Z1–Z2: atoms and component states
-│   ├── 03-patterns.md           # Z2–Z3: navigation, forms, tables, search, overlays
-│   ├── 04-screens-flows.md      # Z4–Z5: archetypes, states, end-to-end journeys
-│   ├── 05-behavior.md           # Cross-cutting psychology + ethics
-│   ├── 06-accessibility.md      # Constraints and adaptive design
-│   ├── 07-audit.md              # Procedure, severity, worked findings
-│   ├── 08-reference-dna.md      # Linear/Vercel teardowns and numbers
-│   └── 09-registry.md           # The principle registry (IDs, rules, diagnostics)
-├── assets/
-│   ├── audit-template.md
-│   ├── component-worksheet.md
-│   └── finding-template.md
-└── scripts/
-    └── check-contrast-and-targets.md   # Optional deterministic checks
-```
-
-### How the skill should dispatch
-
-1. **Classify the request** by zoom level and mode:
-   - *Generate* (make a new screen/component/flow)
-   - *Diagnose* (find what's wrong)
-   - *Repair* (fix a specific defect)
-   - *Critique* (explain quality with evidence)
-2. **Load only the references for the levels in play.** A button review loads 00, 01, 02, 06. A checkout review loads 00, 03, 04, 05, 06.
-3. **Run the loop, not a checklist.** The loop forces root-cause reasoning; the checklist is only an inventory aid.
-4. **Always produce the same output shape** (see §12), so findings are comparable and actionable.
-5. **Never invent numbers.** If a value is unknown, give a range and state the assumption.
-
-### Why modular references beat a giant prompt
-
-- **Context economy:** loading 8,000 words of unrelated patterns degrades reasoning.
-- **Composability:** the same framework applies at Z1 and Z6; only the reference changes.
-- **Auditability:** each claim has a home and a citation.
-- **Maintainability:** new patterns extend the library without rewriting the core.
+The shipped router, dispatch table, and output formats live in the `ux-design` skill's `SKILL.md`. `research/09-skill-blueprint.md` records how they were derived from this framework.
 
 ---
 
-## 12. Output contract for the skill
-
-Every diagnosis or design response should use the same shape:
-
-```
-1. CONTEXT
-   - Artifact, user, job, platform, constraints, assumptions.
-
-2. VERDICT
-   - One sentence: what works, what breaks, what matters most.
-
-3. FINDINGS (ordered by severity × frequency)
-   For each:
-   - Observation (what is there)
-   - Evidence (where, with numbers)
-   - Principle (ID + name)
-   - User impact (cognitive/perceptual/behavioral)
-   - Root cause (taxonomy)
-   - Fix (specific, with values)
-   - Acceptance criteria (how to verify)
-
-4. RECOMPOSITION CHECK
-   - Does the fix hold at the level above? At the level below?
-   - Squint / thumbnail / grayscale / five questions / walk the path.
-
-5. RESIDUAL RISK
-   - What remains uncertain, what to test, what not to change.
-```
-
-This format is itself a UX intervention: it separates observation from interpretation, forces evidence, and makes the recommendation testable.
-
----
-
-## 13. What "good" means, operationally
+## 12. What "good" means, operationally
 
 A design is good when:
 
@@ -450,7 +376,7 @@ Notice that only #7 and part of #1 are aesthetic. The rest are structural. That 
 
 ---
 
-## 14. The one-sentence version
+## 13. The one-sentence version
 
 > Decompose every interface into entities, ask the same six questions at every scale, resolve conflicts by safety → comprehension → efficiency → consistency → delight, then recompose and verify that the whole still answers the user's five questions under real conditions.
 

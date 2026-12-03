@@ -26,6 +26,7 @@ Full license: https://creativecommons.org/licenses/by/4.0/legalcode
 | Content | License |
 |---|---|
 | `ux-design/` (skill, templates, scripts) | MIT |
+| `ux-design/references/` (copies of the research documents, shipped with the skill) | MIT as part of the skill, and CC BY 4.0 as research — use either |
 | `install.sh`, repo tooling | MIT |
 | `research/` (all research documents) | CC BY 4.0 |
 | `validation/` (reports and sample outputs) | CC BY 4.0 |

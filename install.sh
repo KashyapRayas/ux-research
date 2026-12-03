@@ -2,10 +2,10 @@
 # Install the ux-design skill for an AI agent.
 #
 # Usage:
-#   ./install.sh              # personal Claude Code install (~/.claude/skills)
-#   ./install.sh --project    # project install (.claude/skills)
-#   ./install.sh --opencode   # OpenCode project install (.opencode/skills)
-#   ./install.sh --dry-run    # show what would happen
+#   ./install.sh                    personal install: ~/.claude/skills (OpenCode reads it too)
+#   <repo>/install.sh --project     run from your project: installs to ./.claude/skills
+#   <repo>/install.sh --opencode    run from your project: installs to ./.opencode/skills
+#   ./install.sh --dry-run          show what would happen
 
 set -euo pipefail
 
@@ -21,7 +21,7 @@ for arg in "$@"; do
     --global)   MODE="global" ;;
     --dry-run)  DRY_RUN=1 ;;
     -h|--help)
-      sed -n '2,10p' "$0" | sed 's/^# \{0,1\}//'
+      sed -n '2,8p' "$0" | sed 's/^# \{0,1\}//'
       exit 0
       ;;
     *)
@@ -32,7 +32,7 @@ for arg in "$@"; do
 done
 
 if [[ ! -f "$SRC/SKILL.md" ]]; then
-  echo "Error: $SRC/SKILL.md not found. Run this from the repository root." >&2
+  echo "Error: $SRC/SKILL.md not found." >&2
   exit 1
 fi
 
@@ -41,6 +41,12 @@ case "$MODE" in
   project)  DEST="$PWD/.claude/skills" ;;
   opencode) DEST="$PWD/.opencode/skills" ;;
 esac
+
+if [[ "$MODE" != "global" && "$PWD" == "$SCRIPT_DIR" ]]; then
+  echo "Error: --$MODE installs into the current directory, which is this repository." >&2
+  echo "cd into the project that should get the skill, then run: $SCRIPT_DIR/install.sh --$MODE" >&2
+  exit 1
+fi
 
 echo "Source:      $SRC"
 echo "Destination: $DEST/ux-design"

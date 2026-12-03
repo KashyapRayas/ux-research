@@ -27,13 +27,13 @@ Then go deeper by domain.
 | 01 | `01-perception-and-cognition.md` | 7.1k | Visual hierarchy, Gestalt, color/dark mode, typography, spacing, motion, attention, cognitive load, signal detection, folklore ledger |
 | 02 | `02-atomic-components.md` | 5.5k | 14 component families as state machines: buttons, inputs, selection, dates/files, labels/validation, nav atoms, overlays, feedback, tables, icons, focus |
 | 03 | `03-composite-patterns.md` | 6.8k | Navigation, forms, tables, search, settings, dashboards, lists, pagination, overlays, keyboard systems, onboarding, notifications, collaboration, AI |
-| 04 | `04-screens-and-flows.md` | 6.8k | 16 screen archetypes + 8 end-to-end flows, each with structure, psychology, states, numbers, diagnostics |
+| 04 | `04-screens-and-flows.md` | 6.8k | 15 screen archetypes + 8 end-to-end flows, each with structure, psychology, states, numbers, diagnostics |
 | 05 | `05-behavioral-principles.md` | 7.8k | 40 behavioral principles with evidence grades, ethical use, dark-pattern inversions, regulation |
 | 06 | `06-accessibility-adaptive-platform.md` | 4.6k | WCAG 2.2, semantics/AT, motor and cognitive access, responsive/container queries, platform conventions, i18n, performance |
 | 07 | `07-critique-and-verification.md` | 5.8k | Audit protocol, metrics, severity, root-cause taxonomy, finding format, LLM failure modes, scoring rubric |
 | 08 | `08-reference-teardowns.md` | 5.3k | Linear web/mobile, Vercel dashboard, marketing heroes, onboarding flow, shared visual DNA, 14 anti-patterns |
 | 09 | `09-skill-blueprint.md` | 3.1k | Skill file structure, router, dispatch table, output contracts, registry schema, guardrails, evaluation suite |
-| 10 | `10-principle-registry.md` | 6.7k | 230+ rules across 20 families, each with ID, mechanism, diagnostic, default, exceptions |
+| 10 | `10-principle-registry.md` | 6.7k | 236 rules across 21 families, each with ID, mechanism, diagnostic, and default |
 
 ---
 
@@ -83,6 +83,6 @@ The library is structured so the skill did not have to re-derive anything. `09-s
 - `references/` — the domain files, adapted for on-demand loading.
 - `assets/` — component worksheet, audit/finding/generation templates, state matrix.
 - `scripts/` — contrast checker and pre-flight checklist.
-- `evals/` — 10 planted-defect tests with precision/recall gates.
+- The 10 planted-defect test cases live in [`../validation/cases.md`](../validation/cases.md), outside the skill, so the answer keys are never installed with it.
 
 For the project-level overview, see the [repository README](../README.md).

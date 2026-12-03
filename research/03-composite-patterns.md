@@ -574,7 +574,7 @@ Consistent spacing exploits **Gestalt proximity**; density is a trust signal for
 26. Atlassian, "Modal Dialog." https://atlassian.design/components/modal-dialog
 27. Maersk, "Toast." https://designsystem.maersk.com/components/toast
 28. Automattic, "Commands" (640px). https://github.com/Automattic/commands
-29. VC Design Standards, "Form Layout." https://vc-ux-standards.github.io/design-standards/records/form-layout.html
+29. VC Design Standards, "Form Layout." The source link no longer resolves (checked 2026-12-03); treat the ~640px cap as practitioner convention, not a measured threshold.
 30. NN/g, "Menu-Design Checklist." https://www.nngroup.com/articles/menu-design
 31. NN/g, "3 Common IA Mistakes." https://www.nngroup.com/articles/3-ia-mistakes/
 32. Smashing, "Better Notifications UX." https://www.smashingmagazine.com/2025/07/design-guidelines-better-notifications-ux/

@@ -1,6 +1,6 @@
 # Research Synthesis — What the Evidence Says About Interface Design
 
-> Seven parallel research streams, ~60,000 words, 200+ testable principles, and a teardown of Linear/Vercel patterns from Mobbin. This document is the executive layer: the findings that survive across scales, the tensions that must be resolved, the evidence that is weaker than the internet claims, and the shape of the skill that should be built.
+> Seven parallel research streams, ~67,000 words, 236 testable principles, and a teardown of Linear/Vercel patterns from Mobbin. This document is the executive layer: the findings that survive across scales, the tensions that must be resolved, the evidence that is weaker than the internet claims, and the shape of the skill that should be built.
 
 ---
 
@@ -198,7 +198,7 @@ Intake → Inventory → Structure pass → Perception pass → Interaction pass
 Classify by **mode** (generate/diagnose/repair/critique/systemize) and **zoom** (Z1–Z6), then load only the relevant references. A button review loads perception + components + accessibility. A checkout review loads patterns + screens/flows + behavior + accessibility.
 
 ### The data model
-Every rule has: `ID`, `Rule` (imperative/testable), `Mechanism` (why), `Zoom`, `Diagnostic`, `Default`, `Exceptions`, and for behavioral rules an `Evidence grade`. The registry (`10-principle-registry.md`) is the lookup table; the reference files are the explanations.
+Every rule has: `ID`, `Rule` (imperative/testable), `Mechanism` (why), `Diagnostic`, and `Default`; its zoom level is the section it sits in, and behavioral rules carry an `Evidence grade` and an ethical line in place of the diagnostic and default. The registry (`10-principle-registry.md`) is the lookup table; the reference files are the explanations.
 
 ### The output contract
 Observation → Evidence → Principle ID → User impact → Root cause → Fix → Acceptance criteria → Recompose check. This separates observation from interpretation and makes every recommendation testable.

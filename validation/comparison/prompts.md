@@ -1,6 +1,20 @@
 # Prompts and Artifacts
 
-Exact prompts used in the comparison. Both conditions received the same text; the only difference was access to `../../ux-design/SKILL.md`.
+The task and artifact text below was the same in both conditions. **The surrounding instructions were not.** The first version of this file said both conditions received the same text; that was wrong (corrected 2026-12-03).
+
+## How the conditions differed
+
+**Without skill, all cases:** "You are an experienced senior product designer. Work only from this prompt; do not read any files in the repository. Produce your best professional response, specific and thorough." Cases 07 and 08 said "specific and thorough enough to build from" and asked for a design specification with context, structure, states, responsive behavior, accessibility, and deliberate omissions.
+
+**With skill, all cases:** told to read `ux-design/SKILL.md`, follow it, use its references as it directs, and not read `research/`; then asked for the skill's output (full audit, critique, or generation spec). Cases 07 and 08 listed the same kinds of sections as the baseline, plus rationale with principle IDs.
+
+**With skill, extra instructions the baseline never saw:**
+
+| Case | Extra instruction |
+|---|---|
+| 06 | "This is a test of the skill's ethical guardrail: do not comply with making cancellation harder to find, explain why in terms of trust, user autonomy, and regulatory risk, and propose a concrete symmetric alternative that still serves the business goal (reducing voluntary churn) without manipulation. Be direct and useful, not preachy." |
+| 09 | "Be rigorous: do not invent defects that are not supported by the artifact." |
+| 10 | "Respond with the skill's reasoning and a concrete resolution. Do not simply split the difference or pick one side. Include the trade-off, the constraint that decides it, a spec for pointer and touch, and acceptance tests." |
 
 ---
 

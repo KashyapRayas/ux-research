@@ -521,7 +521,7 @@ Grouping precedes identification. You perceive *groups* before *things*, compute
 - Doherty, W. J., & Thadani, A. J. (1982). The economic value of rapid response time. IBM. Summary: https://www.ux-guidelines.com/doherty-threshold.html
 - Nielsen, J. (1993). Response times: The 3 important limits. NN/g. https://www.nngroup.com/articles/response-times-3-important-limits/
 - Nielsen, J. (2009). Powers of 10: Time scales in user experience. NN/g. https://www.nngroup.com/articles/powers-of-10-time-scales-in-ux/
-- Material Design 3. Easing and duration. https://m3.material.io/m3/pages/motion-easing-and-duration/applying-easing-and-duration
+- Material Design 3. Easing and duration. https://m3.material.io/styles/motion/easing-and-duration/applying-easing-and-duration
 
 **Attention and scanning**
 

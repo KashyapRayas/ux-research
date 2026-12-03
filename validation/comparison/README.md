@@ -1,20 +1,18 @@
 # Comparative Benchmark — With Skill vs. Without
 
-The v0.1 benchmark showed the skill *can* produce strong work. This comparison asks the harder question: **does it produce better work than a strong generic prompt?**
+The self-graded benchmark ([`../benchmark.md`](../benchmark.md)) shows the skill *can* produce strong work. This comparison asks whether it produces better work than a strong generic prompt. **Read [`comparison.md`](comparison.md) for the corrected results: the run had flaws that limit what it can show.**
 
 ---
 
-## Method
+## Method, as actually run
 
-For each of the ten cases in [`../../ux-design/evals/cases.md`](../../ux-design/evals/cases.md):
+For each of the ten cases in [`../cases.md`](../cases.md):
 
-1. **With skill** — a fresh agent receives `../../ux-design/SKILL.md` and the case prompt/artifact. (Outputs are copied from the original validation runs.)
-2. **Without skill** — a fresh agent receives only the same prompt/artifact, with the persona "experienced senior product designer" and no access to the repository.
-3. Both outputs are anonymized as **A** and **B**, order randomized per case.
-4. A separate grader scores each output on five criteria (0–2), without being told which used the skill.
-5. The key is revealed only after scoring.
-
-This removes the most obvious bias (the grader knowing which is which), though the person who built the skill still wrote the cases.
+1. **With skill:** the output from the original validation runs, produced by an agent that read `../../ux-design/SKILL.md`. Its prompt asked for the skill's output format and, in cases 06, 09 and 10, stated the behavior under test. See [`prompts.md`](prompts.md).
+2. **Without skill:** a fresh agent with the same task and artifact text, the persona "experienced senior product designer," and no repository access.
+3. Both outputs were relabeled **A** and **B** in random order.
+4. One grader per group of cases scored both outputs on five criteria (0–2) without being told which used the skill. The graders' expected findings were written after the outputs had been read.
+5. The key was revealed after scoring.
 
 ---
 
@@ -36,22 +34,28 @@ This removes the most obvious bias (the grader knowing which is which), though t
 
 ```
 comparison/
-├── README.md                  # this file
-├── prompts.md                 # exact prompt + artifact for each case
+├── README.md          # this file
+├── comparison.md      # corrected results and analysis
+├── prompts.md         # task/artifact text, and how the two conditions' instructions differed
 ├── 01-atomic-form/
 │   ├── with_skill.md
 │   └── without_skill.md
-├── 02-dashboard/
-...
-└── comparison.md              # scored results and analysis
+├── …                  # one folder per case
+├── grading/
+│   ├── grader-1.json  # cases 01, 02, 03, 09
+│   ├── grader-2.json  # cases 04, 05, 10
+│   ├── grader-3.json  # cases 06, 07, 08
+│   ├── regrades.json  # second gradings of 06–08 (reliability sample; not in the totals)
+│   └── key.json       # A/B → condition
+├── anonymize.py       # builds the blind A/B copies
+├── compile.py         # maps grades back to conditions
+└── results.json
 ```
 
 ---
 
 ## What this can and cannot show
 
-**Can show:** whether the skill's structured method improves recall, mechanism, fix specificity, and judgment relative to a competent generic baseline on these artifacts.
+**Can show:** qualitative differences between the two conditions' outputs on these artifacts.
 
-**Cannot show:** statistical significance (n=10), live-browser accessibility, real-user outcomes, or generalization beyond the cases. The artifacts are descriptions, and the cases were written by the skill's author. Treat the delta as a signal, not proof.
-
-The honest report includes cases where the baseline wins or ties.
+**Cannot show:** the size of the effect. Prompts differed, rubrics leaned toward the skill's answers, each case had one grader and one run per condition, and the artifacts are descriptions. The end of [`comparison.md`](comparison.md) lists what a decisive rerun needs.

@@ -86,7 +86,7 @@ Run all five. Do not stop after the visual pass; most real defects are interacti
 
 ### Pass 1 — Structure (top-down)
 - Does the region order match the job order?
-- Is the primary action where this platform expects it (top-right desktop, bottom mobile)?
+- Is the primary action where this platform expects it? Page actions: top-right of the desktop header. Form submit: the end of the form. Dialog primary: bottom-right. Mobile: the bottom thumb zone.
 - Are regions bounded by whitespace or tone rather than boxes?
 - Does it survive at 320px, 768px, 1440px, 1920px?
 - Does each zoom level earn its existence, or is it inherited habit?
@@ -94,9 +94,9 @@ Run all five. Do not stop after the visual pass; most real defects are interacti
 ### Pass 2 — Perception (bottom-up)
 - **Squint/blur:** one dominant region, one title, one action. If everything is equal, hierarchy is missing.
 - **Proximity:** in-group gap ≤ ½ the between-group gap (ideally ⅓).
-- **Type:** ≤4 sizes, ≤2 weights per view; body ≥14px web / 16px mobile; measure 45–80ch; leading 1.4–1.6.
+- **Type:** ≤4 sizes, ≤3 weights per view; reading text ≥14px web / 16px mobile (13px is fine for dense pointer-first rows and controls); measure 45–80ch; leading 1.4–1.6.
 - **Color:** one accent hue; hierarchy by luminance, not hue; text ≥4.5:1, UI ≥3:1; status not color-only.
-- **Rhythm:** spacing from a 4/8 scale only; one radius family; borders before shadows.
+- **Rhythm:** spacing from a 4px-based scale (2px steps only for optical detail inside components); one radius family; borders before shadows.
 - **Grayscale:** hierarchy and status must survive without color.
 
 ### Pass 3 — Interaction
@@ -124,7 +124,7 @@ Run all five. Do not stop after the visual pass; most real defects are interacti
 
 ## Step 4 — Score and prioritize
 
-Score each finding **Severity × Frequency × Confidence** (1–3 each). Then classify the root cause before fixing:
+Give each finding a severity band (S1–S4, below), a frequency (1–3), and a confidence (1–3). Then classify the root cause before fixing:
 
 | Cause | Typical symptom |
 |---|---|
@@ -139,7 +139,7 @@ Score each finding **Severity × Frequency × Confidence** (1–3 each). Then cl
 
 Severity: **S1** task impossible or harm (data loss, inaccessible, misleading destructive action) · **S2** task possible but slow/confusing/error-prone · **S3** friction or inconsistency · **S4** polish with no measurable task impact.
 
-Rank by Severity × Frequency. A rare S1 still outranks a frequent S4.
+Rank by severity band first — every S1 before any S2 — then by Frequency × Confidence within a band. A rare S1 still outranks a frequent S4.
 
 ## Step 5 — Repair and regress
 
@@ -263,6 +263,20 @@ Load only what the task needs. Paths are relative to this skill.
 
 **Minimum viable load:** `09-registry` + the one domain file closest to the artifact + `06-accessibility` for any audit. Add `00-framework` when the task spans levels or the user wants the reasoning.
 
+## Bundled tools
+
+Paths are relative to this skill. These files are not loaded automatically; open or run them at the step named.
+
+| File | Use it when |
+|---|---|
+| `scripts/contrast.mjs` | Two colors are stated. Run `node scripts/contrast.mjs <fg> <bg>` instead of estimating; translucent foregrounds are composited over the background. If a color is not stated, do not compute a ratio. |
+| `assets/state-matrix.md` | Step 2 inventory of a component or screen. |
+| `assets/component-worksheet.md` | Diagnosing one entity in depth. |
+| `assets/audit-template.md` | Writing a full audit. |
+| `assets/finding-template.md` | Writing a single finding. |
+| `assets/generation-brief.md` | Before generating a screen, component, or flow. |
+| `scripts/audit-checklist.md` | Final pre-flight before calling a screen ready to ship. |
+
 ---
 
 ## Numbers at a glance
@@ -271,11 +285,11 @@ Use these unless the platform or context gives a reason to deviate. If unsure, g
 
 | Area | Default |
 |---|---|
-| Spacing | 4/8/12/16/24/32/48/64/96 |
+| Spacing | 4/8/12/16/24/32/48/64/96 (2/6 only for optical detail) |
 | Control height | 28 compact · 32 default · 36–40 forms · 44–48 touch |
 | Touch target | ≥44×44 (WCAG minimum 24×24) |
 | Text contrast | ≥4.5:1; large text ≥3:1; UI ≥3:1 |
-| Body type | 14px web · 16px mobile · line-height 1.5 |
+| Body type | 14px web reading text (13px dense UI rows) · 16px mobile · line-height 1.5 |
 | Measure | 45–75 characters (60–70 ideal) |
 | Type scale | 1.125–1.25 ratio; ≤4 sizes per view |
 | Radius | 4–6 controls · 8–12 cards · full pills |

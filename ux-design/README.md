@@ -2,7 +2,7 @@
 
 A modular UX skill for AI agents. It diagnoses, critiques, repairs, and generates interface design at any scale — a button, a component, a screen, a flow, or a whole product — using perceptual, cognitive, and behavioral first principles rather than taste.
 
-**338-line router · 10 reference files · 230+ testable rules · 5 output templates · 10 eval cases**
+**352-line router · 10 reference files · 236 testable rules · 5 templates · contrast checker**
 
 ---
 
@@ -75,11 +75,9 @@ ux-design/
 │   ├── finding-template.md      # single finding
 │   ├── generation-brief.md      # pre-design brief
 │   └── state-matrix.md          # component + screen state coverage
-├── scripts/
-│   ├── contrast.mjs             # WCAG contrast CLI
-│   └── audit-checklist.md       # pre-flight checklist
-└── evals/
-    └── cases.md                 # 10 planted-defect tests + scoring
+└── scripts/
+    ├── contrast.mjs             # WCAG contrast CLI
+    └── audit-checklist.md       # pre-flight checklist
 ```
 
 ---
@@ -90,7 +88,7 @@ ux-design/
 2. **Intake** the user, job, stakes, platform, and what cannot be verified.
 3. **Inventory** entities and states — before judging.
 4. **Five passes:** structure → perception → interaction → accessibility → macro.
-5. **Score** severity × frequency × confidence; classify root cause.
+5. **Score** severity band first, then frequency × confidence; classify root cause.
 6. **Repair** at the lowest level that fixes the cause, then verify up and down.
 7. **Output** evidence, principle ID, impact, fix, acceptance criteria.
 
@@ -117,13 +115,13 @@ Squint (hierarchy) · thumbnail (composition) · grayscale (color independence) 
 
 ## Evaluation
 
-`evals/cases.md` contains ten cases across atom, screen, flow, accessibility, ethics, generation, precision, and conflict resolution. Each lists planted defects, expected findings, and a "must not" list.
+The ten test cases live in the repository's [validation/cases.md](https://github.com/KashyapRayas/ux-research/blob/main/validation/cases.md), outside the skill, so the answer keys are never installed with it. They cover atom, screen, flow, accessibility, ethics, generation, precision, and conflict resolution; each lists planted defects, expected findings, and a "must not" list.
 
 Scoring: recall, precision, mechanism, fix quality, judgment (0–2 each). Pass gate: ≥8/10 on defect cases, and zero invented major issues on the good-screen case.
 
 ### Validation results
 
-Ten cases across diagnose, critique, generate, resolve, and refuse, each run in a fresh agent with no access to the research library or the planted defects.
+Ten cases across diagnose, critique, generate, resolve, and refuse, each run once in a fresh agent and graded by the skill's author. Cases 6, 9 and 10 stated the behavior under test in the prompt.
 
 **Benchmark: 98/100 (9.8 average); all pass gates met; zero invented major issues on the good-screen case.**
 
@@ -142,7 +140,7 @@ Ten cases across diagnose, critique, generate, resolve, and refuse, each run in 
 
 The two deductions are for epistemic discipline, not missed defects: one illustrative hex not in the artifact, and one speculative finding correctly labeled Verify but above the expected volume.
 
-Full report and threats to validity: `../validation/benchmark.md`.
+Full report and threats to validity: [validation/benchmark.md](https://github.com/KashyapRayas/ux-research/blob/main/validation/benchmark.md). A blind comparison against a no-skill baseline put the skill ahead by at most +1.14 points (out of 10) on the seven cases with comparable prompts; [validation/comparison/comparison.md](https://github.com/KashyapRayas/ux-research/blob/main/validation/comparison/comparison.md) explains why that is an upper bound.
 
 Run a quick check:
 
@@ -155,6 +153,6 @@ node scripts/contrast.mjs "#999999" "#ffffff"
 
 ## Provenance
 
-Built from a 67,000-word research library in `../research/`: seven parallel research streams, 230+ principles, and Mobbin teardowns of Linear (web + iOS), Vercel, and developer marketing/onboarding patterns. Citations live in the reference files.
+Built from a 67,000-word research library ([research/](https://github.com/KashyapRayas/ux-research/tree/main/research) in the repository): seven parallel research streams, 236 rules, and Mobbin teardowns of Linear (web + iOS), Vercel, and developer marketing/onboarding patterns. Citations live in the reference files.
 
 The skill is intentionally a **library**, not a single prompt: context is loaded by zoom level, so a button review does not pay for checkout research.

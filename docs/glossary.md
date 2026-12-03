@@ -38,7 +38,7 @@ Terms used across the research library and the skill.
 - **S3 — Minor:** friction or inconsistency users work around. Fix when nearby.
 - **S4 — Polish:** craft issue with no measurable task impact.
 
-Priority = Severity × Frequency × Confidence.
+Priority: severity band first (every S1 before any S2), then Frequency × Confidence (each 1–3) within a band.
 
 ---
 

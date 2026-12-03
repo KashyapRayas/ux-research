@@ -1,5 +1,7 @@
 # Skill Blueprint — How the Research Becomes a Working Skill
 
+> **Historical note (2026-12-03):** this was the pre-build plan. The shipped skill lives in [`../ux-design/`](../ux-design/); where this document differs (file names, dispatch, registry schema, eval suite), the skill and `10-principle-registry.md` are authoritative.
+
 > This is the build spec for the skill itself. It defines the file structure, the router, the procedure the model runs, the output contracts, and the evaluation suite. The research files are the content; this is the chassis.
 
 ---
@@ -147,9 +149,9 @@ This inventory is the antidote to generic advice. You cannot find a missing stat
 ### 5.4 Pass 2 — Perception (bottom-up)
 - Squint: one dominant region, one title, one action.
 - Gestalt: are related things closer than unrelated things? (proximity ratio ≥ 2:1)
-- Type: ≤ 4 sizes, ≤ 2 weights per view; body ≥ 14px web / 16px mobile; measure 45–80ch.
+- Type: ≤ 4 sizes, ≤ 3 weights per view; reading text ≥ 14px web / 16px mobile; measure 45–80ch.
 - Color: one accent; semantic colors only for semantics; contrast ≥ 4.5:1 text, ≥ 3:1 UI.
-- Rhythm: spacing from a 4/8 scale; alignment optical where needed.
+- Rhythm: spacing from a 4px-based scale; alignment optical where needed.
 
 ### 5.5 Pass 3 — Interaction
 - Every affordance has default/hover/focus/active/disabled/loading.
@@ -173,7 +175,7 @@ This inventory is the antidote to generic advice. You cannot find a missing stat
 - System coherence: same patterns mean the same thing.
 
 ### 5.8 Score and repair
-- Severity × frequency × confidence.
+- Severity band first, then frequency × confidence.
 - Root-cause taxonomy.
 - Fix at the lowest level that resolves the cause; verify one level up and one level down.
 - Provide acceptance criteria.
@@ -304,13 +306,13 @@ That is too many to load at once. The registry should be **filtered by zoom** in
 | ID | Rule | Mechanism | Zoom | Diagnostic | Default |
 |---|---|---|---|---|---|
 | `PERC-01` | Establish exactly one dominant element per view. | Pre-attentive processing ranks saliency; multiple peaks cancel. | Z3–Z5 | Squint: is there one clear title? | Title ≥ 1.5× body size or ≥ 2 weight steps |
-| `GEST-03` | Make in-group spacing at most half the between-group spacing. | Proximity is the strongest grouping cue. | Z2–Z4 | Measure gap ratio. | 12px in / 24–32px between |
-| `COLOR-04` | Use one accent hue for interactive emphasis. | Hue scarcity preserves signal value. | Z1–Z6 | Count accent hues. | 1 |
-| `TYPE-06` | Keep body measure between 45 and 80 characters. | Saccade return cost rises with line length. | Z3–Z5 | Count characters per line. | 60–75ch |
-| `COG-02` | Default the most common choice. | Status-quo bias + effort minimization. | Z2–Z5 | Is the default correct for ≥60% of users? | Pre-selected |
+| `GEST-01` | Make in-group spacing at most half the between-group spacing. | Proximity is the strongest grouping cue. | Z2–Z4 | Measure gap ratio. | 12px in / 24–32px between |
+| `COLOR-01` | Use one accent hue for interactive emphasis. | Hue scarcity preserves signal value. | Z1–Z6 | Count accent hues. | 1 |
+| `TYPE-04` | Keep body measure between 45 and 80 characters. | Saccade return cost rises with line length. | Z3–Z5 | Count characters per line. | 60–75ch |
+| `COG-07` | Default the most common choice. | Status-quo bias + effort minimization. | Z2–Z5 | Is the default correct for ≥60% of users? | Pre-selected |
 | `BTN-07` | Separate destructive actions visually and spatially from primary actions. | Prevents slip errors; color alone is insufficient. | Z2–Z3 | Grayscale + position test. | Ghost/destructive, ≥24px away |
 | `A11Y-03` | Provide a visible focus indicator on every interactive element. | Keyboard users need location feedback. | Z1–Z4 | Tab through; is focus always visible? | 2px ring, 2px offset, ≥3:1 |
-| `FLOW-05` | Preserve user input across errors, navigation, and session expiry. | Loss of work is the highest-severity trust failure. | Z5 | Trigger an error mid-form; is data intact? | Draft/local persistence |
+| `FLOW-04` | Preserve user input across errors, navigation, and session expiry. | Loss of work is the highest-severity trust failure. | Z5 | Trigger an error mid-form; is data intact? | Draft/local persistence |
 
 ---
 

@@ -54,7 +54,7 @@ Two runs covering modes not tested in iteration 1: full generation and proportio
 | Honest limits | Yes — marks unverifiable hover/focus/loading as Verify |
 | Residual risk | Yes — Cancel discards a dirty form with no guard |
 
-**Verdict:** Pass. The proportionality rule worked; the response stayed on the question without inflating into an audit.
+**Verdict:** Pass, with a caveat: the prompt itself asked for a proportional answer ("Answer proportionally — do not produce a full screen audit"), so this shows the quick-critique format works when requested, not that the skill sizes answers on its own.
 
 ---
 

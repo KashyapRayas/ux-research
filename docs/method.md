@@ -78,7 +78,7 @@ When you fix a defect, fix at the lowest level that resolves the root cause, the
 
 ## The context modulators
 
-" It depends" becomes answerable when you name the variables:
+"It depends" becomes answerable when you name the variables:
 
 - **Frequency** — once vs hourly
 - **Expertise** — novice, expert, mixed
@@ -105,7 +105,7 @@ PASS 2      perception — hierarchy, grouping, contrast, type, rhythm
 PASS 3      interaction — affordances, feedback, states, recovery
 PASS 4      accessibility — keyboard, semantics, targets, contrast, motion
 PASS 5      macro — squint, thumbnail, grayscale, five questions, walk the path
-SCORE       severity × frequency × confidence; root-cause taxonomy
+SCORE       severity band, then frequency × confidence; root-cause taxonomy
 REPAIR      lowest level that resolves the cause; verify up and down
 REGRESSION  re-run the seams and macro tests
 ```

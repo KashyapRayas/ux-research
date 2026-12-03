@@ -11,18 +11,18 @@ This is an open-source experiment. The roadmap is ordered by what most improves 
 - [x] 338-line skill router with five passes and output contracts
 - [x] 10 domain references, 5 templates, contrast checker
 - [x] 10 eval cases
-- [x] 7 validation runs (diagnose, critique, generate, quick critique, ethics)
+- [x] 21 validation runs (11 with the skill, 10 without)
 - [x] Repo scaffolding, licenses, CI
 
 ---
 
 ## v0.2 — prove it
 
-- [x] **Run all 10 eval cases** with a with-skill / without-skill baseline and publish a scored benchmark. Result: 9.90 vs. 8.30 (+1.60), 10–0; eight of ten within one point. See `validation/comparison/`.
+- [ ] **Rerun the with/without comparison properly.** The first run (`validation/comparison/`) had asymmetric prompts, rubrics written after reading the outputs, and one grader per case, so it supports at most +1.14 on the comparable cases. Rerun with identical neutral prompts, rubrics frozen from `validation/cases.md`, a pinned `SKILL.md`, three runs per condition, and two graders per case.
 - [ ] **Trigger optimization.** Test 20 realistic prompts (10 should-trigger, 10 near-miss) and tune the description for recall without false positives.
 - [ ] **Live accessibility harness.** Keyboard, focus, zoom, and screen-reader checks on a small set of reference components — not descriptions.
 - [ ] **Blind A/B critique.** Compare the skill against a strong generic design prompt on the same artifacts; grade by independent reviewers.
-- [ ] **Regression set.** Freeze the seven current runs as a regression suite; every rule change must not degrade them.
+- [ ] **Regression set.** Freeze the ten current case outputs as a regression suite; no rule change may degrade them.
 
 **Exit criterion:** precision ≥ 0.8 and recall ≥ 0.8 on planted defects, with zero invented major issues on the good-screen case.
 

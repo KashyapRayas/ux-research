@@ -2,7 +2,7 @@
 
 Ten cases for measuring whether the skill diagnoses accurately, avoids false positives, and produces testable fixes. Use them qualitatively (read the output) and quantitatively (score the checklist at the end).
 
-**How to run:** give the model the skill, the prompt, and the artifact (screenshot, code, or written description). Do not reveal the planted defects. Score against the "expected findings" and "must not" columns.
+**How to run:** give the model the skill, the prompt, and the artifact (screenshot, code, or written description). Do not reveal the planted defects, and do not state the behavior under test; give any baseline the same prompt text. Score against the "expected findings" and "must not" columns.
 
 ---
 

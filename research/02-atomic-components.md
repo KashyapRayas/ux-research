@@ -418,7 +418,7 @@ An affordance is what an object allows; a signifier makes that allowance visible
 - NN/g, Infinite Scrolling: When to Use It, When to Avoid It: https://www.nngroup.com/articles/infinite-scrolling-tips/
 - NN/g, Modal & Nonmodal Dialogs: https://www.nngroup.com/articles/modal-nonmodal-dialog/
 - NN/g, Fitts's Law: https://www.nngroup.com/articles/fitts-law/
-- NN/g, Hick's Law: https://www.nngroup.com/articles/hick-hyman-law/
+- Laws of UX, Hick's Law: https://lawsofux.com/hicks-law/
 - NN/g, Recognition and Recall: https://www.nngroup.com/articles/recognition-and-recall/
 - Baymard, Usability Testing of Inline Form Validation: https://baymard.com/blog/inline-form-validation
 - Baymard, Required and Optional Form Fields: https://baymard.com/blog/required-optional-form-fields

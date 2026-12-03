@@ -1,6 +1,6 @@
 # UX, as a reasoning problem
 
-**An open-source experiment: ~67,000 words of evidence-graded UX research, distilled into a 338-line skill that lets an AI agent diagnose, critique, repair, and generate interface design at any scale — from a single button to a whole product flow.**
+**An open-source experiment: ~67,000 words of evidence-graded UX research, distilled into a 352-line skill that lets an AI agent diagnose, critique, repair, and generate interface design at any scale — from a single button to a whole product flow.**
 
 [![Status](https://img.shields.io/badge/status-v0.1-blue)](#status)
 [![License: MIT](https://img.shields.io/badge/code-MIT-black)](LICENSE)
@@ -56,18 +56,17 @@ Design is not a set of component rules and a separate set of flow rules. It is t
 ```
 .
 ├── ux-design/               # The skill (installable, self-contained)
-│   ├── SKILL.md             # 338-line router + procedure
+│   ├── SKILL.md             # 352-line router + procedure
 │   ├── references/          # 10 files, loaded by zoom level
 │   ├── assets/              # worksheets, audit/finding/generation templates
-│   ├── scripts/             # contrast checker + pre-flight checklist
-│   └── evals/               # 10 planted-defect test cases
+│   └── scripts/             # contrast checker + pre-flight checklist
 ├── research/                # The evidence base (~67k words)
 │   ├── 00-synthesis.md      # Executive findings
 │   ├── 00-framework.md      # SPACE, Z0–Z6, seams, conflicts
 │   ├── 01…08                # perception, components, patterns, screens, behavior, a11y, audit, teardowns
 │   ├── 09-skill-blueprint.md
 │   └── 10-principle-registry.md   # 236 rules with IDs
-├── validation/              # Eleven independent runs + scored benchmark
+├── validation/              # 10 test cases, 21 runs (11 with the skill, 10 without), two benchmarks
 ├── install.sh               # Install the skill into an agent
 └── docs/                    # Glossary and method notes
 ```
@@ -80,11 +79,12 @@ Design is not a set of component rules and a separate set of flow rules. It is t
 git clone https://github.com/KashyapRayas/ux-research.git
 cd ux-research
 
-# Install for Claude Code (personal)
+# Personal install (Claude Code; OpenCode reads ~/.claude/skills too)
 ./install.sh
 
-# or project-local
-./install.sh --project
+# Project install: run it from the project that should get the skill
+cd /path/to/your-project
+/path/to/ux-research/install.sh --project     # or --opencode for .opencode/skills
 
 # or manually
 cp -r ux-design ~/.claude/skills/
@@ -99,7 +99,7 @@ Then ask your agent:
 - "Make this feel like Linear without copying it."
 - "Is this accessible?"
 
-The skill triggers on design work even when you don't say "UX."
+The description is written to trigger on design work even when you don't say "UX"; trigger accuracy hasn't been measured yet.
 
 ---
 
@@ -109,7 +109,7 @@ The skill triggers on design work even when you don't say "UX."
 2. **Intake** — user, job, stakes, platform, and what cannot be verified.
 3. **Inventory** — list entities and states *before* judging. Missing states are the most common real defect.
 4. **Five passes** — structure → perception → interaction → accessibility → macro.
-5. **Score** — severity × frequency × confidence; classify root cause.
+5. **Score** — severity band first, then frequency × confidence; classify root cause.
 6. **Repair** — fix at the lowest level that resolves the cause; verify one level up and down.
 7. **Output** — evidence, principle ID, impact, fix, acceptance criteria.
 
@@ -123,7 +123,7 @@ Every finding is **Observed**, **Derived**, or **Verify**. Absence of evidence i
 
 ## Validation
 
-Ten cases across diagnose, critique, generate, resolve, and refuse. Each ran in a fresh agent with only the skill and the artifact — no access to the research library or the planted defects.
+Ten cases across diagnose, critique, generate, resolve, and refuse, each run once in a fresh agent with the skill and the artifact, and graded by the skill's author. Cases 6, 9 and 10 stated the behavior under test in the prompt, so they show the skill can do it when asked, not that it does so unprompted.
 
 | # | Case | Mode | Score | What it caught |
 |---|---|---|---|---|
@@ -142,24 +142,24 @@ Ten cases across diagnose, critique, generate, resolve, and refuse. Each ran in 
 
 Two points were deducted for **epistemic discipline**, not diagnostic misses: one illustrative hex not present in the artifact, and one speculative finding correctly labeled Verify but above the case's expected volume.
 
-### Against a strong baseline
+### Against a no-skill baseline
 
-Ten more runs used the same prompts and artifacts with **no skill** — just the persona "experienced senior product designer." Outputs were anonymized A/B and scored blind by three independent graders.
+The same ten tasks were also run without the skill (persona: "experienced senior product designer") and graded blind against the skill's outputs.
 
 | | Skill | Baseline | Delta |
 |---|---|---|---|
-| Mean | **9.90** | **8.30** | **+1.60** |
-| Wins / ties / losses | **10 / 0 / 0** | — | — |
+| All ten cases, as graded | 9.90 | 8.30 | +1.60 |
+| Seven cases with comparable prompts | 9.86 | 8.71 | +1.14 |
 
-Eight of ten cases were within one point. The skill did not out-find the baseline on obvious defects; it was more reliable on **state coverage, precision under uncertainty, and buildable fixes**. The two larger gaps came from baseline overreach: an invented P0 on a good screen (+4) and overlapping hit areas in the density conflict (+3).
+**The first row overstates the result.** Cases 6, 9 and 10 gave the skill condition instructions the baseline never saw, and they supply half the gap. The second row is an upper bound: the grading rubrics were written after reading the outputs and borrowed the skill's answers, and each case had a single grader and a single run per condition.
 
-Read [`validation/benchmark.md`](validation/benchmark.md) and [`validation/comparison/comparison.md`](validation/comparison/comparison.md), including the threats to validity. The honest caveats: graders knew the expected findings, blinding is imperfect because the skill's format is recognizable, the same author wrote the cases and the skill, n=10 is a smoke test, and the artifacts are described rather than live DOM.
+The qualitative pattern still holds up: the skill's outputs covered more of the states that should exist and gave more buildable fixes, while on obvious defects the baseline was just as good. [`validation/comparison/comparison.md`](validation/comparison/comparison.md) has the details and the protocol a decisive rerun would need.
 
 ---
 
 ## The registry
 
-`research/10-principle-registry.md` contains **236 testable rules** across 20 families — perception, Gestalt, color, type, spacing, motion, cognition, buttons, inputs, selection, navigation, forms, tables, search, overlays, feedback, screens, flows, accessibility, behavior, craft.
+`research/10-principle-registry.md` contains **236 testable rules** across 21 families — perception, Gestalt, color, type, spacing, motion, cognition, buttons, inputs, selection, navigation, forms, tables, search, overlays, feedback, screens, flows, accessibility, behavior, craft.
 
 Each rule has:
 
@@ -168,10 +168,10 @@ Each rule has:
 | `ID` | Stable reference (`BTN-07`) |
 | `Rule` | Imperative, testable sentence |
 | `Mechanism` | Why it works |
-| `Zoom` | Where it applies |
 | `Diagnostic` | One question or test |
 | `Default` | Numbers/ranges when applicable |
-| `Exceptions` | When to break it |
+
+A rule's zoom level is the section it sits in. When rules conflict, the constraint hierarchy decides which yields.
 
 Behavioral rules also carry an **evidence grade** (A–D). Folklore — 7±2, the 3-click rule, "users don't scroll," universal color psychology — is flagged, not repeated.
 
@@ -236,6 +236,6 @@ If you use this in research or a product, see [CITATION.cff](CITATION.cff).
 
 ## Status
 
-**v0.1 — an experiment, not a product.** The research is broad; the skill is validated on a ten-case benchmark (98/100) plus a quick-critique proportion test. Known gaps: live DOM/assistive-tech testing, AI-native interaction conventions, motion research, and cross-cultural visual conventions. See [ROADMAP.md](ROADMAP.md).
+**v0.1 — an experiment, not a product.** The research is broad; the skill has been run on ten test cases (self-graded 98/100) and compared once against a no-skill baseline, with the flaws described above. Known gaps: live DOM/assistive-tech testing, AI-native interaction conventions, motion research, and cross-cultural visual conventions. See [ROADMAP.md](ROADMAP.md).
 
 Published as a snapshot. Fork it, adapt it, or borrow from it — no permission needed.

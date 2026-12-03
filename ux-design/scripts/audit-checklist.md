@@ -12,13 +12,13 @@ Run before shipping any screen. Items marked **A** are accessibility gates: a fa
 
 ## Hierarchy
 - [ ] Squint test: one dominant region, one title, one action.
-- [ ] ≤4 type sizes and ≤2 weights per view.
+- [ ] ≤4 type sizes and ≤3 weights per view.
 - [ ] One accent hue; status colors only for status.
 - [ ] Grayscale test preserves hierarchy and status.
 - [ ] Metadata recedes but remains readable.
 
 ## Rhythm
-- [ ] All spacing on the 4/8 scale.
+- [ ] All spacing on the 4px-based scale (2px steps only for optical detail).
 - [ ] In-group gap ≤ ½ between-group gap.
 - [ ] One radius family by role.
 - [ ] Borders before shadows; one overlay elevation.

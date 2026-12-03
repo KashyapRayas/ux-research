@@ -18,10 +18,10 @@ WCAG 2.2 (W3C Recommendation, October 2023) sets the measurable floor. The crite
 | Large text contrast | **3:1** (≥24px regular, ≥18.66px bold) | 1.4.3 |
 | UI components & graphics | **3:1** against adjacent colors | 1.4.11 |
 | Target size | **24×24 CSS px** (AAA 44×44) | 2.5.8 / 2.5.5 |
-| Focus visible | 2px perimeter, 3:1 state change | 2.4.7, 2.4.11 |
+| Focus visible | 2px perimeter, 3:1 state change | 2.4.7 (AA); size and contrast from 2.4.13 Focus Appearance (AAA) |
 | Reflow | 320×256 CSS px at 400% zoom, one axis | 1.4.10 |
 | Text resize / spacing | 200%; 1.5 line-height, 2× paragraph, 0.12em letter, 0.16em word | 1.4.4, 1.4.12 |
-| Focus not obscured | Not fully hidden by sticky UI | 2.4.12 |
+| Focus not obscured | Not fully hidden by sticky UI | 2.4.11 (AA); 2.4.12 (AAA) allows no part hidden |
 | Dragging | Single-pointer, non-drag alternative | 2.5.7 |
 | Consistent help | Same relative order on every page | 3.2.6 |
 | Redundant entry | Never re-ask provided data | 3.3.7 |
@@ -58,7 +58,7 @@ Never set `user-scalable=no` or `maximum-scale=1` — a WCAG failure and an iOS 
 - Placeholder text as the only label.
 - Global `outline: none` with no replacement.
 - Fixed widths that clip at 320px or 400% zoom.
-- Sticky headers covering the focused row (2.4.12).
+- Sticky headers covering the focused row (2.4.11).
 - Errors shown only as a red border.
 - Login that blocks paste or requires transcribing a code.
 

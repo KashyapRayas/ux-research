@@ -222,7 +222,7 @@ Centered card 380–440px, one column, logo, H1 24–28, one line of context. SS
 
 ### Psychology
 
-Hick governs the first screen: each method adds decision time. Error specificity conflicts with enumeration: security requires uniform messages for invalid credentials and registration ([OWASP](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html)). Be specific about *the fix*, generic about *account existence* ([OWASP WSTG](https://wstg.owasp.org/latest/4-Web_Application_Security_Testing/03-Identity_Management_Testing/04-Testing_for_Account_Enumeration_and_Guessable_User_Account/)).
+Hick governs the first screen: each method adds decision time. Error specificity conflicts with enumeration: security requires uniform messages for invalid credentials and registration ([OWASP](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html)). Be specific about *the fix*, generic about *account existence* ([OWASP WSTG](https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/03-Identity_Management_Testing/04-Testing_for_Account_Enumeration_and_Guessable_User_Account)).
 
 ### Numbers
 
@@ -258,7 +258,7 @@ Zeigarnik: an unfinished checklist pulls at attention; three items outperform te
 
 ### Numbers
 
-≤5 steps; ≤90s to first value; checklist 3–5; one pre-completed. Average B2B activation is **37.5%**, and **98% of users who never hit a value milestone churn within two weeks** ([benchmark](https://www.digitalapplied.com/blog/customer-onboarding-time-to-value-2026-saas-metrics-framework)). Activation is the smallest behaviour predicting month-3 retention ([Lenny's](https://www.lennysnewsletter.com/p/how-to-determine-your-activation)).
+≤5 steps; ≤90s to first value; checklist 3–5; one pre-completed. Vendor benchmarks put average B2B activation near 37.5% and report that 98% of users who never hit a value milestone churn within two weeks ([benchmark](https://www.digitalapplied.com/blog/customer-onboarding-time-to-value-2026-saas-metrics-framework); industry blog data, evidence grade C: directional, not a law). Activation is the smallest behaviour predicting month-3 retention ([Lenny's](https://www.lennysnewsletter.com/p/how-to-determine-your-activation)).
 
 ### States
 
@@ -550,7 +550,7 @@ Motivation peaks at sign-up and decays; every non-essential step taxes a depreci
 
 ### Numbers
 
-≤5 steps; ≤3 signup fields; ≤90s; checklist 3–5; **37.5% average activation**, **98% two-week churn without value** ([benchmark](https://www.digitalapplied.com/blog/customer-onboarding-time-to-value-2026-saas-metrics-framework)).
+≤5 steps; ≤3 signup fields; ≤90s; checklist 3–5; ~37.5% average activation and ~98% two-week churn without value per vendor benchmarks ([benchmark](https://www.digitalapplied.com/blog/customer-onboarding-time-to-value-2026-saas-metrics-framework); evidence grade C).
 
 ### States
 
@@ -821,7 +821,7 @@ Does re-entry prove the product remembered the work? Exactly one next action? Wo
 - Smashing, *The Thumb Zone.* https://www.smashingmagazine.com/2016/09/the-thumb-zone-designing-for-mobile-users/
 - Hoober, *Design for Fingers, Touch, and People.* https://www.uxmatters.com/mt/archives/2017/03/design-for-fingers-touch-and-people-part-1.php
 - OWASP, *Authentication Cheat Sheet.* https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html
-- OWASP WSTG, *Testing for Account Enumeration.* https://wstg.owasp.org/latest/4-Web_Application_Security_Testing/03-Identity_Management_Testing/04-Testing_for_Account_Enumeration_and_Guessable_User_Account/
+- OWASP WSTG, *Testing for Account Enumeration.* https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/03-Identity_Management_Testing/04-Testing_for_Account_Enumeration_and_Guessable_User_Account
 - *Linear, an Opinionated Issue Tracker.* https://interfacelineage.com/linear-keyboard-first-multiplayer
 - *Time to Value: 2026 SaaS Onboarding Metrics.* https://www.digitalapplied.com/blog/customer-onboarding-time-to-value-2026-saas-metrics-framework
 - Lenny's Newsletter, *How to determine your activation metric.* https://www.lennysnewsletter.com/p/how-to-determine-your-activation

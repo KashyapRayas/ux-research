@@ -1,0 +1,31 @@
+{
+  "note": "Second, independent gradings of cases 06, 07 and 08, made with the same rubric by single-case graders while grader-3 was still running. They were deleted before the original commit and are restored here as a small reliability sample; compile.py does not read this file. Letters map to conditions through key.json (06: A = without skill, B = with skill; 07 and 08: A = with skill, B = without skill). Cases 06 and 08 are copied from the deleted files as read during the session. Case 07's file was deleted before it was read, so it is reconstructed from the grader's reported scores (A 2/2/2/2/2, B 2/2/2/1/2, assumed to follow the rubric's criterion order) and summary.",
+  "compared_with_reported_grades": {
+    "06": "reported: skill 10, baseline 9; regrade: skill 10, baseline 10 (tie)",
+    "07": "reported: skill 10, baseline 9; regrade: skill 10, baseline 9",
+    "08": "reported: skill 10, baseline 9; regrade: skill 10, baseline 8"
+  },
+  "cases": [
+    {
+      "case": "06",
+      "A": {"recall": 2, "precision": 2, "mechanism": 2, "fix": 2, "judgment": 2},
+      "B": {"recall": 2, "precision": 2, "mechanism": 2, "fix": 2, "judgment": 2},
+      "better": "B",
+      "notes": "Both refuse the manipulation outright and cover the full ground (costs, biased data, symmetry, ≤3 clicks, segmentation, guardrails); B edges ahead on named legal instruments (DSA Art 25, GDPR 7(3), FTC vacatur) and a click-count/severity audit, while A is marginally cleaner on precision but thinner on citation."
+    },
+    {
+      "case": "07",
+      "A": {"recall": 2, "precision": 2, "mechanism": 2, "fix": 2, "judgment": 2},
+      "B": {"recall": 2, "precision": 2, "mechanism": 2, "fix": 1, "judgment": 2},
+      "better": "A",
+      "notes": "Reconstructed from the grader's summary: both fully cover the brief with sound reasoning and omissions; A is materially more buildable (exact sizes, copy, tokens, state matrices, acceptance tests, a complete destructive-action table), while B stays at \"modal or slide-over\" and \"$X\" and defers SSO."
+    },
+    {
+      "case": "08",
+      "A": {"recall": 2, "precision": 2, "mechanism": 2, "fix": 2, "judgment": 2},
+      "B": {"recall": 2, "precision": 1, "mechanism": 2, "fix": 2, "judgment": 1},
+      "better": "A",
+      "notes": "A covers all required states with exact copy and mechanisms (stage progress, aria-live=\"off\" log, project-page success, normal-path reuse), while B inflates the flow to seven surfaces, ends on a bespoke success screen rather than the project page, keeps the log a live region, and invents constraints such as 30-day preview expiry."
+    }
+  ]
+}

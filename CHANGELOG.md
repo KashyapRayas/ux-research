@@ -3,6 +3,28 @@
 All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.1.1] — 2026-12-03
+
+### Fixed
+
+- **Benchmark reporting.** The comparison claimed identical prompts and said grader knowledge of the expected findings "helps both conditions equally." In fact cases 06, 09 and 10 gave the skill condition extra instructions, the grading rubrics were written after reading the outputs, and each case had one grader. The report, prompts file, README, and iteration notes now say so; the conservative reading is at most +1.14 on the seven comparable cases. Discarded second gradings of cases 06–08 are restored in `validation/comparison/grading/regrades.json`.
+- **Registry.** The top-25 list cited `FBK-06` for error messages; the error rule is `FBK-05`. Top-25 rows now copy their definitions verbatim, and CI checks that they match.
+- **Contradictory rules.** `TYPE-01` (13px allowed for dense UI), `TYPE-03` (≤3 weights, matching its own default), `SPACE-01` (4px base, 2px optical steps), and `SCR-05` (page, form, dialog, and mobile placement) are scoped instead of contradicting the reference teardowns.
+- **Priority formula.** Findings rank by severity band first, then frequency × confidence; multiplying the S1–S4 number ranked blockers last.
+- **`contrast.mjs`.** Translucent foregrounds were treated as opaque (`#ffffff14` on `#0f1011` reported 19.05:1 instead of 1.21:1), and `--batch` skipped every line starting with `#`, so it never reported anything. Both fixed; invalid input now fails cleanly.
+- **WCAG numbering.** Focus Not Obscured (Minimum) is 2.4.11 (AA), not 2.4.12.
+- **Citations.** Four dead links replaced or annotated; the aesthetic-usability fluency result names its source (Preßler, Schmid & Hurtienne, CHI '23); vendor activation statistics are graded C.
+- **Docs.** Corrected counts (15 screen archetypes, 21 rule families, 21 runs); removed claims of `Zoom`/`Exceptions` registry columns and of measured trigger accuracy; fixed a typo.
+- **Install.** `--project` and `--opencode` refuse to install into the repository itself; the README shows running them from the target project.
+
+### Changed
+
+- `SKILL.md` now points to its bundled tools (contrast script, templates, checklist).
+- Test cases moved from `ux-design/evals/cases.md` to `validation/cases.md`, so the answer keys are not installed with the skill.
+- `research/00-framework.md` drops its pre-build skill-architecture sections; `research/09-skill-blueprint.md` is marked historical and its sample IDs corrected.
+- CI uses actions v7 and Node 24; `scripts/check.sh` also checks rule-ID consistency, research/reference sync, the contrast script, and every relative link.
+- Commits are attributed to KashyapRayas, and LICENSE and CITATION credit KashyapRayas.
+
 ## [0.1.0] — 2026-12-03
 
 ### Added
@@ -13,7 +35,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   - `01-perception-and-cognition.md` — hierarchy, Gestalt, color, type, spacing, motion, attention, load, folklore ledger.
   - `02-atomic-components.md` — 14 component families, 12-state contract, numbers, diagnostics.
   - `03-composite-patterns.md` — navigation, forms, tables, search, settings, dashboards, overlays, onboarding, AI.
-  - `04-screens-and-flows.md` — 16 screen archetypes and 8 end-to-end flows.
+  - `04-screens-and-flows.md` — 15 screen archetypes and 8 end-to-end flows.
   - `05-behavioral-principles.md` — 40 principles with evidence grades, ethics, dark patterns, regulation.
   - `06-accessibility-adaptive-platform.md` — WCAG 2.2, semantics, input diversity, responsive, platform, i18n, performance.
   - `07-critique-and-verification.md` — audit protocol, metrics, severity, root cause, LLM failure modes, scoring.
@@ -26,7 +48,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   - 10 eval cases with planted defects and scoring rubric.
 - **Validation** (`validation/`):
   - Eleven independent runs: a ten-case benchmark across diagnose, critique, generate, resolve, and refuse, plus a quick-critique proportion test.
-  - Comparative benchmark: ten no-skill baseline runs, anonymized A/B, three blind graders. Skill 9.90 vs. baseline 8.30 (+1.60), 10 wins / 0 ties / 0 losses, with eight of ten cases within one point.
+  - Comparative benchmark: ten no-skill baseline runs, anonymized A/B, three blind graders. Skill 9.90 vs. baseline 8.30 (+1.60), 10 wins / 0 ties / 0 losses, with eight of ten cases within one point. Overstated; see the correction in 0.1.1.
   - Per-iteration reports, blind grades, and scored benchmark.
 - **Repo tooling**:
   - `install.sh` for personal, project, and OpenCode installs.

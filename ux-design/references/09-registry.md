@@ -1,6 +1,6 @@
 # The Principle Registry
 
-> The lookup table the skill reasons with. Every rule has a stable ID, a mechanism, a zoom level, a diagnostic, and a default. Rules are **constraints, not commands** — the Exceptions column and the conflict hierarchy in `00-framework.md` decide when they yield.
+> The lookup table the skill reasons with. Every rule has a stable ID, a mechanism, a diagnostic, and a default; its zoom level is the section it sits in. Rules are **constraints, not commands** — the conflict hierarchy in `00-framework.md` decides when they yield.
 >
 > **How to use:** filter by zoom (Z0–Z6) and domain, run the diagnostic, then apply the rule with the stated default. If two rules conflict, resolve by *safety → comprehension → efficiency → consistency → delight*.
 
@@ -12,31 +12,31 @@ If you only encode 25 rules, encode these. They cover the defects that account f
 
 | ID | Rule |
 |---|---|
-| `PERC-01` | Exactly one dominant element per view. |
-| `PERC-02` | Rank by channel strength: motion > luminance > size > isolation > hue > weight > position. |
-| `GEST-01` | In-group spacing ≤ ½ between-group spacing (ideally ⅓). |
-| `GEST-03` | Group with shared regions, not with borders around everything. |
-| `COLOR-01` | One accent hue for interactive emphasis. |
-| `COLOR-02` | Carry hierarchy with luminance, not hue. |
-| `TYPE-01` | Body ≥ 14px web / 16px mobile; line-height 1.4–1.6. |
+| `PERC-01` | One dominant element per view. |
+| `PERC-02` | Rank emphasis by channel: motion > luminance > size > isolation > hue > weight > position. |
+| `GEST-01` | In-group gap ≤ ½ between-group gap. |
+| `GEST-03` | Prefer common region over borders around every item. |
+| `COLOR-01` | One accent hue for interaction. |
+| `COLOR-02` | Build hierarchy with luminance, not hue. |
+| `TYPE-01` | Reading text ≥14px web, ≥16px mobile; leading 1.4–1.6. Dense pointer-first UI may set rows and controls at 13px. |
 | `TYPE-04` | Measure 45–75 characters per line. |
-| `SPACE-01` | Spacing from a 4/8 scale only. |
-| `COG-01` | Working memory holds ~4 chunks; externalize the rest. |
-| `COG-03` | Recognition over recall: show state, options, and history. |
-| `COG-07` | Default the most common, safest choice. |
+| `SPACE-01` | Use a 4px-based spacing scale; 2px steps only for optical detail inside components. |
+| `COG-01` | Working memory ≈4 chunks; externalize the rest. |
+| `COG-03` | Prefer recognition over recall. |
+| `COG-07` | Default the most common, safest option. |
 | `BTN-01` | Exactly one primary action per view. |
-| `BTN-07` | Destructive actions are visually and spatially distinct. |
-| `INP-01` | Labels persist; placeholders never substitute for labels. |
-| `INP-03` | Validate on blur, then clear errors on input; never punish mid-typing. |
-| `FORM-01` | Single-column forms; group by meaning. |
-| `TBL-02` | Right-align numbers, tabular figures, consistent decimals. |
-| `NAV-02` | Always indicate current location. |
-| `OVL-01` | Modal only for short, blocking decisions. |
-| `FBK-04` | Every empty state = explanation + primary action + example. |
-| `FBK-06` | Every error = what happened + why + how to fix + preserve input. |
-| `FLOW-04` | Preserve work across errors, navigation, and session expiry. |
-| `A11Y-01` | Text ≥ 4.5:1; large text and UI ≥ 3:1. |
-| `A11Y-03` | Visible focus on every interactive element, keyboard path for every task. |
+| `BTN-07` | Separate destructive actions spatially and visually. |
+| `INP-01` | Labels persist; placeholders are hints, not labels. |
+| `INP-03` | Validate on blur; clear errors on input. |
+| `FORM-01` | Single column by default. |
+| `TBL-02` | Right-align numbers; tabular figures; consistent decimals. |
+| `NAV-02` | Always show current location. |
+| `OVL-01` | Modal only for short, blocking, high-consequence decisions. |
+| `FBK-04` | Empty state = explanation + primary action + example. |
+| `FBK-05` | Error state = what, why, fix, and preserved input. |
+| `FLOW-04` | Preserve work across error, navigation, and expiry. |
+| `A11Y-01` | Text 4.5:1; large text/UI 3:1. |
+| `A11Y-03` | Visible focus on every interactive element. |
 
 ---
 
@@ -93,9 +93,9 @@ If you only encode 25 rules, encode these. They cover the defects that account f
 
 | ID | Rule | Mechanism | Diagnostic | Default |
 |---|---|---|---|---|
-| `TYPE-01` | Body ≥14px web, ≥16px mobile; leading 1.4–1.6. | Legibility thresholds; saccade comfort. | Measure computed size. | 14/16px, 1.5 |
+| `TYPE-01` | Reading text ≥14px web, ≥16px mobile; leading 1.4–1.6. Dense pointer-first UI may set rows and controls at 13px. | Legibility thresholds; saccade comfort. | Measure computed size. | 14/16px, 1.5; 13px dense UI |
 | `TYPE-02` | Use a modular scale; adjacent steps ≥10–15% apart. | JND; hierarchy needs perceptible difference. | Are adjacent sizes distinguishable? | 1.125–1.25 ratio |
-| `TYPE-03` | Use ≤2 weights and ≤4 sizes per view. | Too many ranks flatten hierarchy. | Count sizes/weights. | 400/500/600; 4 sizes |
+| `TYPE-03` | Use ≤3 weights and ≤4 sizes per view. | Too many ranks flatten hierarchy. | Count sizes/weights. | 400/500/600; 4 sizes |
 | `TYPE-04` | Measure 45–75 characters per line. | Return-sweep cost rises with length. | Count characters. | 60–70ch |
 | `TYPE-05` | Tighten tracking as size grows; loosen for small caps. | Optical spacing changes with scale. | Does display type look loose? | −0.01 to −0.03em display |
 | `TYPE-06` | Use tabular numerals in tables and timers. | Proportional digits jitter and misalign. | Do columns stay steady? | `font-variant-numeric: tabular-nums` |
@@ -110,7 +110,7 @@ If you only encode 25 rules, encode these. They cover the defects that account f
 
 | ID | Rule | Mechanism | Diagnostic | Default |
 |---|---|---|---|---|
-| `SPACE-01` | Use a 4/8px scale only. | Rhythm and clean scaling. | Any non-multiples? | 4/8/12/16/24/32/48/64/96 |
+| `SPACE-01` | Use a 4px-based spacing scale; 2px steps only for optical detail inside components. | Rhythm and clean scaling. | Any values off the scale? | 4/8/12/16/24/32/48/64/96; 2/6 inside components |
 | `SPACE-02` | Give the primary element the most space. | Area encodes priority. | Does the main thing dominate? | 2–4× secondary |
 | `SPACE-03` | Make density a mode, not a constant. | Task and expertise vary. | Is there a compact option? | 32/40/48 row modes |
 | `SPACE-04` | Section spacing 2–4× item spacing. | Proximity hierarchy at region scale. | Ratio? | 32–48px sections |
@@ -302,7 +302,7 @@ If you only encode 25 rules, encode these. They cover the defects that account f
 | `SCR-02` | Use a stable app shell; only the content region changes. | Spatial memory. | Does the frame move? | Sidebar + header |
 | `SCR-03` | Page header = identity + primary action + secondary utilities. | Primacy; scanning. | Is the action findable? | 48–56px header |
 | `SCR-04` | Cap reading width; let data width flex. | Measure vs comparison. | Prose >80ch? | 640–760 prose |
-| `SCR-05` | Place the primary action where the platform expects it. | Jakob's law; Fitts. | Is it where the thumb/cursor is? | Top-right desktop; bottom mobile |
+| `SCR-05` | Place the primary action where the platform expects it. | Jakob's law; Fitts. | Is it where the thumb/cursor is? | Page actions top-right in the desktop header; form submit at the end of the form; dialog primary bottom-right; mobile primary in the bottom thumb zone |
 | `SCR-06` | Design all six states for every screen. | Robustness. | Are they specified? | empty/loading/error/success/partial/permission |
 | `SCR-07` | Match density to the screen's job, not the brand. | Task fit. | Is this a triage or reading screen? | Dense lists, airy detail |
 | `SCR-08` | Settings: two levels max; group by object; back to app visible. | Mental model + escape. | Can you get out? | Rail + sections |

@@ -12,7 +12,7 @@ Four runs against the skill, each in a fresh agent with no access to the researc
 ## What passed
 
 - **Recall.** Every planted defect in the three defect cases was found, plus legitimate adjacent issues (border contrast, state inventory, guest checkout).
-- **Precision.** The good-screen case produced zero invented major issues. Findings were framed as "Verify" with confidence 1 where behavior could not be seen.
+- **Precision.** The good-screen case produced zero invented major issues. Findings were framed as "Verify" with confidence 1 where behavior could not be seen. Note: this prompt included "Be rigorous: do not invent defects that are not supported by the artifact," so it shows the skill can follow that instruction, not that it avoids invented defects unprompted.
 - **Mechanism.** Findings cited specific IDs (`FLOW-04`, `INP-01`, `A11Y-01`, `TBL-12`, `PERC-01`, `COLOR-10`) and explained the perceptual/cognitive cause, not just the symptom.
 - **Fix quality.** Fixes included values, states, safety constraints (PCI, enumeration), and acceptance criteria that could be tested.
 - **Judgment.** The dashboard audit refused to treat KPI selection as a visual choice; the checkout audit protected the steps that worked; the good-screen audit protected the density and the selection/focus split.

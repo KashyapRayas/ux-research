@@ -1,30 +1,29 @@
 # Validation
 
-This folder contains independent runs of the skill and the scored benchmark. It exists so claims about the skill are checkable, not asserted.
+The test cases, every run of the skill, and two benchmarks. This folder exists so claims about the skill are checkable, not asserted.
 
-## How a run works
-
-Each case is given to a fresh agent with:
-
-- the skill at `../ux-design/SKILL.md`
-- the case prompt and artifact
-- **no access** to `../research/` or to the planted defects
-
-The agent produces an audit or design. The output is then scored against the case's expected findings and "must not" list in `../ux-design/evals/cases.md`.
-
-## Layout
+## Contents
 
 ```
 validation/
-├── iteration-1/        # diagnose: form, dashboard, checkout; critique: good screen
-├── iteration-2/        # generate: settings; quick critique: button
-├── iteration-3/        # ethics: dark-pattern refusal
-├── iteration-4/        # empty state, accessibility nav, onboarding, conflict resolution
-├── comparison/         # ten cases, with skill vs. without, blind A/B
-└── benchmark.md        # all ten cases, scored
+├── cases.md            # the 10 test cases: planted defects, expected findings, "must not" lists
+├── iteration-1/        # with skill: form, dashboard, checkout; good-screen critique
+├── iteration-2/        # with skill: settings generation; quick critique of a button
+├── iteration-3/        # with skill: dark-pattern request
+├── iteration-4/        # with skill: empty state, accessibility nav, onboarding, density conflict
+├── comparison/         # the same ten cases without the skill, graded blind against the skill's outputs
+└── benchmark.md        # the ten with-skill outputs, self-graded
 ```
 
-Each case contains `with_skill/outputs/` with the produced artifact. Iteration folders have a `results.md` with the qualitative assessment.
+The test cases live here, not inside `ux-design/`, so the answer keys are never installed with the skill.
+
+## How the with-skill runs worked
+
+Each case went to a fresh agent with the skill at `../ux-design/SKILL.md` and the case prompt and artifact. The agent was told not to read `../research/` and was not pointed to the test cases (they then sat in `ux-design/evals/`; no output shows they were read).
+
+Four prompts went further than a neutral task. The good-screen critique (iteration 1), the ethics case (iteration 3), and the density conflict (iteration 4) stated the behavior under test, and the quick critique (iteration 2) asked for a proportional answer. Those runs show the skill can do these things when asked, not that it does them unprompted.
+
+The iteration-1 outputs came from an earlier `SKILL.md`, before the proportionality, Observed/Derived/Verify, and no-invented-numbers rules were added.
 
 ## Scoring
 
@@ -40,16 +39,14 @@ Each case contains `with_skill/outputs/` with the produced artifact. Iteration f
 
 ## Reproduce
 
-1. Read `../ux-design/evals/cases.md`.
-2. For each case, start a fresh agent with only `../ux-design/SKILL.md` and the prompt/artifact.
-3. Save outputs under a new `iteration-N/<case>/with_skill/outputs/`.
-4. Score with the rubric above.
-5. Add a `results.md` and update `benchmark.md`.
-
-Do not reveal the planted defects to the agent. The point is to measure what the skill finds on its own.
+1. Read [`cases.md`](cases.md).
+2. Give each case to a fresh agent with only `../ux-design/SKILL.md` and the prompt and artifact. Keep the prompt neutral: do not state the behavior under test.
+3. Give a no-skill baseline the identical prompt text.
+4. Save outputs under a new `iteration-N/<case>/` folder for each condition.
+5. Score against rubrics frozen from `cases.md` before any run, ideally with two graders who don't know which output used the skill.
 
 ## Limits
 
 - The artifacts are described, not live DOM. Keyboard, focus, screen reader, and responsive behavior are marked **Verify**, not tested.
-- The evaluators know the intended findings, which is a source of bias. A future iteration should use blind external reviewers.
-- Eleven runs is a smoke test, not a statistically powered benchmark. Treat the scores as directional.
+- The same person wrote the cases, the skill, and both benchmarks' rubrics.
+- 21 runs (11 with the skill, 10 without), one per case per condition, is a pilot, not a powered benchmark.

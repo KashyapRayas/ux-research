@@ -43,4 +43,4 @@ distinguishes primary", "error text is announced by the screen reader".
 | **S3** | Friction or inconsistency users work around | When nearby |
 | **S4** | Craft issue with no measurable task impact | Batch |
 
-Priority = Severity × Frequency × Confidence. Do not let a frequent S4 outrank a rare S1.
+Priority: severity band first (every S1 before any S2), then Frequency × Confidence within a band. Do not let a frequent S4 outrank a rare S1.

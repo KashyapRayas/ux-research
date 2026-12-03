@@ -14,7 +14,7 @@ Four remaining cases, completing the ten-case suite. Each ran in a fresh agent w
 - **Empty state:** distinguished first-use, filtered-empty, search-empty, error, permission, and loading — and refused to "fix" it with an illustration.
 - **Accessibility:** refused the tempting bad fix (`tabindex="0"` on divs plus a global `aria-label`) and named it as the same failure with more code.
 - **Onboarding:** made onboarding the first run of the normal flow rather than a separate mode — the strongest possible answer to setup fatigue.
-- **Conflict:** used a physical constraint (hit areas in the same column cannot overlap) to reject three plausible answers and justify the fourth.
+- **Conflict:** used a physical constraint (hit areas in the same column cannot overlap) to reject three plausible answers and justify the fourth. Its prompt asked it not to split the difference and to include acceptance tests; the no-skill baseline later reached the same core move (separate row height from target size) without that instruction.
 
 ## Suite result
 
