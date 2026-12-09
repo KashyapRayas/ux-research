@@ -1,6 +1,6 @@
 # UX, as a reasoning problem
 
-**An open-source experiment: ~67,000 words of evidence-graded UX research, distilled into a 352-line skill that lets an AI agent diagnose, critique, repair, and generate interface design at any scale — from a single button to a whole product flow.**
+**An open-source experiment: ~67,000 words of evidence-graded UX research, distilled into a 360-line skill that lets an AI agent diagnose, critique, repair, and generate interface design at any scale — from a single button to a whole product flow.**
 
 [![Status](https://img.shields.io/badge/status-v0.1-blue)](#status)
 [![License: MIT](https://img.shields.io/badge/code-MIT-black)](LICENSE)
@@ -56,10 +56,13 @@ Design is not a set of component rules and a separate set of flow rules. It is t
 ```
 .
 ├── ux-design/               # The skill (installable, self-contained)
-│   ├── SKILL.md             # 352-line router + procedure
+│   ├── SKILL.md             # 360-line router + procedure
 │   ├── references/          # 10 files, loaded by zoom level
 │   ├── assets/              # worksheets, audit/finding/generation templates
 │   └── scripts/             # contrast checker + pre-flight checklist
+├── emil-design-eng/         # Companion skill: craft, motion, interaction polish
+│   ├── SKILL.md             # Vendored from emilkowalski/skills (MIT)
+│   └── LICENSE              # Upstream MIT notice, © Emil Kowalski
 ├── research/                # The evidence base (~67k words)
 │   ├── 00-synthesis.md      # Executive findings
 │   ├── 00-framework.md      # SPACE, Z0–Z6, seams, conflicts
@@ -67,7 +70,7 @@ Design is not a set of component rules and a separate set of flow rules. It is t
 │   ├── 09-skill-blueprint.md
 │   └── 10-principle-registry.md   # 236 rules with IDs
 ├── validation/              # 10 test cases, 21 runs (11 with the skill, 10 without), two benchmarks
-├── install.sh               # Install the skill into an agent
+├── install.sh               # Install both skills into an agent
 └── docs/                    # Glossary and method notes
 ```
 
@@ -80,14 +83,15 @@ git clone https://github.com/KashyapRayas/ux-research.git
 cd ux-research
 
 # Personal install (Claude Code; OpenCode reads ~/.claude/skills too)
-./install.sh
+./install.sh                  # installs ux-design + the emil-design-eng companion
 
 # Project install: run it from the project that should get the skill
 cd /path/to/your-project
 /path/to/ux-research/install.sh --project     # or --opencode for .opencode/skills
+/path/to/ux-research/install.sh --ux-only     # skip the companion
 
 # or manually
-cp -r ux-design ~/.claude/skills/
+cp -r ux-design emil-design-eng ~/.claude/skills/
 ```
 
 Then ask your agent:
@@ -118,6 +122,22 @@ Squint (hierarchy) · thumbnail (composition) · grayscale (color independence) 
 
 ### Finding discipline
 Every finding is **Observed**, **Derived**, or **Verify**. Absence of evidence is not a defect. If the design is good, the skill says so and stops.
+
+---
+
+## The companion skill
+
+`emil-design-eng` ships alongside `ux-design` and is installed with it. It is Emil Kowalski's design-engineering skill, vendored under MIT with its license and provenance intact. It answers a different question:
+
+| Ask | Skill |
+|---|---|
+| Is this screen wrong, and why? | `ux-design` |
+| How should the fix look, and what should it move like? | both |
+| How does this press, popover, tooltip, drag, or transition feel? | `emil-design-eng` |
+
+The separation is deliberate. `ux-design` is evidence-graded — every claim is Observed, Derived, or Verify, and every rule has an ID. The companion is craft judgment: practitioner knowledge about motion, interruptibility, origins, and CSS mechanics. Folding it into the registry would weaken the registry's claims, so it stays a companion with a one-way handoff on authority: the companion supplies technique, `ux-design` keeps the constraint hierarchy. Provenance and the one local change (two links to an unshipped sibling skill, inlined) are documented in [`emil-design-eng/README.md`](emil-design-eng/README.md).
+
+This is not a substitute for the motion-research gap in the roadmap. It is craft that works, not evidence that it works.
 
 ---
 
@@ -224,6 +244,7 @@ No permission or credit beyond the license is required. If you disagree with a r
 
 - **Code and skill:** [MIT](LICENSE).
 - **Research documents:** [CC BY 4.0](LICENSE-RESEARCH) — share and adapt with attribution.
+- **Companion skill:** `emil-design-eng` is MIT, © 2026 Emil Kowalski, vendored from [emilkowalski/skills](https://github.com/emilkowalski/skills). Its own [`LICENSE`](emil-design-eng/LICENSE) and [`README.md`](emil-design-eng/README.md) carry the notice and provenance.
 
 The research cites third-party papers and articles; those remain the property of their authors.
 
@@ -237,6 +258,6 @@ If you use this in research or a product, see [CITATION.cff](CITATION.cff).
 
 ## Status
 
-**v0.1 — an experiment, not a product.** The research is broad; the skill has been run on ten test cases (self-graded 98/100) and compared once against a no-skill baseline, with the flaws described above. Known gaps: live DOM/assistive-tech testing, AI-native interaction conventions, motion research, and cross-cultural visual conventions. See [ROADMAP.md](ROADMAP.md).
+**v0.1 — an experiment, not a product.** The research is broad; the skill has been run on ten test cases (self-graded 98/100) and compared once against a no-skill baseline, with the flaws described above. Known gaps: live DOM/assistive-tech testing, AI-native interaction conventions, motion research, and cross-cultural visual conventions. The companion skill covers motion *craft*, not motion *evidence*. See [ROADMAP.md](ROADMAP.md).
 
 Published as a snapshot. Fork it, adapt it, or borrow from it — no permission needed.

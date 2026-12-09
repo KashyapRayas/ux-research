@@ -14,6 +14,7 @@ echo "Structure"
 required=(
   README.md LICENSE LICENSE-RESEARCH CITATION.cff install.sh
   ux-design/SKILL.md ux-design/references/00-framework.md ux-design/references/09-registry.md
+  emil-design-eng/SKILL.md emil-design-eng/LICENSE
   research/00-synthesis.md research/10-principle-registry.md validation/cases.md
 )
 for f in "${required[@]}"; do
@@ -51,6 +52,36 @@ for p in problems:
 if not problems:
     print('  ok   frontmatter (name: ux-design)')
     print('  ok   every file SKILL.md points to exists')
+sys.exit(1 if problems else 0)
+PY
+
+echo
+echo "Companion skill"
+python3 - <<'PY' || fail=1
+import os, re, sys
+text = open('emil-design-eng/SKILL.md', encoding='utf-8').read()
+problems = []
+m = re.match(r'^---\n(.*?)\n---\n', text, re.S)
+if not m:
+    problems.append('frontmatter missing')
+else:
+    name = re.search(r'^name:\s*(.+)$', m.group(1), re.M)
+    if not name or name.group(1).strip() != 'emil-design-eng':
+        problems.append('frontmatter name must be emil-design-eng')
+# The companion is vendored standalone; it must not point at unshipped siblings.
+if '../' in text:
+    problems.append('points outside its folder (vendored skills must be self-contained)')
+license_text = open('emil-design-eng/LICENSE', encoding='utf-8').read()
+if 'Emil Kowalski' not in license_text or 'MIT License' not in license_text:
+    problems.append('LICENSE must be the upstream MIT notice (Emil Kowalski)')
+if not os.path.exists('emil-design-eng/README.md'):
+    problems.append('provenance README.md missing')
+for p in problems:
+    print(f'  FAIL {p}')
+if not problems:
+    print('  ok   frontmatter (name: emil-design-eng)')
+    print('  ok   self-contained (no ../ references)')
+    print('  ok   upstream MIT notice and provenance README present')
 sys.exit(1 if problems else 0)
 PY
 

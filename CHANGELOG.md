@@ -3,6 +3,20 @@
 All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.1.4] — 2026-12-09
+
+### Added
+
+- **Companion skill: `emil-design-eng`.** Emil Kowalski's design-engineering skill, vendored from [emilkowalski/skills](https://github.com/emilkowalski/skills) at `fba220c` under its MIT license (© 2026 Emil Kowalski). It ships with its own `LICENSE` and a provenance README. Kept separate from `ux-design` on purpose: the companion is craft judgment, not evidence-graded rules.
+- The companion has one local change — two references to the upstream `choreograph` sibling skill, which is not shipped here, were inlined so the installed skill is self-contained.
+
+### Changed
+
+- `install.sh` installs both skills by default; `--ux-only` installs just `ux-design`.
+- `ux-design/SKILL.md` and its README route motion, press/hover feel, popover origin, tooltip timing, drag physics, and CSS technique to the companion, with `ux-design` retaining the constraint hierarchy.
+- Repository README documents the split, the one-way handoff on authority, and the MIT attribution. Skill line count corrected to 360.
+- `scripts/check.sh` validates the companion's frontmatter, self-containment, license notice, and provenance README.
+
 ## [0.1.3] — 2026-12-03
 
 ### Added

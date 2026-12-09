@@ -263,6 +263,14 @@ Load only what the task needs. Paths are relative to this skill.
 
 **Minimum viable load:** `09-registry` + the one domain file closest to the artifact + `06-accessibility` for any audit. Add `00-framework` when the task spans levels or the user wants the reasoning.
 
+## Companion skill
+
+This skill decides *what* is wrong and *why*. It does not carry the craft detail of *how the fix should feel*.
+
+When the finding is about motion, press and hover feel, popover origin, tooltip timing, drag physics, interruptibility, or a specific CSS technique, use the **`emil-design-eng`** skill installed alongside this one instead of re-deriving it from the registry. If it is not installed, say so and fall back to the motion section of `references/01-perception-and-cognition.md` — do not improvise timing numbers.
+
+The handoff is one-way on authority: the companion supplies technique, this skill keeps the constraint hierarchy. Motion that hides focus, delays a keyboard-initiated action, or ignores `prefers-reduced-motion` is still a defect.
+
 ## Bundled tools
 
 Paths are relative to this skill. These files are not loaded automatically; open or run them at the step named.

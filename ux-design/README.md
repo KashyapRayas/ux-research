@@ -2,7 +2,7 @@
 
 A modular UX skill for AI agents. It diagnoses, critiques, repairs, and generates interface design at any scale — a button, a component, a screen, a flow, or a whole product — using perceptual, cognitive, and behavioral first principles rather than taste.
 
-**352-line router · 10 reference files · 236 testable rules · 5 templates · contrast checker**
+**360-line router · 10 reference files · 236 testable rules · 5 templates · contrast checker**
 
 ---
 
@@ -79,6 +79,12 @@ ux-design/
     ├── contrast.mjs             # WCAG contrast CLI
     └── audit-checklist.md       # pre-flight checklist
 ```
+
+---
+
+## Companion skill
+
+Craft, motion, and interaction polish live in an optional companion, `emil-design-eng` (MIT, Emil Kowalski), installed alongside this skill. Use it for technique — exact properties, curves, durations, origins, interruptibility. This skill keeps the audit contract and the constraint hierarchy; motion that hides focus or ignores reduced-motion is still a defect. If the companion is not installed, fall back to the motion section of `references/01-perception-and-cognition.md`.
 
 ---
 

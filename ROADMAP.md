@@ -8,7 +8,7 @@ This is an open-source experiment. The roadmap is ordered by what most improves 
 
 - [x] 67,000-word research library across 7 streams
 - [x] 236-rule principle registry with IDs and diagnostics
-- [x] 338-line skill router with five passes and output contracts
+- [x] 360-line skill router with five passes and output contracts
 - [x] 10 domain references, 5 templates, contrast checker
 - [x] 10 eval cases
 - [x] 21 validation runs (11 with the skill, 10 without)
@@ -31,7 +31,7 @@ This is an open-source experiment. The roadmap is ordered by what most improves 
 ## v0.3 — deepen
 
 - [ ] **AI-native interaction conventions.** Streaming, citations, tool use, interruption, trust calibration, human-in-the-loop. This is the thinnest section and the most important new surface.
-- [ ] **Motion and haptics.** Functional motion research, reduced-motion patterns, perceived-performance evidence.
+- [ ] **Motion and haptics.** Functional motion research, reduced-motion patterns, perceived-performance evidence. (Practical motion craft now ships as the `emil-design-eng` companion; the evidence base still lacks the research.)
 - [ ] **B2B vs consumer divergence.** Where the "laws" were tested on consumer tasks and break under expert, high-frequency, dense workflows.
 - [ ] **Cross-cultural visual conventions.** Color, iconography, reading direction, density preferences — with non-Western sources.
 - [ ] **Measurement mapping.** Which design decisions move which metrics (task success, SUS, HEART) in which contexts.
